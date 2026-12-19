@@ -4,8 +4,6 @@
 
 Bu depo, Türkçe haber özetlerinde en yaygın otomatik ölçüt olan ROUGE ile *olgusal tutarlılık* (özetteki bilginin haberde gerçekten bulunması) arasındaki ilişkiyi inceleyen bir projenin kodunu ve çıktılarını içerir.
 
-Gizem Efe · Kocaeli Üniversitesi, Bilgisayar Mühendisliği · 2026
-
 ---
 
 ## Kısaca
@@ -186,10 +184,6 @@ Bilge ile geliştirilmiştir — https://bilge.gov.tr/license
 - İnsan değerlendirmesi küçük (90 özet, sistem başına 30): sistemler arasındaki küçük farkları ayırmaya yetmez.
 - Varlık sadakati yalnız isim ve sayıların haberde geçip geçmediğine bakar. İnsanların bulduğu hataların çoğu ise isimler arasındaki **ilişkideydi** ("olabilir"i "oldu" yapmak, bir kişiyi yanlış olaya bağlamak); bu metrik onları göremez.
 - XL-Sum için ince ayarlı bir TURNA modeli yok; orada TR-News modeli kullanıldı. TURNA'nın XL-Sum'daki düşük ROUGE'u kısmen bundan kaynaklanabilir.
-
-## Yapay zekâ kullanımı
-
-Kodun yazımında yapay zekâ destekli kodlama araçlarından yararlanıldı. Yöntem kararları, insan etiketleri ve sonuçların yorumu proje sahibine aittir; bütün fonksiyonlar birim testleriyle sınanmıştır.
 
 ## Lisans
 
