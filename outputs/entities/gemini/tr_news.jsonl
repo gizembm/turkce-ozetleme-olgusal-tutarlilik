@@ -1,0 +1,300 @@
+{"id": "tr_news-test-011081", "entities": [{"text": "Tiflis", "type": "LOC", "score": 0.9984}]}
+{"id": "tr_news-test-001928", "entities": []}
+{"id": "tr_news-test-000430", "entities": [{"text": "Çin", "type": "LOC", "score": 0.9948}]}
+{"id": "tr_news-test-012859", "entities": [{"text": "AK Parti", "type": "ORG", "score": 0.9977}, {"text": "Çelik", "type": "PER", "score": 0.9978}]}
+{"id": "tr_news-test-004753", "entities": [{"text": "Kemal Derviş", "type": "PER", "score": 0.9853}, {"text": "Euro Bölgesi", "type": "LOC", "score": 0.8478}, {"text": "AMB", "type": "ORG", "score": 0.9965}, {"text": "Almanya", "type": "LOC", "score": 0.9968}]}
+{"id": "tr_news-test-004234", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9977}, {"text": "Sefaköy", "type": "LOC", "score": 0.9871}]}
+{"id": "tr_news-test-003856", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9994}, {"text": "İran", "type": "LOC", "score": 0.9993}, {"text": "Tahran", "type": "LOC", "score": 0.9919}, {"text": "Sharma", "type": "PER", "score": 0.9926}]}
+{"id": "tr_news-test-002414", "entities": [{"text": "Nilgün Tuğba Aydemir", "type": "PER", "score": 0.986}, {"text": "Facebook", "type": "ORG", "score": 0.9314}, {"text": "Akif Korkmaz", "type": "PER", "score": 0.9539}]}
+{"id": "tr_news-test-012765", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9991}, {"text": "Eren Erdem", "type": "PER", "score": 0.993}]}
+{"id": "tr_news-test-001771", "entities": [{"text": "CHP", "type": "ORG", "score": 0.999}, {"text": "İBB", "type": "LOC", "score": 0.9323}, {"text": "İmamoğlu", "type": "PER", "score": 0.9972}, {"text": "Başakşehir", "type": "LOC", "score": 0.9813}, {"text": "AK Parti", "type": "ORG", "score": 0.9971}, {"text": "Yıldırım", "type": "PER", "score": 0.9951}]}
+{"id": "tr_news-test-011737", "entities": [{"text": "BM", "type": "ORG", "score": 0.9971}, {"text": "Guterres", "type": "PER", "score": 0.9987}, {"text": "Kıbrıs", "type": "LOC", "score": 0.9985}]}
+{"id": "tr_news-test-012843", "entities": [{"text": "Kılıçdaroğlu", "type": "PER", "score": 0.9957}, {"text": "Diyarbakır", "type": "LOC", "score": 0.999}, {"text": "Şırnak", "type": "LOC", "score": 0.9978}]}
+{"id": "tr_news-test-009458", "entities": [{"text": "Atatürk", "type": "PER", "score": 0.9987}, {"text": "Afet İnan", "type": "PER", "score": 0.9958}, {"text": "Mustafa Armağan", "type": "PER", "score": 0.9983}, {"text": "CHP", "type": "ORG", "score": 0.9992}]}
+{"id": "tr_news-test-001506", "entities": [{"text": "Suudi Arabistan", "type": "LOC", "score": 0.9971}, {"text": "Aramco", "type": "ORG", "score": 0.9773}]}
+{"id": "tr_news-test-010232", "entities": [{"text": "Genelkurmay", "type": "ORG", "score": 0.9951}, {"text": "Gürak", "type": "PER", "score": 0.9842}, {"text": "TSK", "type": "ORG", "score": 0.9984}]}
+{"id": "tr_news-test-007297", "entities": [{"text": "Sümeyye Erdoğan", "type": "PER", "score": 0.9923}, {"text": "Mustafa Varank", "type": "PER", "score": 0.9964}]}
+{"id": "tr_news-test-000550", "entities": [{"text": "Dünya Sağlık Örgütü", "type": "ORG", "score": 0.9977}, {"text": "Avrupa", "type": "LOC", "score": 0.9968}]}
+{"id": "tr_news-test-000517", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9978}, {"text": "Riekerink", "type": "PER", "score": 0.9967}, {"text": "Sneijder", "type": "PER", "score": 0.9984}, {"text": "Riekerink", "type": "PER", "score": 0.9972}, {"text": "Galatasaray", "type": "ORG", "score": 0.9993}, {"text": "Beşiktaş", "type": "ORG", "score": 0.9989}]}
+{"id": "tr_news-test-001621", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.999}]}
+{"id": "tr_news-test-003779", "entities": [{"text": "Kanuni Sultan Süleyman", "type": "PER", "score": 0.9943}, {"text": "Rodos", "type": "LOC", "score": 0.9964}, {"text": "Kanuni", "type": "LOC", "score": 0.871}]}
+{"id": "tr_news-test-004021", "entities": [{"text": "Sağlık Bakanlığı", "type": "ORG", "score": 0.9973}, {"text": "Erzurum", "type": "LOC", "score": 0.9971}, {"text": "Aşkale", "type": "LOC", "score": 0.9647}]}
+{"id": "tr_news-test-008750", "entities": [{"text": "TEM Dairesi", "type": "ORG", "score": 0.9969}, {"text": "FETÖ", "type": "ORG", "score": 0.9861}]}
+{"id": "tr_news-test-010429", "entities": [{"text": "Bilgi Üniversitesi", "type": "ORG", "score": 0.9962}]}
+{"id": "tr_news-test-000457", "entities": [{"text": "Kevin Love", "type": "PER", "score": 0.987}, {"text": "Pistons", "type": "ORG", "score": 0.9984}, {"text": "ABD", "type": "LOC", "score": 0.9655}]}
+{"id": "tr_news-test-009730", "entities": [{"text": "Kerç", "type": "LOC", "score": 0.9351}, {"text": "Anadolu Ajansı", "type": "ORG", "score": 0.9972}]}
+{"id": "tr_news-test-003434", "entities": [{"text": "Denizli", "type": "LOC", "score": 0.9988}, {"text": "Gökpınar Baraj Göleti", "type": "LOC", "score": 0.9932}]}
+{"id": "tr_news-test-012411", "entities": [{"text": "Hande Yener", "type": "PER", "score": 0.994}, {"text": "Ortaköy", "type": "LOC", "score": 0.9341}, {"text": "Serdar Ortaç", "type": "PER", "score": 0.9967}, {"text": "Demet Akalın", "type": "PER", "score": 0.9897}]}
+{"id": "tr_news-test-011260", "entities": []}
+{"id": "tr_news-test-012162", "entities": [{"text": "Trabzon", "type": "LOC", "score": 0.9979}, {"text": "İstanbul", "type": "LOC", "score": 0.9976}, {"text": "Hüseyin Kurt", "type": "PER", "score": 0.8722}]}
+{"id": "tr_news-test-009450", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9982}]}
+{"id": "tr_news-test-007257", "entities": []}
+{"id": "tr_news-test-003808", "entities": [{"text": "THY", "type": "ORG", "score": 0.9988}, {"text": "Atatürk Havalimanı", "type": "LOC", "score": 0.998}]}
+{"id": "tr_news-test-007769", "entities": [{"text": "Baskonia", "type": "ORG", "score": 0.995}, {"text": "Fenerbahçe", "type": "ORG", "score": 0.9985}, {"text": "Fernando Buesa Arena", "type": "LOC", "score": 0.9952}]}
+{"id": "tr_news-test-010212", "entities": [{"text": "Çavuşoğlu", "type": "PER", "score": 0.9975}, {"text": "Türkiye", "type": "LOC", "score": 0.9984}, {"text": "Akdeniz", "type": "LOC", "score": 0.9977}]}
+{"id": "tr_news-test-004808", "entities": [{"text": "Japonya", "type": "LOC", "score": 0.999}]}
+{"id": "tr_news-test-014037", "entities": [{"text": "Van", "type": "LOC", "score": 0.9987}, {"text": "Beyüzümü İlköğretim Okulu", "type": "ORG", "score": 0.997}]}
+{"id": "tr_news-test-015083", "entities": [{"text": "TDK", "type": "ORG", "score": 0.9982}, {"text": "TDK", "type": "ORG", "score": 0.9982}]}
+{"id": "tr_news-test-000117", "entities": [{"text": "Berkay Ustabaş", "type": "PER", "score": 0.9969}]}
+{"id": "tr_news-test-013160", "entities": []}
+{"id": "tr_news-test-013972", "entities": [{"text": "Tosyalı Holding", "type": "ORG", "score": 0.9971}, {"text": "Cezayir", "type": "LOC", "score": 0.9974}, {"text": "Tosyalı Algerie", "type": "ORG", "score": 0.9717}]}
+{"id": "tr_news-test-002763", "entities": [{"text": "Galatasaray", "type": "ORG", "score": 0.9989}, {"text": "Cenk Gönen", "type": "PER", "score": 0.9966}, {"text": "Beşiktaş", "type": "ORG", "score": 0.9993}, {"text": "Spor Toto Süper", "type": "ORG", "score": 0.8193}, {"text": "Mersin İdman Yurdu", "type": "ORG", "score": 0.998}]}
+{"id": "tr_news-test-012107", "entities": [{"text": "Brezilya Futbol Federasyonu", "type": "ORG", "score": 0.9967}, {"text": "Copa America", "type": "ORG", "score": 0.9805}, {"text": "Dunga", "type": "PER", "score": 0.9966}, {"text": "Tite", "type": "PER", "score": 0.9964}]}
+{"id": "tr_news-test-007310", "entities": [{"text": "Suudi Arabistan", "type": "LOC", "score": 0.9844}, {"text": "Ebha", "type": "LOC", "score": 0.9966}]}
+{"id": "tr_news-test-005886", "entities": [{"text": "Köprüköy", "type": "LOC", "score": 0.9867}, {"text": "Cabbar Çınar", "type": "PER", "score": 0.9619}, {"text": "S.K.", "type": "PER", "score": 0.9768}]}
+{"id": "tr_news-test-004803", "entities": [{"text": "Cezayir", "type": "LOC", "score": 0.9984}]}
+{"id": "tr_news-test-002692", "entities": [{"text": "Özkan", "type": "PER", "score": 0.9967}]}
+{"id": "tr_news-test-003721", "entities": [{"text": "Şimşek", "type": "PER", "score": 0.9977}]}
+{"id": "tr_news-test-013240", "entities": [{"text": "Diyarbakır", "type": "LOC", "score": 0.9977}, {"text": "Sur", "type": "LOC", "score": 0.9501}]}
+{"id": "tr_news-test-005824", "entities": [{"text": "Kıbrıs", "type": "LOC", "score": 0.9946}, {"text": "Turabi", "type": "PER", "score": 0.9936}, {"text": "Damla", "type": "PER", "score": 0.9972}, {"text": "Adem", "type": "PER", "score": 0.9992}, {"text": "Anıl", "type": "PER", "score": 0.9949}, {"text": "Hilmi Cem", "type": "PER", "score": 0.9925}, {"text": "Nagihan", "type": "PER", "score": 0.9963}, {"text": "Adem", "type": "PER", "score": 0.9988}, {"text": "Nagihan", "type": "PER", "score": 0.9946}]}
+{"id": "tr_news-test-001766", "entities": [{"text": "Mardin", "type": "LOC", "score": 0.9991}, {"text": "Savur", "type": "LOC", "score": 0.9964}]}
+{"id": "tr_news-test-001604", "entities": [{"text": "Malatya", "type": "LOC", "score": 0.9977}]}
+{"id": "tr_news-test-006569", "entities": [{"text": "Ağbal", "type": "PER", "score": 0.993}]}
+{"id": "tr_news-test-001675", "entities": [{"text": "Alman Film Kontrol Derneği", "type": "ORG", "score": 0.9957}, {"text": "İsrail", "type": "LOC", "score": 0.9981}, {"text": "Filistin", "type": "LOC", "score": 0.995}, {"text": "Pera Film", "type": "ORG", "score": 0.9872}]}
+{"id": "tr_news-test-006211", "entities": [{"text": "Liverpool", "type": "ORG", "score": 0.9893}, {"text": "Crystal Palace", "type": "ORG", "score": 0.9982}]}
+{"id": "tr_news-test-014701", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9987}, {"text": "Paul Walker", "type": "PER", "score": 0.9972}, {"text": "Los Angeles", "type": "LOC", "score": 0.9964}]}
+{"id": "tr_news-test-005951", "entities": [{"text": "Kadıköy", "type": "LOC", "score": 0.9951}]}
+{"id": "tr_news-test-010458", "entities": []}
+{"id": "tr_news-test-004575", "entities": [{"text": "PKK", "type": "ORG", "score": 0.9991}, {"text": "Sabri Ok", "type": "PER", "score": 0.9893}, {"text": "Öcalan", "type": "PER", "score": 0.9993}]}
+{"id": "tr_news-test-013995", "entities": [{"text": "Turhan", "type": "PER", "score": 0.9977}, {"text": "İstanbul", "type": "LOC", "score": 0.8285}, {"text": "İstanbul Havalimanı", "type": "LOC", "score": 0.9962}]}
+{"id": "tr_news-test-000752", "entities": [{"text": "Disney", "type": "ORG", "score": 0.9964}, {"text": "Miramax", "type": "ORG", "score": 0.9386}]}
+{"id": "tr_news-test-012645", "entities": [{"text": "Tekirdağ", "type": "LOC", "score": 0.9968}, {"text": "Malkara", "type": "LOC", "score": 0.9869}, {"text": "Niyazi Karayanık", "type": "PER", "score": 0.9872}]}
+{"id": "tr_news-test-007952", "entities": [{"text": "RIM", "type": "ORG", "score": 0.9912}, {"text": "DEVCON", "type": "ORG", "score": 0.9969}, {"text": "ABD", "type": "LOC", "score": 0.9988}]}
+{"id": "tr_news-test-009297", "entities": [{"text": "Uşak Arkeoloji Müzesi", "type": "ORG", "score": 0.9967}, {"text": "Almanya", "type": "LOC", "score": 0.9903}, {"text": "Türkiye", "type": "LOC", "score": 0.993}]}
+{"id": "tr_news-test-002160", "entities": [{"text": "Erzurum", "type": "LOC", "score": 0.996}]}
+{"id": "tr_news-test-006546", "entities": [{"text": "Norfolk", "type": "LOC", "score": 0.9991}, {"text": "Joy Tomkins", "type": "PER", "score": 0.994}]}
+{"id": "tr_news-test-001367", "entities": [{"text": "İzmir", "type": "LOC", "score": 0.9962}, {"text": "Ege Üniversitesi", "type": "ORG", "score": 0.9976}, {"text": "FETÖ", "type": "ORG", "score": 0.895}, {"text": "PDY", "type": "ORG", "score": 0.506}]}
+{"id": "tr_news-test-009573", "entities": [{"text": "Bingöl", "type": "LOC", "score": 0.9968}, {"text": "Elazığ", "type": "LOC", "score": 0.9964}]}
+{"id": "tr_news-test-005072", "entities": [{"text": "Koç Holding Yönetim Kurulu", "type": "ORG", "score": 0.9621}, {"text": "Mustafa Koç", "type": "PER", "score": 0.9924}]}
+{"id": "tr_news-test-014381", "entities": [{"text": "Budapeşte", "type": "LOC", "score": 0.998}, {"text": "Doğu Tren İstasyonu", "type": "LOC", "score": 0.997}, {"text": "MAV", "type": "ORG", "score": 0.6442}, {"text": "Batı Avrupa", "type": "LOC", "score": 0.8346}]}
+{"id": "tr_news-test-010891", "entities": [{"text": "Yalvaç Ural", "type": "PER", "score": 0.9975}, {"text": "Feridun Oral", "type": "PER", "score": 0.995}, {"text": "Yapı Kredi Yayınları", "type": "ORG", "score": 0.9938}]}
+{"id": "tr_news-test-010710", "entities": []}
+{"id": "tr_news-test-015359", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9984}]}
+{"id": "tr_news-test-014953", "entities": [{"text": "Irak", "type": "LOC", "score": 0.9992}, {"text": "Almanya", "type": "LOC", "score": 0.9922}]}
+{"id": "tr_news-test-006257", "entities": [{"text": "Bravo Tekstil", "type": "ORG", "score": 0.9959}, {"text": "Zara", "type": "ORG", "score": 0.6609}]}
+{"id": "tr_news-test-010009", "entities": [{"text": "Jennifer Aniston", "type": "PER", "score": 0.9984}, {"text": "CBS Sunday Morning", "type": "ORG", "score": 0.9502}, {"text": "Brad Pitt", "type": "PER", "score": 0.9981}]}
+{"id": "tr_news-test-003320", "entities": [{"text": "Meclis", "type": "ORG", "score": 0.9877}, {"text": "Meclis", "type": "ORG", "score": 0.9833}]}
+{"id": "tr_news-test-012215", "entities": [{"text": "Burcu Özbaran", "type": "PER", "score": 0.9662}]}
+{"id": "tr_news-test-001206", "entities": [{"text": "Gül", "type": "PER", "score": 0.9989}, {"text": "İstanbul 29 Mayıs Üniversitesi", "type": "ORG", "score": 0.9974}, {"text": "Türkiye", "type": "LOC", "score": 0.997}, {"text": "YÖK", "type": "ORG", "score": 0.9944}]}
+{"id": "tr_news-test-000792", "entities": [{"text": "Bülent Arınç", "type": "PER", "score": 0.9861}, {"text": "CHP", "type": "ORG", "score": 0.9989}, {"text": "MHP", "type": "ORG", "score": 0.9987}]}
+{"id": "tr_news-test-011461", "entities": [{"text": "Ermenistan", "type": "LOC", "score": 0.999}, {"text": "Serj Sarkisyan", "type": "PER", "score": 0.999}, {"text": "Londra", "type": "LOC", "score": 0.9985}, {"text": "Armen Sarkisyan", "type": "PER", "score": 0.998}]}
+{"id": "tr_news-test-003937", "entities": [{"text": "Çukurova Üniversitesi Balcalı", "type": "ORG", "score": 0.9887}, {"text": "Yusuf Can Şahinoğlu", "type": "PER", "score": 0.9915}]}
+{"id": "tr_news-test-013403", "entities": [{"text": "Sağlık Bakanlığı", "type": "ORG", "score": 0.9974}]}
+{"id": "tr_news-test-005003", "entities": []}
+{"id": "tr_news-test-001383", "entities": [{"text": "Yozgat İdare Mahkemesi", "type": "ORG", "score": 0.9891}, {"text": "Kırşehir", "type": "LOC", "score": 0.9973}, {"text": "Gül Kitabevi", "type": "ORG", "score": 0.994}]}
+{"id": "tr_news-test-014840", "entities": [{"text": "Başakşehir", "type": "ORG", "score": 0.9902}, {"text": "Emre Belözoğlu", "type": "PER", "score": 0.9984}]}
+{"id": "tr_news-test-004024", "entities": [{"text": "David Yates", "type": "PER", "score": 0.9928}, {"text": "ABD", "type": "LOC", "score": 0.999}, {"text": "Harry", "type": "PER", "score": 0.9979}, {"text": "Voldemort", "type": "PER", "score": 0.9932}]}
+{"id": "tr_news-test-015035", "entities": [{"text": "Milli Piyango", "type": "ORG", "score": 0.9129}]}
+{"id": "tr_news-test-001746", "entities": [{"text": "Çavuşoğlu", "type": "PER", "score": 0.9982}, {"text": "Lavrov", "type": "PER", "score": 0.993}, {"text": "Antalya", "type": "LOC", "score": 0.9929}]}
+{"id": "tr_news-test-006572", "entities": [{"text": "Edirne", "type": "LOC", "score": 0.9986}, {"text": "Uzunköprü", "type": "LOC", "score": 0.9972}, {"text": "M.T.", "type": "PER", "score": 0.985}]}
+{"id": "tr_news-test-004805", "entities": [{"text": "Müezzinoğlu", "type": "PER", "score": 0.9954}]}
+{"id": "tr_news-test-007848", "entities": [{"text": "İspanya", "type": "LOC", "score": 0.9992}, {"text": "Arrigorriaga", "type": "LOC", "score": 0.9987}, {"text": "Easy Gym", "type": "ORG", "score": 0.9085}]}
+{"id": "tr_news-test-011014", "entities": [{"text": "Nef", "type": "ORG", "score": 0.9926}, {"text": "Nef", "type": "ORG", "score": 0.956}, {"text": "Ortayaka", "type": "LOC", "score": 0.557}]}
+{"id": "tr_news-test-014464", "entities": [{"text": "Çetin Saner", "type": "PER", "score": 0.995}, {"text": "Meral Akşener", "type": "PER", "score": 0.995}, {"text": "Hayri Bülent Alpkaya", "type": "PER", "score": 0.9967}, {"text": "Çiller", "type": "PER", "score": 0.9966}]}
+{"id": "tr_news-test-006313", "entities": [{"text": "Türk", "type": "PER", "score": 0.7917}, {"text": "BDP", "type": "ORG", "score": 0.999}, {"text": "Demirtaş", "type": "PER", "score": 0.9971}]}
+{"id": "tr_news-test-002816", "entities": [{"text": "Göztepe", "type": "ORG", "score": 0.9918}, {"text": "Gençlerbirliği", "type": "ORG", "score": 0.997}]}
+{"id": "tr_news-test-006404", "entities": [{"text": "YÖK", "type": "ORG", "score": 0.9963}, {"text": "YÖK", "type": "ORG", "score": 0.9918}]}
+{"id": "tr_news-test-006149", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9987}, {"text": "Kızılcahamam", "type": "LOC", "score": 0.9973}]}
+{"id": "tr_news-test-003620", "entities": [{"text": "Cenk Tosun", "type": "PER", "score": 0.9946}]}
+{"id": "tr_news-test-011621", "entities": [{"text": "Darüşşafaka Doğuş", "type": "ORG", "score": 0.9989}, {"text": "İstanbul BBSK", "type": "ORG", "score": 0.9982}, {"text": "Clyburn", "type": "PER", "score": 0.9856}, {"text": "Moerman", "type": "PER", "score": 0.9922}]}
+{"id": "tr_news-test-004617", "entities": [{"text": "Brüksel", "type": "LOC", "score": 0.9955}]}
+{"id": "tr_news-test-012170", "entities": [{"text": "THY Euroleague", "type": "ORG", "score": 0.9831}, {"text": "Fenerbahçe", "type": "ORG", "score": 0.9982}, {"text": "Anadolu Efes", "type": "ORG", "score": 0.998}, {"text": "Darüşşafaka", "type": "ORG", "score": 0.9983}]}
+{"id": "tr_news-test-011854", "entities": [{"text": "Kuzey Buz Denizi", "type": "LOC", "score": 0.9896}, {"text": "Vladivostok", "type": "LOC", "score": 0.999}, {"text": "St. Petersburg", "type": "LOC", "score": 0.9921}]}
+{"id": "tr_news-test-011230", "entities": [{"text": "FETÖ", "type": "ORG", "score": 0.9939}, {"text": "Sami Boydak", "type": "PER", "score": 0.9946}]}
+{"id": "tr_news-test-001240", "entities": [{"text": "Galatasaray Odeabank", "type": "ORG", "score": 0.9983}, {"text": "Fenerbahçe", "type": "ORG", "score": 0.998}]}
+{"id": "tr_news-test-010551", "entities": [{"text": "Francis", "type": "PER", "score": 0.9946}, {"text": "San Pietro Meydanı", "type": "LOC", "score": 0.9974}]}
+{"id": "tr_news-test-011001", "entities": [{"text": "Adil Öksüz", "type": "PER", "score": 0.9963}]}
+{"id": "tr_news-test-002959", "entities": [{"text": "İkitelli", "type": "LOC", "score": 0.997}, {"text": "Erkan Sezer", "type": "PER", "score": 0.8607}]}
+{"id": "tr_news-test-009258", "entities": [{"text": "Paris", "type": "LOC", "score": 0.8854}, {"text": "Joann Sfar", "type": "PER", "score": 0.991}]}
+{"id": "tr_news-test-012635", "entities": [{"text": "İzmir", "type": "LOC", "score": 0.9908}, {"text": "Menemen", "type": "LOC", "score": 0.956}, {"text": "Atatürk", "type": "PER", "score": 0.9975}, {"text": "El-Kaide", "type": "ORG", "score": 0.9942}, {"text": "C.A.K.", "type": "PER", "score": 0.9346}]}
+{"id": "tr_news-test-004232", "entities": [{"text": "Amasya", "type": "LOC", "score": 0.9967}, {"text": "Ömer ve Şerife Aktürk", "type": "PER", "score": 0.9864}]}
+{"id": "tr_news-test-002831", "entities": [{"text": "Gaziantep", "type": "LOC", "score": 0.999}]}
+{"id": "tr_news-test-008002", "entities": [{"text": "D", "type": "LOC", "score": 0.9024}, {"text": "Karayolu", "type": "LOC", "score": 0.9044}, {"text": "Cüneyt Fehmi Korkmaz", "type": "PER", "score": 0.9984}]}
+{"id": "tr_news-test-006561", "entities": []}
+{"id": "tr_news-test-004668", "entities": []}
+{"id": "tr_news-test-011090", "entities": [{"text": "İsrail", "type": "LOC", "score": 0.9838}, {"text": "Bnei Barak", "type": "LOC", "score": 0.9955}]}
+{"id": "tr_news-test-011935", "entities": [{"text": "BTK", "type": "ORG", "score": 0.9984}]}
+{"id": "tr_news-test-009656", "entities": [{"text": "Monte Carlo Balesi", "type": "ORG", "score": 0.9948}, {"text": "İKSV", "type": "ORG", "score": 0.9978}, {"text": "Zorlu PSM", "type": "ORG", "score": 0.9979}, {"text": "Kuğu Gölü", "type": "LOC", "score": 0.8199}, {"text": "Zorlu PSM", "type": "ORG", "score": 0.9981}]}
+{"id": "tr_news-test-003795", "entities": [{"text": "ÖDP", "type": "ORG", "score": 0.9984}, {"text": "Erdoğan", "type": "PER", "score": 0.9916}]}
+{"id": "tr_news-test-011874", "entities": [{"text": "Las Vegas", "type": "LOC", "score": 0.9965}, {"text": "Stephen Paddock", "type": "PER", "score": 0.9957}]}
+{"id": "tr_news-test-005615", "entities": [{"text": "Suudi Arabistan", "type": "LOC", "score": 0.9924}, {"text": "Cemal Kaşıkçı", "type": "PER", "score": 0.9787}, {"text": "Muhammed bin Selman", "type": "PER", "score": 0.9966}]}
+{"id": "tr_news-test-014617", "entities": []}
+{"id": "tr_news-test-013321", "entities": [{"text": "Ulubağ Mahallesi", "type": "LOC", "score": 0.9967}, {"text": "Yıldızlı", "type": "PER", "score": 0.9842}, {"text": "Mustafa Öneş", "type": "PER", "score": 0.9947}]}
+{"id": "tr_news-test-013454", "entities": [{"text": "TBMM", "type": "ORG", "score": 0.9969}, {"text": "Toptan", "type": "PER", "score": 0.9975}, {"text": "ABD", "type": "LOC", "score": 0.9989}, {"text": "Obama", "type": "PER", "score": 0.9948}, {"text": "Meclis", "type": "ORG", "score": 0.9955}]}
+{"id": "tr_news-test-000966", "entities": [{"text": "İpsos", "type": "ORG", "score": 0.6725}, {"text": "Reuters", "type": "ORG", "score": 0.9095}]}
+{"id": "tr_news-test-003956", "entities": [{"text": "Toyota", "type": "ORG", "score": 0.9976}]}
+{"id": "tr_news-test-014250", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9992}, {"text": "Deniz Baykal", "type": "PER", "score": 0.9962}, {"text": "Türkiye", "type": "LOC", "score": 0.9984}, {"text": "CHP", "type": "ORG", "score": 0.9992}]}
+{"id": "tr_news-test-000556", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.972}]}
+{"id": "tr_news-test-013956", "entities": [{"text": "Bentderesi Caddesi", "type": "LOC", "score": 0.9979}]}
+{"id": "tr_news-test-005460", "entities": [{"text": "WPA", "type": "ORG", "score": 0.8625}]}
+{"id": "tr_news-test-006937", "entities": [{"text": "Akmerkez GYO", "type": "ORG", "score": 0.9982}, {"text": "KAP", "type": "ORG", "score": 0.9948}]}
+{"id": "tr_news-test-004630", "entities": [{"text": "BM", "type": "ORG", "score": 0.9978}, {"text": "Erdoğan", "type": "PER", "score": 0.9988}]}
+{"id": "tr_news-test-001146", "entities": [{"text": "Emin Güven", "type": "PER", "score": 0.8991}, {"text": "Muhafız Alayı", "type": "ORG", "score": 0.985}, {"text": "Marmaris", "type": "LOC", "score": 0.9922}, {"text": "Ali Yazıcı", "type": "PER", "score": 0.9755}]}
+{"id": "tr_news-test-003644", "entities": [{"text": "Taliban", "type": "ORG", "score": 0.9983}, {"text": "Celalabad", "type": "LOC", "score": 0.9977}, {"text": "NATO", "type": "ORG", "score": 0.9984}]}
+{"id": "tr_news-test-009833", "entities": [{"text": "TFF", "type": "ORG", "score": 0.9989}, {"text": "Galatasaray", "type": "ORG", "score": 0.9992}, {"text": "Fenerbahçe", "type": "ORG", "score": 0.9989}, {"text": "Bakü", "type": "LOC", "score": 0.978}, {"text": "Azerbaycan Futbol Federasyonu", "type": "ORG", "score": 0.9939}]}
+{"id": "tr_news-test-015205", "entities": [{"text": "UCM Savcılığı", "type": "ORG", "score": 0.9939}, {"text": "İsrail", "type": "LOC", "score": 0.9987}, {"text": "Mavi Marmara", "type": "LOC", "score": 0.8802}, {"text": "İHH", "type": "ORG", "score": 0.9981}]}
+{"id": "tr_news-test-012443", "entities": [{"text": "Liverpool", "type": "LOC", "score": 0.985}, {"text": "Warrior", "type": "ORG", "score": 0.9788}, {"text": "İngiltere", "type": "LOC", "score": 0.9993}]}
+{"id": "tr_news-test-005447", "entities": [{"text": "Antalya", "type": "LOC", "score": 0.9985}]}
+{"id": "tr_news-test-003674", "entities": [{"text": "Osman Baydemir", "type": "PER", "score": 0.9976}]}
+{"id": "tr_news-test-011357", "entities": [{"text": "Kilis", "type": "LOC", "score": 0.9993}, {"text": "Elbeyli", "type": "LOC", "score": 0.9949}, {"text": "Suriye", "type": "LOC", "score": 0.9991}, {"text": "Türkiye", "type": "LOC", "score": 0.9987}, {"text": "IŞİD", "type": "ORG", "score": 0.9975}]}
+{"id": "tr_news-test-008642", "entities": [{"text": "Türk Hava Kurumu", "type": "ORG", "score": 0.9979}, {"text": "Osman Yıldırım", "type": "PER", "score": 0.9347}]}
+{"id": "tr_news-test-006842", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9988}, {"text": "Avrupa", "type": "LOC", "score": 0.9981}, {"text": "Kuzey Amerika", "type": "LOC", "score": 0.9704}]}
+{"id": "tr_news-test-015346", "entities": [{"text": "Sofya", "type": "LOC", "score": 0.9915}]}
+{"id": "tr_news-test-011141", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9991}]}
+{"id": "tr_news-test-007942", "entities": [{"text": "Galatasaray", "type": "ORG", "score": 0.9992}, {"text": "Goran Pandev", "type": "PER", "score": 0.9945}, {"text": "Sampdoria", "type": "LOC", "score": 0.64}, {"text": "Fiorentina", "type": "LOC", "score": 0.9407}, {"text": "Torino", "type": "LOC", "score": 0.9905}]}
+{"id": "tr_news-test-002470", "entities": [{"text": "Gökhan Tepe", "type": "PER", "score": 0.9969}, {"text": "Eskişehir", "type": "LOC", "score": 0.997}]}
+{"id": "tr_news-test-004581", "entities": [{"text": "Cevher P.", "type": "PER", "score": 0.982}, {"text": "R.D.", "type": "PER", "score": 0.9873}]}
+{"id": "tr_news-test-002415", "entities": [{"text": "İDO", "type": "ORG", "score": 0.998}, {"text": "BUDO", "type": "ORG", "score": 0.9985}, {"text": "İstanbul Şehir Hatları", "type": "ORG", "score": 0.998}]}
+{"id": "tr_news-test-004264", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9993}]}
+{"id": "tr_news-test-012918", "entities": [{"text": "Sudan", "type": "LOC", "score": 0.9979}, {"text": "el-Beşir", "type": "PER", "score": 0.9962}, {"text": "Suriye", "type": "LOC", "score": 0.9989}, {"text": "Şam", "type": "LOC", "score": 0.9954}, {"text": "Beşar Esad", "type": "PER", "score": 0.9973}]}
+{"id": "tr_news-test-009732", "entities": [{"text": "İTO", "type": "ORG", "score": 0.9966}, {"text": "İstanbul", "type": "LOC", "score": 0.9988}]}
+{"id": "tr_news-test-009345", "entities": [{"text": "Juncker", "type": "PER", "score": 0.9929}, {"text": "Türkiye", "type": "LOC", "score": 0.9987}, {"text": "Bulgaristan", "type": "LOC", "score": 0.9987}, {"text": "AB", "type": "ORG", "score": 0.9982}, {"text": "Türkiye", "type": "LOC", "score": 0.9988}]}
+{"id": "tr_news-test-004544", "entities": [{"text": "Walter Fleischhacker", "type": "PER", "score": 0.994}]}
+{"id": "tr_news-test-012955", "entities": [{"text": "Murat Boz", "type": "PER", "score": 0.993}, {"text": "Aslı Enver", "type": "PER", "score": 0.9964}]}
+{"id": "tr_news-test-010130", "entities": [{"text": "Ekrem Dereli", "type": "PER", "score": 0.9926}]}
+{"id": "tr_news-test-007412", "entities": [{"text": "Muniş Bansal", "type": "PER", "score": 0.9977}]}
+{"id": "tr_news-test-010112", "entities": [{"text": "Charles", "type": "PER", "score": 0.998}, {"text": "Camilla Parker Bowles", "type": "PER", "score": 0.995}]}
+{"id": "tr_news-test-006906", "entities": [{"text": "Borussia Dortmund", "type": "ORG", "score": 0.9989}, {"text": "Galatasaray", "type": "ORG", "score": 0.9993}, {"text": "Kevin Grosskreutz", "type": "PER", "score": 0.994}, {"text": "FIFA", "type": "ORG", "score": 0.9982}]}
+{"id": "tr_news-test-006262", "entities": [{"text": "Andy Murray", "type": "PER", "score": 0.9966}, {"text": "Avustralya", "type": "LOC", "score": 0.9213}, {"text": "Tomas Berdych", "type": "PER", "score": 0.997}]}
+{"id": "tr_news-test-003790", "entities": []}
+{"id": "tr_news-test-002393", "entities": [{"text": "Höccet Bostancı", "type": "PER", "score": 0.9596}]}
+{"id": "tr_news-test-008826", "entities": [{"text": "Kastamonu", "type": "LOC", "score": 0.9991}, {"text": "Hanönü", "type": "LOC", "score": 0.9973}]}
+{"id": "tr_news-test-008543", "entities": [{"text": "Başakşehir", "type": "LOC", "score": 0.9882}]}
+{"id": "tr_news-test-001574", "entities": []}
+{"id": "tr_news-test-013108", "entities": [{"text": "BKM", "type": "ORG", "score": 0.9973}, {"text": "Bakırköy", "type": "LOC", "score": 0.9949}]}
+{"id": "tr_news-test-000816", "entities": [{"text": "Fenerbahçe", "type": "ORG", "score": 0.9991}, {"text": "Vitor Pereira", "type": "PER", "score": 0.9989}, {"text": "Marsilya", "type": "ORG", "score": 0.9007}]}
+{"id": "tr_news-test-014943", "entities": [{"text": "Keisuke Aiso", "type": "PER", "score": 0.9972}]}
+{"id": "tr_news-test-001899", "entities": [{"text": "Ünal Karaman", "type": "PER", "score": 0.9844}, {"text": "Sivas", "type": "LOC", "score": 0.9829}]}
+{"id": "tr_news-test-002645", "entities": [{"text": "Şırnak", "type": "LOC", "score": 0.9983}, {"text": "Cizre", "type": "LOC", "score": 0.9667}, {"text": "Bursa", "type": "LOC", "score": 0.9982}]}
+{"id": "tr_news-test-010871", "entities": [{"text": "Yeşim Cimcoz", "type": "PER", "score": 0.9979}, {"text": "Yitik Ülke Yayınları", "type": "ORG", "score": 0.9824}]}
+{"id": "tr_news-test-002769", "entities": [{"text": "ESO", "type": "ORG", "score": 0.5356}]}
+{"id": "tr_news-test-013729", "entities": [{"text": "Robert Fisk", "type": "PER", "score": 0.9953}, {"text": "Batı", "type": "LOC", "score": 0.9942}, {"text": "Türkiye", "type": "LOC", "score": 0.9986}, {"text": "AB", "type": "ORG", "score": 0.9964}]}
+{"id": "tr_news-test-011801", "entities": [{"text": "Barcelona", "type": "ORG", "score": 0.9958}, {"text": "Arsenal", "type": "ORG", "score": 0.9971}, {"text": "Cesc Fabregas", "type": "PER", "score": 0.998}]}
+{"id": "tr_news-test-007301", "entities": [{"text": "Davutoğlu", "type": "PER", "score": 0.9985}, {"text": "Kilis", "type": "LOC", "score": 0.9958}, {"text": "PKK", "type": "ORG", "score": 0.9988}, {"text": "IŞİD", "type": "ORG", "score": 0.9967}, {"text": "Esad", "type": "PER", "score": 0.9432}]}
+{"id": "tr_news-test-010332", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9964}, {"text": "İspanya", "type": "LOC", "score": 0.9982}, {"text": "AB", "type": "ORG", "score": 0.9981}, {"text": "Suriye", "type": "LOC", "score": 0.9987}]}
+{"id": "tr_news-test-001101", "entities": [{"text": "Sol Campbell", "type": "PER", "score": 0.9914}, {"text": "Londra Belediye Başkanlığı", "type": "ORG", "score": 0.9939}, {"text": "Muhafazakar Parti", "type": "ORG", "score": 0.999}]}
+{"id": "tr_news-test-006652", "entities": [{"text": "Vakıflar Genel Müdürlüğünce", "type": "ORG", "score": 0.9939}, {"text": "Enez Fatih Camisi", "type": "LOC", "score": 0.9548}, {"text": "Medrese", "type": "LOC", "score": 0.8162}]}
+{"id": "tr_news-test-006599", "entities": [{"text": "Alkazar Sineması", "type": "ORG", "score": 0.6721}]}
+{"id": "tr_news-test-010324", "entities": [{"text": "Işık Akgün", "type": "PER", "score": 0.9744}, {"text": "Türkiye", "type": "LOC", "score": 0.9987}]}
+{"id": "tr_news-test-008106", "entities": [{"text": "Gül", "type": "PER", "score": 0.9992}, {"text": "YTÜ", "type": "ORG", "score": 0.9769}]}
+{"id": "tr_news-test-009167", "entities": [{"text": "Kesap", "type": "LOC", "score": 0.9906}, {"text": "Türkiye", "type": "LOC", "score": 0.9984}]}
+{"id": "tr_news-test-004345", "entities": [{"text": "Rio", "type": "LOC", "score": 0.9544}, {"text": "Ramil Guliyev", "type": "PER", "score": 0.9979}, {"text": "Usain Bolt", "type": "PER", "score": 0.9984}]}
+{"id": "tr_news-test-009594", "entities": [{"text": "Avrupa Genel Mahkemesi", "type": "ORG", "score": 0.9912}, {"text": "Mübarek", "type": "PER", "score": 0.9978}, {"text": "AB", "type": "ORG", "score": 0.998}]}
+{"id": "tr_news-test-014934", "entities": [{"text": "İran", "type": "LOC", "score": 0.9986}, {"text": "Ruhani", "type": "PER", "score": 0.9962}, {"text": "ABD", "type": "LOC", "score": 0.997}]}
+{"id": "tr_news-test-000203", "entities": [{"text": "Mert Altınel", "type": "PER", "score": 0.9856}]}
+{"id": "tr_news-test-011797", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9991}]}
+{"id": "tr_news-test-012491", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9992}, {"text": "İnce", "type": "PER", "score": 0.9976}, {"text": "İzmir", "type": "LOC", "score": 0.9955}, {"text": "Kocaoğlu", "type": "PER", "score": 0.9843}]}
+{"id": "tr_news-test-001982", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9991}, {"text": "Öztrak", "type": "PER", "score": 0.9982}, {"text": "TÜİK", "type": "ORG", "score": 0.995}, {"text": "YİK", "type": "ORG", "score": 0.8954}, {"text": "Erdoğan", "type": "PER", "score": 0.9978}, {"text": "Trump", "type": "PER", "score": 0.9957}]}
+{"id": "tr_news-test-011822", "entities": [{"text": "Malezya", "type": "LOC", "score": 0.9991}, {"text": "FETÖ", "type": "ORG", "score": 0.9981}, {"text": "İsmet Özçelik", "type": "PER", "score": 0.991}]}
+{"id": "tr_news-test-015348", "entities": [{"text": "Mardin", "type": "LOC", "score": 0.9981}, {"text": "Şanlıurfa", "type": "LOC", "score": 0.9975}, {"text": "Mardin", "type": "LOC", "score": 0.998}]}
+{"id": "tr_news-test-009311", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9991}, {"text": "Johannesburg", "type": "LOC", "score": 0.9961}]}
+{"id": "tr_news-test-013023", "entities": [{"text": "Buket Uzuner", "type": "PER", "score": 0.9972}, {"text": "Kadıköy", "type": "LOC", "score": 0.9967}, {"text": "Beşiktaş İskelesi", "type": "LOC", "score": 0.7999}, {"text": "Baylan", "type": "LOC", "score": 0.9961}, {"text": "Moda", "type": "LOC", "score": 0.995}]}
+{"id": "tr_news-test-004614", "entities": []}
+{"id": "tr_news-test-013325", "entities": []}
+{"id": "tr_news-test-011106", "entities": [{"text": "Ciner Grubu", "type": "ORG", "score": 0.9811}, {"text": "İzlanda", "type": "LOC", "score": 0.9842}]}
+{"id": "tr_news-test-005885", "entities": [{"text": "Kadıköy", "type": "LOC", "score": 0.9967}]}
+{"id": "tr_news-test-001931", "entities": []}
+{"id": "tr_news-test-005077", "entities": [{"text": "Hollanda", "type": "LOC", "score": 0.9959}, {"text": "Rotterdam", "type": "LOC", "score": 0.9904}, {"text": "Fatma Betül Sayan Kaya", "type": "PER", "score": 0.9978}]}
+{"id": "tr_news-test-007517", "entities": [{"text": "Sivas", "type": "LOC", "score": 0.9989}]}
+{"id": "tr_news-test-002739", "entities": [{"text": "Şanlıurfa", "type": "LOC", "score": 0.9993}, {"text": "Y.Ç.", "type": "PER", "score": 0.9388}, {"text": "A.B.", "type": "PER", "score": 0.9567}]}
+{"id": "tr_news-test-007853", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9991}, {"text": "Engin Altay", "type": "PER", "score": 0.9847}, {"text": "YSK", "type": "ORG", "score": 0.9983}, {"text": "AKP", "type": "ORG", "score": 0.9991}]}
+{"id": "tr_news-test-000058", "entities": [{"text": "AKP", "type": "ORG", "score": 0.999}, {"text": "Sakarya", "type": "LOC", "score": 0.9964}, {"text": "Fevzi Kılıç", "type": "PER", "score": 0.9787}, {"text": "Şaban Dişli", "type": "PER", "score": 0.9857}, {"text": "Erdoğan", "type": "PER", "score": 0.9775}]}
+{"id": "tr_news-test-012514", "entities": [{"text": "Buğday Derneği", "type": "ORG", "score": 0.9981}]}
+{"id": "tr_news-test-015194", "entities": [{"text": "Kamu Görevlileri Hakem Kurulu", "type": "ORG", "score": 0.9955}]}
+{"id": "tr_news-test-012473", "entities": [{"text": "Eto'o", "type": "PER", "score": 0.6946}, {"text": "Rıza Çalımbay", "type": "PER", "score": 0.9985}]}
+{"id": "tr_news-test-004557", "entities": [{"text": "Ahmet Bulut", "type": "PER", "score": 0.9519}, {"text": "Deportivo", "type": "ORG", "score": 0.983}, {"text": "Fenerbahçe", "type": "ORG", "score": 0.9978}]}
+{"id": "tr_news-test-008667", "entities": [{"text": "Nobel", "type": "ORG", "score": 0.529}]}
+{"id": "tr_news-test-013212", "entities": [{"text": "Naftogaz", "type": "ORG", "score": 0.9924}, {"text": "Kobolev", "type": "PER", "score": 0.9894}, {"text": "Gazprom", "type": "ORG", "score": 0.9977}]}
+{"id": "tr_news-test-003085", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9987}]}
+{"id": "tr_news-test-008791", "entities": [{"text": "Uludağ", "type": "ORG", "score": 0.9871}, {"text": "Hande Özyürek", "type": "PER", "score": 0.9865}]}
+{"id": "tr_news-test-001843", "entities": [{"text": "Nurdan Paker", "type": "PER", "score": 0.9857}]}
+{"id": "tr_news-test-015103", "entities": [{"text": "Hollanda Güvenlik Araştırma Konseyi", "type": "ORG", "score": 0.9958}]}
+{"id": "tr_news-test-010832", "entities": [{"text": "İzmir", "type": "LOC", "score": 0.9981}, {"text": "35.", "type": "LOC", "score": 0.5161}]}
+{"id": "tr_news-test-005161", "entities": []}
+{"id": "tr_news-test-014597", "entities": [{"text": "Adalet", "type": "ORG", "score": 0.8307}, {"text": "Adli Tıp Kurumu", "type": "ORG", "score": 0.9973}]}
+{"id": "tr_news-test-011072", "entities": [{"text": "Miami Üniversitesi", "type": "ORG", "score": 0.9969}]}
+{"id": "tr_news-test-010548", "entities": [{"text": "Soylu", "type": "PER", "score": 0.999}, {"text": "Erdoğan", "type": "PER", "score": 0.9962}, {"text": "CHP", "type": "ORG", "score": 0.9988}, {"text": "Tezcan", "type": "PER", "score": 0.9934}]}
+{"id": "tr_news-test-003435", "entities": [{"text": "TEDA", "type": "ORG", "score": 0.6121}]}
+{"id": "tr_news-test-006466", "entities": [{"text": "Virgin Galactic", "type": "ORG", "score": 0.9965}, {"text": "SpaceX", "type": "ORG", "score": 0.9933}, {"text": "World View", "type": "ORG", "score": 0.9953}]}
+{"id": "tr_news-test-013221", "entities": [{"text": "Bulgaristan", "type": "LOC", "score": 0.9977}, {"text": "Radev", "type": "PER", "score": 0.9968}]}
+{"id": "tr_news-test-002797", "entities": [{"text": "İskenderun Körfezi", "type": "LOC", "score": 0.9882}]}
+{"id": "tr_news-test-009353", "entities": [{"text": "Galatasaray", "type": "ORG", "score": 0.9987}, {"text": "Ünal Aysal", "type": "PER", "score": 0.996}, {"text": "Şampiyonlar Ligi", "type": "ORG", "score": 0.9025}]}
+{"id": "tr_news-test-013498", "entities": [{"text": "Miktat Kadıoğlu", "type": "PER", "score": 0.998}, {"text": "Rıfat Çığ", "type": "PER", "score": 0.9975}, {"text": "Türkiye", "type": "LOC", "score": 0.9978}, {"text": "NTV", "type": "ORG", "score": 0.9929}]}
+{"id": "tr_news-test-009190", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.999}]}
+{"id": "tr_news-test-000009", "entities": [{"text": "Adem Ljajic", "type": "PER", "score": 0.998}, {"text": "Galatasaray", "type": "ORG", "score": 0.9991}]}
+{"id": "tr_news-test-010378", "entities": [{"text": "Trakya Üniversitesinin", "type": "ORG", "score": 0.9944}, {"text": "Edirne", "type": "LOC", "score": 0.9966}]}
+{"id": "tr_news-test-005612", "entities": [{"text": "Spor Toto 1.", "type": "ORG", "score": 0.8955}, {"text": "Gençlerbirliği", "type": "ORG", "score": 0.9983}, {"text": "Mert Nobre", "type": "PER", "score": 0.9958}, {"text": "Hatayspor", "type": "ORG", "score": 0.9963}]}
+{"id": "tr_news-test-008460", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9993}, {"text": "Kalın", "type": "PER", "score": 0.9911}]}
+{"id": "tr_news-test-000337", "entities": [{"text": "Bursa Tatlıcılar Odası", "type": "ORG", "score": 0.9948}, {"text": "Necip Daş", "type": "PER", "score": 0.9762}]}
+{"id": "tr_news-test-001936", "entities": [{"text": "HSK", "type": "ORG", "score": 0.9986}]}
+{"id": "tr_news-test-006281", "entities": [{"text": "YSK", "type": "ORG", "score": 0.9982}, {"text": "Mehmet Siyam Kesimoğlu", "type": "PER", "score": 0.9975}]}
+{"id": "tr_news-test-015245", "entities": [{"text": "Mardin", "type": "LOC", "score": 0.9989}, {"text": "Diyarbakır", "type": "LOC", "score": 0.999}, {"text": "Muş", "type": "LOC", "score": 0.9985}, {"text": "Varto", "type": "LOC", "score": 0.9949}, {"text": "Van", "type": "LOC", "score": 0.9974}]}
+{"id": "tr_news-test-014420", "entities": [{"text": "Kamil Furtun", "type": "PER", "score": 0.9977}, {"text": "Hanife Uzun", "type": "PER", "score": 0.9919}]}
+{"id": "tr_news-test-013988", "entities": []}
+{"id": "tr_news-test-005323", "entities": [{"text": "Ankara", "type": "LOC", "score": 0.9988}, {"text": "Damla Burçak Üngör", "type": "PER", "score": 0.9959}, {"text": "Hamdullah Sağlam", "type": "PER", "score": 0.9826}]}
+{"id": "tr_news-test-004137", "entities": [{"text": "Sur", "type": "LOC", "score": 0.9531}]}
+{"id": "tr_news-test-001000", "entities": []}
+{"id": "tr_news-test-004162", "entities": [{"text": "Kuzey Buz Denizi", "type": "LOC", "score": 0.9806}, {"text": "Rusya", "type": "LOC", "score": 0.9991}, {"text": "Greenpeace", "type": "ORG", "score": 0.9952}, {"text": "Gizem Akhan", "type": "PER", "score": 0.9926}]}
+{"id": "tr_news-test-015234", "entities": []}
+{"id": "tr_news-test-009837", "entities": []}
+{"id": "tr_news-test-001365", "entities": [{"text": "Malaga", "type": "ORG", "score": 0.9821}, {"text": "Barcelona", "type": "ORG", "score": 0.9632}, {"text": "Arda", "type": "PER", "score": 0.9987}]}
+{"id": "tr_news-test-001484", "entities": [{"text": "Şanlıurfa", "type": "LOC", "score": 0.9993}, {"text": "Hüseyin Alkan", "type": "PER", "score": 0.9867}]}
+{"id": "tr_news-test-012685", "entities": [{"text": "Fenerbahçe", "type": "ORG", "score": 0.999}, {"text": "Vitor Pereira", "type": "PER", "score": 0.9989}, {"text": "Robin van Persie", "type": "PER", "score": 0.9989}, {"text": "Braga", "type": "ORG", "score": 0.9898}]}
+{"id": "tr_news-test-008414", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9991}, {"text": "Obama", "type": "PER", "score": 0.9961}, {"text": "California", "type": "LOC", "score": 0.9952}]}
+{"id": "tr_news-test-014152", "entities": [{"text": "Et ve Süt Kurumu", "type": "ORG", "score": 0.9972}]}
+{"id": "tr_news-test-001200", "entities": [{"text": "Kütahya", "type": "LOC", "score": 0.9971}, {"text": "E.Ç.", "type": "PER", "score": 0.9758}, {"text": "M.E.Y.", "type": "PER", "score": 0.9775}]}
+{"id": "tr_news-test-013190", "entities": [{"text": "Göztepe", "type": "ORG", "score": 0.9814}, {"text": "Mehmet Sepil", "type": "PER", "score": 0.9922}, {"text": "Yılmaz Vural", "type": "PER", "score": 0.9872}]}
+{"id": "tr_news-test-009232", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9979}]}
+{"id": "tr_news-test-013279", "entities": [{"text": "TBMM", "type": "ORG", "score": 0.9968}, {"text": "Şahin", "type": "PER", "score": 0.9986}, {"text": "Anayasa Mahkemesi", "type": "ORG", "score": 0.9973}]}
+{"id": "tr_news-test-002176", "entities": [{"text": "Kemal Kılıçdaroğlu", "type": "PER", "score": 0.9916}]}
+{"id": "tr_news-test-002219", "entities": [{"text": "Batman", "type": "LOC", "score": 0.9995}, {"text": "Kozluk", "type": "LOC", "score": 0.9975}, {"text": "Fatih Aktoğa", "type": "PER", "score": 0.9958}, {"text": "Bekirhan Deresi", "type": "LOC", "score": 0.9953}]}
+{"id": "tr_news-test-011435", "entities": [{"text": "Texas", "type": "LOC", "score": 0.9985}, {"text": "Baytown", "type": "LOC", "score": 0.9989}]}
+{"id": "tr_news-test-008227", "entities": [{"text": "Volkswagen", "type": "ORG", "score": 0.9983}, {"text": "Audi", "type": "ORG", "score": 0.9963}, {"text": "Ducati", "type": "ORG", "score": 0.9938}]}
+{"id": "tr_news-test-009533", "entities": [{"text": "3. Havalimanı", "type": "LOC", "score": 0.9557}]}
+{"id": "tr_news-test-002860", "entities": [{"text": "Kanada", "type": "LOC", "score": 0.9993}, {"text": "Toronto", "type": "LOC", "score": 0.9988}, {"text": "DAEŞ", "type": "ORG", "score": 0.9926}]}
+{"id": "tr_news-test-004584", "entities": [{"text": "YEĞİTEK", "type": "ORG", "score": 0.9968}, {"text": "EBA", "type": "ORG", "score": 0.9863}]}
+{"id": "tr_news-test-009142", "entities": [{"text": "Donald Trump", "type": "PER", "score": 0.9923}, {"text": "ABC", "type": "ORG", "score": 0.9926}]}
+{"id": "tr_news-test-015135", "entities": [{"text": "TTB", "type": "ORG", "score": 0.9974}]}
+{"id": "tr_news-test-010506", "entities": [{"text": "Vodafone Türkiye", "type": "ORG", "score": 0.997}]}
+{"id": "tr_news-test-007320", "entities": [{"text": "İran", "type": "LOC", "score": 0.999}, {"text": "Netanyahu", "type": "PER", "score": 0.999}, {"text": "Benny Gantz", "type": "PER", "score": 0.9981}, {"text": "Netanyahu", "type": "PER", "score": 0.9986}]}
+{"id": "tr_news-test-003659", "entities": [{"text": "Poyrazköy", "type": "LOC", "score": 0.9967}, {"text": "Mustafa Turhan Ecevit", "type": "PER", "score": 0.9859}, {"text": "Ercüment Mertbir", "type": "PER", "score": 0.9897}, {"text": "Sualtı Taarruz Komutanlığı", "type": "ORG", "score": 0.9966}]}
+{"id": "tr_news-test-009351", "entities": [{"text": "BDP", "type": "ORG", "score": 0.9989}, {"text": "Gültan Kışanak", "type": "PER", "score": 0.9985}, {"text": "Samatya", "type": "LOC", "score": 0.9752}, {"text": "CHP", "type": "ORG", "score": 0.9989}, {"text": "Güler", "type": "PER", "score": 0.9986}, {"text": "Paris", "type": "LOC", "score": 0.9795}]}
+{"id": "tr_news-test-013099", "entities": [{"text": "Kayserispor", "type": "ORG", "score": 0.9982}, {"text": "Gaziantepspor", "type": "ORG", "score": 0.9968}]}
+{"id": "tr_news-test-012649", "entities": [{"text": "Kocaeli", "type": "LOC", "score": 0.9987}, {"text": "TEM", "type": "LOC", "score": 0.9655}]}
+{"id": "tr_news-test-011964", "entities": [{"text": "15 Temmuz Şehitler Köprüsü", "type": "LOC", "score": 0.9819}]}
+{"id": "tr_news-test-003475", "entities": [{"text": "Demircan", "type": "PER", "score": 0.9986}]}
+{"id": "tr_news-test-012357", "entities": [{"text": "Türkan Şoray", "type": "PER", "score": 0.9988}, {"text": "Sanem Çelik", "type": "PER", "score": 0.994}, {"text": "Hülya Koçyiğit", "type": "PER", "score": 0.9985}, {"text": "Nurgül Yeşilçay", "type": "PER", "score": 0.997}, {"text": "Fatma Girik", "type": "PER", "score": 0.9972}, {"text": "Filiz Akın", "type": "PER", "score": 0.9925}, {"text": "Meltem Cumbul", "type": "PER", "score": 0.9979}]}
+{"id": "tr_news-test-005396", "entities": []}
+{"id": "tr_news-test-006899", "entities": [{"text": "Avrupa", "type": "LOC", "score": 0.9943}, {"text": "Beşiktaş", "type": "ORG", "score": 0.9987}, {"text": "Olympiakos", "type": "ORG", "score": 0.9977}]}
+{"id": "tr_news-test-011647", "entities": [{"text": "Finike", "type": "LOC", "score": 0.9944}]}
+{"id": "tr_news-test-006458", "entities": []}
+{"id": "tr_news-test-007574", "entities": [{"text": "YÖK", "type": "ORG", "score": 0.9932}]}
+{"id": "tr_news-test-008968", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9989}, {"text": "Mahmut Tanal", "type": "PER", "score": 0.9954}, {"text": "AYM", "type": "ORG", "score": 0.9947}, {"text": "Erdoğan", "type": "PER", "score": 0.9951}, {"text": "Ankara Cumhuriyet Başsavcılığına", "type": "ORG", "score": 0.9459}]}
+{"id": "tr_news-test-007815", "entities": [{"text": "Bodrum", "type": "LOC", "score": 0.9962}, {"text": "Rıza Sarraf", "type": "PER", "score": 0.998}, {"text": "İTÜ", "type": "ORG", "score": 0.9894}, {"text": "Sarraf", "type": "PER", "score": 0.9961}]}
+{"id": "tr_news-test-002094", "entities": [{"text": "Ankara", "type": "LOC", "score": 0.9987}, {"text": "İstanbul", "type": "LOC", "score": 0.9993}, {"text": "Kastamonu", "type": "LOC", "score": 0.9989}]}
+{"id": "tr_news-test-004285", "entities": [{"text": "Arda Turan", "type": "PER", "score": 0.9969}, {"text": "Suudi Arabistan", "type": "LOC", "score": 0.9874}]}
+{"id": "tr_news-test-003881", "entities": [{"text": "TFF", "type": "ORG", "score": 0.9982}, {"text": "Orka Holding", "type": "ORG", "score": 0.9966}, {"text": "A Milli Futbol Takımı", "type": "ORG", "score": 0.9827}]}
+{"id": "tr_news-test-001110", "entities": [{"text": "Tunceli", "type": "LOC", "score": 0.999}, {"text": "Ovacık", "type": "LOC", "score": 0.8966}, {"text": "Murat Uzun", "type": "PER", "score": 0.9724}]}
+{"id": "tr_news-test-005849", "entities": [{"text": "Enfa Edebiyat", "type": "ORG", "score": 0.9397}]}
+{"id": "tr_news-test-000364", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9995}, {"text": "Ankara", "type": "LOC", "score": 0.9976}, {"text": "Türkiye", "type": "LOC", "score": 0.9993}]}
+{"id": "tr_news-test-010196", "entities": [{"text": "İsrail", "type": "LOC", "score": 0.9985}, {"text": "Rivlin", "type": "PER", "score": 0.9921}, {"text": "Netanyahu", "type": "PER", "score": 0.9981}]}
+{"id": "tr_news-test-009605", "entities": []}
+{"id": "tr_news-test-003977", "entities": [{"text": "MHP", "type": "ORG", "score": 0.9988}, {"text": "YSK", "type": "ORG", "score": 0.9982}, {"text": "AK Parti", "type": "ORG", "score": 0.9972}, {"text": "CHP", "type": "ORG", "score": 0.9984}]}
+{"id": "tr_news-test-010199", "entities": [{"text": "Bade İşçil", "type": "PER", "score": 0.9963}]}
+{"id": "tr_news-test-003805", "entities": [{"text": "TSK", "type": "ORG", "score": 0.9985}, {"text": "Kuzey Irak", "type": "LOC", "score": 0.9918}]}
+{"id": "tr_news-test-000129", "entities": [{"text": "Yunanistan", "type": "LOC", "score": 0.9973}]}
+{"id": "tr_news-test-001234", "entities": [{"text": "Mehmet Ö.", "type": "PER", "score": 0.9946}, {"text": "Bahri İrketi", "type": "PER", "score": 0.9909}]}
+{"id": "tr_news-test-012271", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9983}, {"text": "Şam", "type": "LOC", "score": 0.9991}, {"text": "Rasulayn", "type": "LOC", "score": 0.9963}]}
+{"id": "tr_news-test-010934", "entities": [{"text": "AK Parti", "type": "ORG", "score": 0.9979}, {"text": "Belma Satır", "type": "PER", "score": 0.9956}]}
+{"id": "tr_news-test-001015", "entities": [{"text": "Avusturya", "type": "LOC", "score": 0.9982}, {"text": "Audi", "type": "ORG", "score": 0.8545}, {"text": "Doğuş Otomotiv", "type": "ORG", "score": 0.9953}, {"text": "Audi Satış Sonrası Hizmetler Takımı", "type": "ORG", "score": 0.8595}, {"text": "Audi", "type": "ORG", "score": 0.9112}]}
+{"id": "tr_news-test-003954", "entities": [{"text": "Şimşek", "type": "PER", "score": 0.9985}]}
+{"id": "tr_news-test-001167", "entities": [{"text": "Çorum", "type": "LOC", "score": 0.9991}, {"text": "Osmancık", "type": "LOC", "score": 0.9974}]}
+{"id": "tr_news-test-000544", "entities": [{"text": "Facebook", "type": "ORG", "score": 0.998}]}
+{"id": "tr_news-test-014915", "entities": [{"text": "Jonathan Trent", "type": "PER", "score": 0.9948}, {"text": "Boğaziçi Üniversitesi", "type": "ORG", "score": 0.9976}]}
+{"id": "tr_news-test-005719", "entities": [{"text": "İsrail", "type": "LOC", "score": 0.954}, {"text": "Mavi Marmara", "type": "LOC", "score": 0.9453}, {"text": "Rachel", "type": "LOC", "score": 0.7194}]}
+{"id": "tr_news-test-001231", "entities": [{"text": "Banksy", "type": "PER", "score": 0.9986}, {"text": "New York", "type": "LOC", "score": 0.9978}]}
+{"id": "tr_news-test-008907", "entities": [{"text": "Trabzonspor", "type": "ORG", "score": 0.9988}, {"text": "İbrahim Hacıosmanoğlu", "type": "PER", "score": 0.997}, {"text": "Süleyman Hurma", "type": "PER", "score": 0.9951}, {"text": "Onur Kıvrak", "type": "PER", "score": 0.9958}]}
+{"id": "tr_news-test-004111", "entities": []}
+{"id": "tr_news-test-004813", "entities": [{"text": "VakıfBank", "type": "ORG", "score": 0.9978}, {"text": "Güneş Sigorta", "type": "ORG", "score": 0.9978}]}
+{"id": "tr_news-test-011601", "entities": [{"text": "Fenerbahçe", "type": "ORG", "score": 0.9986}, {"text": "Pınar Karşıyaka", "type": "ORG", "score": 0.9976}]}
+{"id": "tr_news-test-008405", "entities": [{"text": "Galatasaray", "type": "ORG", "score": 0.9992}, {"text": "Nasuhi Sezgin", "type": "PER", "score": 0.9927}, {"text": "Antalyaspor", "type": "ORG", "score": 0.9983}]}

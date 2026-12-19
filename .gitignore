@@ -1,0 +1,28 @@
+# API anahtarları (asla paylaşma)
+.env
+
+# Veri: lisans gereği haber metinleri repoda yok (README'deki adımlarla indirilir/üretilir)
+data/
+outputs/summaries/lead3/
+outputs/pilot/lead3/
+
+# İnsan etiketleme dosyaları haber metnini içerir
+annotation/*.xlsx
+annotation/anahtar.csv
+annotation/elle/
+annotation/yapay_zeka_etiketi/
+
+# Büyük model klasörü
+Bilge-embedding-1B/
+
+# Python ve Jupyter ortamı
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistem dosyaları
+desktop.ini
+.DS_Store
+~$*

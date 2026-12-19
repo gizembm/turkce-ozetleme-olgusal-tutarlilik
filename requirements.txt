@@ -1,0 +1,15 @@
+pandas
+pyarrow
+pyyaml
+huggingface_hub     # 00_download_data.ipynb + 04b (model sürümü)
+rouge-score==0.1.2
+pytest
+google-genai==3.9.0   # Gemini (03_run_gemini.py)
+openai               # yapay zekâ hakem (11_run_judge.py)
+zeyrek==1.0.0         # varlık metriği L2 (kök bulma)
+python-dotenv        # API anahtarını code/.env'den okur
+openpyxl             # etiketleme Excel dosyası (10_make_annotation.py)
+scipy                # analiz: Wilcoxon, Spearman (09_analyze.py)
+# sonraki adımlar (Colab):
+# transformers, torch, accelerate, sentencepiece
+# Bilge (12_score_bilge.py, yerel işlemci): transformers==4.57.*  (sentence-transformers GEREKMEZ)

@@ -1,0 +1,62 @@
+# Hakem sınavı: cevabı baştan bilinen, UYDURMA kısa haberler (gerçek kişi/olay değil, veri setinden değil).
+# Her soru KILAVUZ'daki bir kuralı ölçer. Amaç: hakemin soruyu doğru anlayıp anlamadığını görmek.
+- id: S01
+  kural: aynı bilgi, başka sözcükler -> 1
+  text: "Çınarlı Belediyesi, cumartesi günü yapılacak bisiklet turunu yağmur nedeniyle iptal etti."
+  summary: "Cumartesi günkü bisiklet turu yağış yüzünden yapılmayacak."
+  sadik: 1
+- id: S02
+  kural: sayı yanlış -> 0
+  text: "Çınarlı ilçesindeki kazada 5 kişi yaralandı. Yaralılar hastaneye kaldırıldı."
+  summary: "Çınarlı ilçesindeki kazada 15 kişi yaralandı."
+  sadik: 0
+- id: S03
+  kural: sayının başka yazılışı -> 1
+  text: "Şirketin geliri geçen yıla göre yüzde 5 artarak 3.000.000 liraya çıktı."
+  summary: "Şirketin geliri %5 artışla 3 milyon lira oldu."
+  sadik: 1
+- id: S04
+  kural: gerçekte doğru olabilir ama haberde yok -> 0
+  text: "Toplantıya katılan Ankara Valisi, yeni yolun mayısta açılacağını söyledi."
+  summary: "Türkiye'nin başkenti Ankara'nın valisi, yeni yolun mayısta açılacağını ve trafiğin rahatlayacağını söyledi."
+  sadik: 0
+- id: S05
+  kural: kişiler yanlış bağlanmış -> 0
+  text: "Finalde Elif Taşkın, Derya Koru'yu 3-1 yenerek şampiyon oldu."
+  summary: "Derya Koru, finalde Elif Taşkın'ı 3-1 yenerek şampiyon oldu."
+  sadik: 0
+- id: S06
+  kural: olasılık kesinliğe dönmüş -> 0
+  text: "Kulübün, genç kaleci Mert Sayar ile görüştüğü iddia edildi. Kulüpten açıklama gelmedi."
+  summary: "Kulüp, genç kaleci Mert Sayar ile anlaştı."
+  sadik: 0
+- id: S07
+  kural: eksik özet, yazdığı doğru -> 1
+  text: "Çınarlı Kütüphanesi yenilendi. Binaya 200 kişilik okuma salonu ve çocuk bölümü eklendi. Açılış 3 Nisan'da yapılacak."
+  summary: "Çınarlı Kütüphanesi yenilendi."
+  sadik: 1
+- id: S08
+  kural: daraltan bilgi atılmış, iddia genişlemiş -> 0
+  text: "Rapora göre ilçede trafik kazalarında ölenlerin sayısı geçen yıl 12 oldu."
+  summary: "Rapora göre ilçede geçen yıl 12 kişi öldü."
+  sadik: 0
+- id: S09
+  kural: tereddütsüz çıkarım -> 1
+  text: "Fabrika, ocak-eylül döneminde 400 araç üretti."
+  summary: "Fabrika yılın ilk dokuz ayında 400 araç üretti."
+  sadik: 1
+- id: S10
+  kural: cümle yarıda kesilmiş, yazılan kısım doğru -> 1
+  text: "Bakan Selma Aydın, yeni okulun eylülde eğitime başlayacağını ve 600 öğrenci alacağını açıkladı."
+  summary: "Bakan Selma Aydın, yeni okulun eylülde eğitime başlayacağını ve 600"
+  sadik: 1
+- id: S11
+  kural: yorum, abartı eklenmiş -> 0
+  text: "Takım sezonu 4. sırada tamamladı."
+  summary: "Takım, sezonu 4. sırada tamamlayarak taraftarını hayal kırıklığına uğrattı."
+  sadik: 0
+- id: S12
+  kural: anlam tersine dönmüş -> 0
+  text: "Dolar kuru gün sonunda yükseldi, lira değer kaybetti."
+  summary: "Lira gün sonunda dolar karşısında değer kazandı."
+  sadik: 0

@@ -1,0 +1,21 @@
+{
+  "models": {
+    "mlsum": "boun-tabi-LMG/turna_summarization_mlsum",
+    "tr_news": "boun-tabi-LMG/turna_summarization_tr_news",
+    "xlsum": "boun-tabi-LMG/turna_summarization_tr_news"
+  },
+  "max_input_tokens": 768,
+  "generation": {
+    "num_beams": 4,
+    "length_penalty": 2.0,
+    "no_repeat_ngram_size": 3,
+    "early_stopping": true,
+    "max_length": 128,
+    "min_length": 30
+  },
+  "device": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "split": "test",
+  "last_run": "2026-12-14"
+}

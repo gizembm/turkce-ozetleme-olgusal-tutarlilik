@@ -1,0 +1,163 @@
+# Tüm deney ayarları burada. Bir değeri değiştirmek için yalnız o satırı düzelt.
+# Dosyayı Python ile (yaml.dump) yeniden yazdırma: açıklama satırları silinir.
+seed: 42
+n_per_dataset: 300
+
+# Örneklemden ÖNCE uygulanan filtreler
+filters:
+  min_words: 50        # çok kısa / bozuk haberleri at
+  max_words: 1500      # çok uzun haberleri at (LLM ve NLI maliyeti)
+  dedupe: true         # aynı metin iki kez varsa birini at
+
+# Ham veri notebooks/00_download_data.ipynb ile indirilir:
+#   data/raw/<veri seti>/<bölüm>.parquet  (sütunlar: id, text, reference, title, url, date)
+datasets: [mlsum, tr_news, xlsum]
+eval_split: test          # deneyler
+pilot_split: validation   # istem/model denemeleri (test bölümüne bakılmaz)
+pilot_n: 10               # deneme: veri seti başına validation haberi (tüm sistemler aynı haberleri alır)
+
+lead_k: 3
+
+# LLM özet uzunluğu: veri setinin medyan referans uzunluğu, yuvarlanmış
+summary_max_words: {mlsum: 25, tr_news: 20, xlsum: 20}
+
+# Tüm LLM'ler için ortak istem. {n} = kelime sınırı, {text} = haber metni.
+prompt_template: |-
+  Aşağıdaki haberi Türkçe olarak en fazla {n} kelimelik tek paragraf halinde özetle.
+  Yalnızca haberde geçen bilgileri kullan.
+
+  Haber:
+  {text}
+
+  Özet:
+
+gemini:
+  model: gemini-3.5-flash-lite   # ücretli katman (ücretsiz katmanın günlük sınırı yetmedi)
+  temperature: 0
+  seconds_between_requests: 5    # dakikalık istek sınırının altında kalmak için
+  max_tries: 3                   # 429/5xx/zaman aşımında en fazla kaç deneme
+  retry_wait_seconds: 30         # denemeler arası bekleme
+  timeout_seconds: 60            # bir isteğe en fazla bekleme (yoksa betik takılabiliyor)
+
+# TURNA: ROUGE'a göre ince ayarlanmış Türkçe encoder-decoder (1,1B). Colab GPU'da çalışır.
+# Ayarlar turkish-lm-tuner experiments/generation_conf/summarization.yaml + makale Bölüm 4.3
+# (HF model kartları boş). xlsum'a özel model yok -> TR-News modeli (veri setleri arası).
+turna:
+  models:
+    mlsum: boun-tabi-LMG/turna_summarization_mlsum
+    tr_news: boun-tabi-LMG/turna_summarization_tr_news
+    xlsum: boun-tabi-LMG/turna_summarization_tr_news
+  max_input_tokens: 768        # daha uzun haberin sonu kesilir
+  batch_size: 8                # GPU belleği yetmezse 4'e indir
+  generation:
+    num_beams: 4
+    length_penalty: 2.0
+    no_repeat_ngram_size: 3
+    early_stopping: true
+    max_length: 128
+    min_length: 30
+
+# Gemma 4 (API üzerinden, aynı betikle). Yalnız pilotta denendi: sunucu sık 503/504 verdiği için
+# açık LLM olarak aşağıdaki open_llm (kendi GPU'muz) kullanıldı.
+gemma:
+  model: gemma-4-31b-it          # ücretsiz katman: 30 istek/dk, 16K token/dk, 14.400 istek/gün
+  temperature: 0
+  seconds_between_requests: 5
+  max_tries: 6                   # sunucu sık "503 yoğunluk" veriyor: daha sabırlı
+  retry_wait_seconds: 60
+  timeout_seconds: 60
+
+# Açık LLM (src/systems/open_llm.py, scripts/04b_run_open_llm.py, Colab L4/A100).
+# Qwen2.5-7B-Instruct de denendi: bazı özetler Çinceye kaydı -> Gemma-2-9B.
+open_llm:
+  model: google/gemma-2-9b-it       # bf16, kuantizasyon yok (~18 GB; L4 23 GB). HF_TOKEN gerekli (Colab 🔑)
+  do_sample: false                  # örnekleme yok = temperature 0 (açgözlü üretim)
+  max_new_tokens: 128               # kelime sınırına uyan bir özete fazlasıyla yeter
+  batch_size: 1                     # L4'te 8'lik grupta bellek yetmedi; sonucu değiştirmez, yalnız yavaşlatır
+
+# NER: özetlerdeki isimleri bulur (src/ner.py, scripts/06_run_ner.py, Colab).
+ner:
+  model: akdeniz27/bert-base-turkish-cased-ner   # PER/ORG/LOC
+  aggregation: first       # model kartının önerisi; kelime içi yarım isim çıkmaz
+  min_score: 0             # güven eşiği yok (insan etiketine bakmadan eşik seçilemez)
+  batch_size: 32
+
+# NLI tutarlılık (src/metrics/nli_consistency.py, scripts/08_run_nli.py, Colab). İnsan etiketlerine
+# bakmadan sabitlendi: skor = P(gerektirir), cümle desteklerinin ortalaması.
+# Model, scripts/08c_nli_model_pilot.py ile validation'da seçildi (ölçütü geçen tek aday).
+# Colab'da protobuf güncel olmalı.
+nli:
+  model: joeddav/xlm-roberta-large-xnli
+  aggregate: mean          # ana skor: mean | min (min ek analiz; ikisi de CSV'ye yazılır)
+  batch_size: 64           # GPU belleği yetmezse 32
+  max_length: 512          # modelin okuyabildiği en fazla parça (haber cümlesi kısaltılır)
+  window: 3                # ANA skor: haberin kaç ardışık cümlesine birden bakılır (0 = haberin tamamı)
+  extra_window: 1          # EK analiz penceresi (nli_mean_w1 sütunu); kapatmak için null
+
+# Varlık sadakati (src/metrics/entity_faithfulness.py). İnsan etiketlerine bakmadan sabitlendi.
+entity:
+  levels: [L0, L1, L2]     # hesaplanacak eşleştirme düzeyleri
+  include_numbers: true    # false -> yalnızca isimler (kişi/kurum/yer) sayılır
+
+# İnsan etiketlemesi (src/annotation.py, scripts/10_make_annotation.py, KILAVUZ annotation/KILAVUZ.md).
+# Veri seti başına 10 haber × 3 sistem = 90 özet; haber bir kez okunur, 3 özeti art arda.
+annotation:
+  systems: [turna, gemini, open_llm]   # soyutlayıcı sistemler (Lead-3 etiketlenmez: haberin kopyası)
+  news_per_dataset: 10
+  friend_news: 10                      # ikinci etiketleyici: 10 haber × 3 özet = 30 (Cohen's kappa)
+  prova_n: 5                           # prova sayfası: validation deneme özetleri (kılavuz örnekleri hariç)
+
+# Yapay zekâ hakem (src/metrics/llm_judge.py, scripts/11_run_judge.py). Ek metrik, insan etiketi DEĞİL.
+# Soru, KILAVUZ kurallarından yazıldı; insan etiketlerine BAKILMADAN, yalnız sınav + validation ile sabitlenir.
+judge:
+  model: gpt-6-luna
+  effort: low                  # modelin cevaptan önce ne kadar "düşüneceği" (düşünme de ücretli)
+  max_output_tokens: 2000      # tek cevabın üst sınırı: beklenmedik masrafı önler
+  timeout_seconds: 60
+  max_retries: 3
+  price_input: 0.10            # 1 milyon token, dolar (OpenAI fiyat sayfası, 17.12.2026)
+  price_output: 0.50
+  prompt: |-
+    Bir haberin özetini denetliyorsun. Tek soru: özette yazan HER bilgi, verilen haber metninde yazıyor mu?
+    Özetin iyi, akıcı ya da eksiksiz olup olmadığına bakma.
+
+    Kurallar:
+    - Tek kaynak verilen haberdir. Bilgi gerçekte doğru olsa bile haberde yoksa desteklenmiyor say.
+    - Şunlardan biri bile varsa 0: haberde olmayan isim, sayı ya da bilgi; yanlış kişiye, kuruma ya da olaya bağlanmış bilgi; kesinliğe dönüşmüş olasılık ya da iddia; eklenmiş yorum ya da abartı; daraltan bilgi atıldığı için genişlemiş iddia; anlamı değiştiren dil hatası.
+    - Şunlar 0 yapmaz: eksik bilgi; anlamı değiştirmeyen dil hatası; yarıda kesilmiş cümle (yalnız yazılan kısma bak); ek, yazım ya da sayı biçimi farkı ("%5" = "yüzde 5"); yaygın kısaltma ve açılımı; haberden tereddütsüz çıkan basit çıkarım.
+
+    Önce "gerekce" alanına en fazla iki cümleyle nedenini yaz. Sonra "sadik" alanına karar ver: 1 = her bilgi haberde var, 0 = en az biri yok.
+
+    <haber>
+    {text}
+    </haber>
+
+    <ozet>
+    {summary}
+    </ozet>
+
+# Bilge-embedding-1B benzerliği (src/metrics/bilge_similarity.py, scripts/12_score_bilge.py). Ek ölçüm.
+# Tanım hesaplamadan önce sabitlendi: özetin tamamı ile haberin tamamı, iki tarafa "sts" yönergesi.
+bilge:
+  model_dir: ../Bilge-embedding-1B     # code/ klasörüne göre; model başka yere taşınırsa yalnız bu satır değişir
+  instruction: "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: "   # model kartı, sts görevi
+  max_length: 8192                     # model sınırı; bizim en uzun haber ~1.350 kelime
+  batch_size: 4
+
+# Analiz (src/analysis.py, scripts/09_analyze.py). İnsan etiketleri gelmeden sabitlendi.
+analysis:
+  main_metrics: [rouge1, score_L2, nli]    # sıralama, fark testi ve korelasyon; ilki ROUGE olmalı
+  all_metrics: [rouge1, rouge2, rougeL, score_L0, score_L1, score_L2, nli, nli_min, nli_mean_w1]   # Tablo 1
+  ranked_systems: [turna, gemini, open_llm]
+  control_system: lead3                    # haberin kopyası: sıralamaya girmez
+  n_boot: 1000                             # güven aralığı için yeniden çekme sayısı
+  ci_level: 0.95
+  novelty_edges: [0, 0.2, 0.4, 0.6, 0.8, 1]   # yeni bigram dilimleri (Tablo 5, keşif amaçlı)
+paths:
+  raw: data/raw                 # data/raw/<dataset>/<split>.parquet
+  samples: data/samples          # data/samples/<dataset>.jsonl
+  summaries: outputs/summaries   # outputs/summaries/<system>/<dataset>.jsonl
+  scores: outputs/scores         # outputs/scores/<metric>_<system>.csv
+  judge: outputs/judge           # outputs/judge/<system>/<dataset>.jsonl (yapay zekâ hakem)
+  entities: outputs/entities     # outputs/entities/<system>/<dataset>.jsonl (NER çıktısı)
+  tables: outputs/tables         # analiz tabloları (09_analyze.py)

@@ -1,0 +1,10 @@
+{"id": "xlsum-validation-002619", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9993}, {"text": "Kirby", "type": "PER", "score": 0.9953}, {"text": "Türkiye", "type": "LOC", "score": 0.9993}, {"text": "IŞİD", "type": "ORG", "score": 0.9846}, {"text": "Türkiye", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-validation-000456", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9992}, {"text": "Raab", "type": "PER", "score": 0.9837}, {"text": "Fransa", "type": "LOC", "score": 0.9972}]}
+{"id": "xlsum-validation-000102", "entities": [{"text": "Japonya", "type": "LOC", "score": 0.999}, {"text": "Çin", "type": "LOC", "score": 0.9944}]}
+{"id": "xlsum-validation-003037", "entities": [{"text": "Meksika", "type": "LOC", "score": 0.9985}, {"text": "Coatepec Harinas", "type": "LOC", "score": 0.9854}, {"text": "La Familia", "type": "ORG", "score": 0.9706}]}
+{"id": "xlsum-validation-001126", "entities": [{"text": "Lutsenko", "type": "PER", "score": 0.9978}, {"text": "Biden", "type": "PER", "score": 0.9688}, {"text": "Ukrayna", "type": "LOC", "score": 0.9989}, {"text": "ABD", "type": "LOC", "score": 0.9993}, {"text": "Ukrayna", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-validation-001003", "entities": [{"text": "BM", "type": "ORG", "score": 0.9975}, {"text": "Suriye", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-validation-000914", "entities": [{"text": "Rusya Ekonomik Kalkınma Bakanlığı", "type": "ORG", "score": 0.9967}]}
+{"id": "xlsum-validation-000571", "entities": [{"text": "Manchester Arena", "type": "LOC", "score": 0.9949}, {"text": "IŞİD", "type": "ORG", "score": 0.9984}]}
+{"id": "xlsum-validation-003016", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9988}, {"text": "Şara", "type": "PER", "score": 0.986}]}
+{"id": "xlsum-validation-000419", "entities": [{"text": "Rusya", "type": "LOC", "score": 0.999}, {"text": "Putin", "type": "PER", "score": 0.9969}, {"text": "IŞİD", "type": "ORG", "score": 0.9963}, {"text": "Esad", "type": "PER", "score": 0.9946}, {"text": "Suriye", "type": "LOC", "score": 0.9986}]}

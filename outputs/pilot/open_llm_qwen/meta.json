@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct@None",
+  "do_sample": false,
+  "max_new_tokens": 128,
+  "dtype": "bfloat16",
+  "prompt_template": "Aşağıdaki haberi Türkçe olarak en fazla {n} kelimelik tek paragraf halinde özetle.\nYalnızca haberde geçen bilgileri kullan.\n\nHaber:\n{text}\n\nÖzet:",
+  "summary_max_words": {
+    "mlsum": 25,
+    "tr_news": 20,
+    "xlsum": 20
+  },
+  "device": "NVIDIA L4",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "split": "validation",
+  "last_run": "2026-12-14"
+}

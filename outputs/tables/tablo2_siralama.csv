@@ -1,0 +1,10 @@
+﻿dataset,metric,sira
+mlsum,rouge1,turna > open_llm > gemini
+mlsum,score_L2,open_llm > gemini > turna
+mlsum,nli,turna > open_llm > gemini
+tr_news,rouge1,turna > gemini > open_llm
+tr_news,score_L2,open_llm > gemini > turna
+tr_news,nli,turna > open_llm > gemini
+xlsum,rouge1,open_llm > gemini > turna
+xlsum,score_L2,gemini > open_llm > turna
+xlsum,nli,turna > open_llm > gemini

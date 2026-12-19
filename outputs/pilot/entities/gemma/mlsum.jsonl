@@ -1,0 +1,10 @@
+{"id": "mlsum-validation-011176", "entities": [{"text": "Fenerbahçe", "type": "ORG", "score": 0.9987}, {"text": "Ali Koç", "type": "PER", "score": 0.9894}, {"text": "Portekiz", "type": "LOC", "score": 0.9601}, {"text": "Benfica", "type": "ORG", "score": 0.9937}, {"text": "Ljubomir Fejsa", "type": "PER", "score": 0.9961}]}
+{"id": "mlsum-validation-001942", "entities": [{"text": "JD", "type": "ORG", "score": 0.9297}]}
+{"id": "mlsum-validation-000421", "entities": [{"text": "Berat Albayrak", "type": "PER", "score": 0.9955}]}
+{"id": "mlsum-validation-004852", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9991}, {"text": "Şile", "type": "LOC", "score": 0.9961}, {"text": "Şile", "type": "LOC", "score": 0.9933}]}
+{"id": "mlsum-validation-004323", "entities": [{"text": "İstanbul", "type": "LOC", "score": 0.9939}, {"text": "Fatih", "type": "LOC", "score": 0.9623}, {"text": "Ahmad V.", "type": "PER", "score": 0.974}]}
+{"id": "mlsum-validation-003937", "entities": [{"text": "Murat Kurum", "type": "PER", "score": 0.9938}, {"text": "Gaziantep", "type": "LOC", "score": 0.9989}, {"text": "İzmir", "type": "LOC", "score": 0.9965}, {"text": "Bayraklı", "type": "LOC", "score": 0.8835}]}
+{"id": "mlsum-validation-002453", "entities": [{"text": "Erbakan", "type": "PER", "score": 0.9951}, {"text": "FETÖ", "type": "ORG", "score": 0.9939}]}
+{"id": "mlsum-validation-001789", "entities": [{"text": "Trabzonspor", "type": "ORG", "score": 0.9986}, {"text": "Başakşehir", "type": "ORG", "score": 0.997}, {"text": "Halil Umut Meler", "type": "PER", "score": 0.9988}, {"text": "Trabzonspor", "type": "ORG", "score": 0.9981}]}
+{"id": "mlsum-validation-009516", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.999}]}
+{"id": "mlsum-validation-001506", "entities": [{"text": "Rodoplu", "type": "PER", "score": 0.9988}]}

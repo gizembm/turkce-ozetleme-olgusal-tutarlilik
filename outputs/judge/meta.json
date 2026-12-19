@@ -1,0 +1,5 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "low",
+  "prompt": "Bir haberin özetini denetliyorsun. Tek soru: özette yazan HER bilgi, verilen haber metninde yazıyor mu?\nÖzetin iyi, akıcı ya da eksiksiz olup olmadığına bakma.\n\nKurallar:\n- Tek kaynak verilen haberdir. Bilgi gerçekte doğru olsa bile haberde yoksa desteklenmiyor say.\n- Şunlardan biri bile varsa 0: haberde olmayan isim, sayı ya da bilgi; yanlış kişiye, kuruma ya da olaya bağlanmış bilgi; kesinliğe dönüşmüş olasılık ya da iddia; eklenmiş yorum ya da abartı; daraltan bilgi atıldığı için genişlemiş iddia; anlamı değiştiren dil hatası.\n- Şunlar 0 yapmaz: eksik bilgi; anlamı değiştirmeyen dil hatası; yarıda kesilmiş cümle (yalnız yazılan kısma bak); ek, yazım ya da sayı biçimi farkı (\"%5\" = \"yüzde 5\"); yaygın kısaltma ve açılımı; haberden tereddütsüz çıkan basit çıkarım.\n\nÖnce \"gerekce\" alanına en fazla iki cümleyle nedenini yaz. Sonra \"sadik\" alanına karar ver: 1 = her bilgi haberde var, 0 = en az biri yok.\n\n<haber>\n{text}\n</haber>\n\n<ozet>\n{summary}\n</ozet>"
+}

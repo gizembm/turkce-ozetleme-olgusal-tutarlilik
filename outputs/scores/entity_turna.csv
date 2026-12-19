@@ -1,0 +1,901 @@
+dataset,system,id,score_L0,n_entities_L0,unsupported_L0,score_L1,n_entities_L1,unsupported_L1,score_L2,n_entities_L2,unsupported_L2
+mlsum,turna,mlsum-test-011237,0.3333333333333333,3,Suruç | Kibele Tarımsal Üretim Kooperatifi,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-001937,0.8333333333333334,6,Hadise,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-000428,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004854,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004319,0.5,2,1,0.5,2,1,0.5,2,1
+mlsum,turna,mlsum-test-003929,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-002437,0.5,4,Ekrem İmamoğlu | Davutoğlu,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001781,0.8888888888888888,9,Sudan,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-011890,0.0,1,Recep Tayyip Erdoğan,0.0,1,Recep Tayyip Erdoğan,0.0,1,Recep Tayyip Erdoğan
+mlsum,turna,mlsum-test-009561,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-001518,0.8,5,Adana,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-010370,0.875,8,Spor,0.875,8,Spor,0.875,8,Spor
+mlsum,turna,mlsum-test-007453,0.0,2,Suudi Arabistan | Medine,0.5,2,Suudi Arabistan,0.5,2,Suudi Arabistan
+mlsum,turna,mlsum-test-000545,0.6,5,ORDU | 3,0.8,5,3,0.8,5,3
+mlsum,turna,mlsum-test-000511,0.8571428571428571,7,Fenerbahçe,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-001631,0.6666666666666666,6,Yeni Malatyaspor | Adem Büyük,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-003847,0.7142857142857143,7,Yacine Brahimi | Katar,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-004100,0.5,6,Irak Kürt Bölgesel Yönetimi | Türkiye | Mazlum Dağ,0.8333333333333334,6,Irak Kürt Bölgesel Yönetimi,0.8333333333333334,6,Irak Kürt Bölgesel Yönetimi
+mlsum,turna,mlsum-test-008861,0.0,1,Kaka,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-010576,0.8571428571428571,7,Almanya,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-000454,0.75,8,Herbert Diess | Erdoğan,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-009846,0.5,2,NTV,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-003489,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-012616,0.0,1,Antalya,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-011413,0.8333333333333334,6,Çaykur Rizespor,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-012353,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-009554,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-007412,0.75,4,FOX,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-003882,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-007915,0.875,8,Spor,0.875,8,Spor,0.875,8,Spor
+mlsum,turna,mlsum-test-010350,0.6666666666666666,3,İstanbul Emniyet Müdürlüğü,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-004913,0.6666666666666666,3,Bağcılar,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-000112,,0,,,0,,,0,
+mlsum,turna,mlsum-test-002792,0.75,4,Abdullah Gül,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-012289,0.9,10,FETÖ,1.0,10,,1.0,10,
+mlsum,turna,mlsum-test-007465,0.5,2,Galip Mehmet Perk,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-006040,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004907,0.75,4,Meksika,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-002720,0.6666666666666666,6,Çin | Türkiye,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-003788,0.8,5,Bloomberg,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-005975,0.25,4,Rio-Niteroi Köprüsü | 5 | 30,0.5,4,5 | 30,0.5,4,5 | 30
+mlsum,turna,mlsum-test-001775,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-001614,0.4,5,Canan Kaftancıoğlu | Abdullah Öcalan | Kaftencıoğlu,0.8,5,Kaftencıoğlu,0.8,5,Kaftencıoğlu
+mlsum,turna,mlsum-test-006750,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-001680,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006388,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-006107,0.8,5,İZMİR,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-010606,0.5,2,Kayseri,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-004656,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-000748,0.6363636363636364,11,Japonya | Trump | Donald Trump | Vladimir Putin,1.0,11,,1.0,11,
+mlsum,turna,mlsum-test-008087,0.6,5,17 | 37,0.6,5,17 | 37,0.6,5,17 | 37
+mlsum,turna,mlsum-test-009405,0.8,5,Galatasaray,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002177,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006727,0.0,1,Denizli,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-001376,0.75,4,Ekrem İmamoğlu,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-009679,0.6666666666666666,6,FOX | 68,0.8333333333333334,6,68,0.8333333333333334,6,68
+mlsum,turna,mlsum-test-005189,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-011045,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-010867,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-006436,0.4,5,ANTALYA | 20 | 24,0.4,5,ANTALYA | 20 | 24,0.4,5,ANTALYA | 20 | 24
+mlsum,turna,mlsum-test-010133,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-003372,0.6666666666666666,6,Rusya | Andrey Karlov,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-012411,0.8571428571428571,7,Spor,0.8571428571428571,7,Spor,0.8571428571428571,7,Spor
+mlsum,turna,mlsum-test-001215,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-000790,1.0,7,,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-011611,0.4,5,TFF 1. Lig | Fenerbahçe | Ziraat Türkiye Kupası,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004012,0.5,2,ABD,0.5,2,ABD,0.5,2,ABD
+mlsum,turna,mlsum-test-005118,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-001393,0.8888888888888888,9,Galatasaray,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-004103,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001755,0.7142857142857143,7,Selahattin Demirtaş | Binali Yıldırım,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-006753,0.6666666666666666,3,Washington DC,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-004910,0.42857142857142855,7,Recep Tayyip Erdoğan | Vladimir Putin | İdlib | Moskova,0.7142857142857143,7,Recep Tayyip Erdoğan | Vladimir Putin,0.7142857142857143,7,Recep Tayyip Erdoğan | Vladimir Putin
+mlsum,turna,mlsum-test-007988,0.25,4,Bursa | Cavit Çağlar | İstanbul,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011168,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-006489,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-002852,0.6666666666666666,3,Reynmen,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006582,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006312,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-003680,0.5,2,Rio de Janeiro,0.5,2,Rio de Janeiro,0.5,2,Rio de Janeiro
+mlsum,turna,mlsum-test-011769,0.8333333333333334,6,A Milli Takım,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-004700,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-012361,0.75,4,Irak,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-012019,0.8,5,TRT 1,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-011383,0.5,4,MHP | Devlet Bahçeli,0.5,4,MHP | Devlet Bahçeli,0.5,4,MHP | Devlet Bahçeli
+mlsum,turna,mlsum-test-001247,1.0,8,,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-010700,0.6666666666666666,6,Türkiye | Ankara,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-011155,0.6,5,Nihal Işıldar | Mersin,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002997,0.5,2,Fildişi Sahili,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-009371,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-004317,0.8,5,Yolören Mahallesi Kavşağı,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002867,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-008133,0.75,4,Recep Tayyip Erdoğan,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-006742,0.6666666666666666,3,Bursa,0.6666666666666666,3,Bursa,0.6666666666666666,3,Bursa
+mlsum,turna,mlsum-test-004757,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-011247,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-012109,0.8333333333333334,6,Kemal Ilıcak,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-009772,0.6666666666666666,3,Fransa,0.6666666666666666,3,Fransa,0.6666666666666666,3,Fransa
+mlsum,turna,mlsum-test-003866,0.5,4,ANKARA | Meteoroloji Genel Müdürlüğü Kalibrasyon Merkezi,0.75,4,ANKARA,0.75,4,ANKARA
+mlsum,turna,mlsum-test-012036,0.75,4,Halis Özkahya,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-005754,0.6,5,Recep Tayyip Erdoğan | Deniz Kuvvetleri Komutanlığı,0.6,5,Recep Tayyip Erdoğan | Deniz Kuvvetleri Komutanlığı,0.8,5,Recep Tayyip Erdoğan
+mlsum,turna,mlsum-test-000970,0.6,5,Sergey Manturov | ABD,0.8,5,Sergey Manturov,0.8,5,Sergey Manturov
+mlsum,turna,mlsum-test-004034,0.6666666666666666,3,Murat Şar,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-000550,0.3333333333333333,3,Rusya | Buryat Cumhuriyeti,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-005592,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-007105,0.6,5,Özge Öz pirinççi | İstanbul,0.8,5,Özge Öz pirinççi,0.8,5,Özge Öz pirinççi
+mlsum,turna,mlsum-test-004715,0.8,5,Star,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-001148,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-003709,0.0,2,İSTANBUL | Beyazıt,0.5,2,İSTANBUL,0.5,2,İSTANBUL
+mlsum,turna,mlsum-test-009948,0.875,8,Şanlıurfa,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-012649,0.8333333333333334,6,Beşiktaş,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-005578,0.6,5,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması | PDY,0.6,5,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması | PDY,0.6,5,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması | PDY
+mlsum,turna,mlsum-test-003741,0.6,5,ABD | Amerika,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-011506,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-008759,0.6666666666666666,3,Suriye,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-007014,0.5,4,Fox Tv | İsmail Küçükkaya,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011295,0.75,4,Eindhoven Teknik Üniversitesi Elektrik Mühendisliği Bölümü,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-008077,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-002494,0.6666666666666666,6,İran | Yemen,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-004662,0.3333333333333333,3,KONYA | Aile ve Sosyal Politikalar İl Müdürlüğü,0.3333333333333333,3,KONYA | Aile ve Sosyal Politikalar İl Müdürlüğü,0.3333333333333333,3,KONYA | Aile ve Sosyal Politikalar İl Müdürlüğü
+mlsum,turna,mlsum-test-002438,0.6666666666666666,3,Antalya,0.6666666666666666,3,Antalya,0.6666666666666666,3,Antalya
+mlsum,turna,mlsum-test-004348,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-009849,0.6,5,Türkiye | Rusya,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-009451,0.5,6,ÇANAKKALE | Ayvacık İlçesi | 36,0.5,6,ÇANAKKALE | Ayvacık İlçesi | 36,0.5,6,ÇANAKKALE | Ayvacık İlçesi | 36
+mlsum,turna,mlsum-test-004627,0.6666666666666666,6,Avrupa Birliği | HDP,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-010262,0.7777777777777778,9,Güney Bölgesi Federal Mahkemesi | Mehmet Hakan Atilla,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-007561,0.75,4,Beştepe,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-010245,0.75,4,Show TV,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-007076,0.3333333333333333,3,İSTANBUL | Kağıthane,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006442,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-003860,0.75,4,Erbil,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-002414,0.3333333333333333,3,Mustafa Arkaz | 92,0.3333333333333333,3,Mustafa Arkaz | 92,0.3333333333333333,3,Mustafa Arkaz | 92
+mlsum,turna,mlsum-test-008941,0.8571428571428571,7,İttifak Holding Konyaspor,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-008657,0.7142857142857143,7,ABD | Türkiye,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-001584,0.75,4,Enes Batur,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-000812,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001908,0.6,5,Medipol Başakşehir | Emmanuel Adebayor,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002669,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011025,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002798,1.0,11,,1.0,11,,1.0,11,
+mlsum,turna,mlsum-test-011965,0.5,2,İstanbul,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-007457,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-010477,0.6666666666666666,3,Recep Tayyip Erdoğan,0.6666666666666666,3,Recep Tayyip Erdoğan,0.6666666666666666,3,Recep Tayyip Erdoğan
+mlsum,turna,mlsum-test-001101,1.0,13,,1.0,13,,1.0,13,
+mlsum,turna,mlsum-test-006832,1.0,7,,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-006778,0.75,4,İstanbul,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-010468,0.6,5,Aydoğdu Mahallesi Nergis Sokak | 1,0.8,5,1,0.8,5,1
+mlsum,turna,mlsum-test-008231,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-009285,0.8,5,TRT 1,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004434,0.8,5,Fenerbahçe,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-009702,0.0,2,Yunanistan | Atina,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-000197,0.0,1,Konya,0.0,1,Konya,0.0,1,Konya
+mlsum,turna,mlsum-test-011960,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-012702,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-001998,0.75,8,Çeşme | Cansu İ.,0.875,8,Cansu İ.,0.875,8,Cansu İ.
+mlsum,turna,mlsum-test-011987,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-009417,0.2,5,Suudi Arabistan | Birleşmiş Milletler | Riyad el-Callamard | Muhammed bin Selman,0.4,5,Suudi Arabistan | Birleşmiş Milletler | Riyad el-Callamard,0.4,5,Suudi Arabistan | Birleşmiş Milletler | Riyad el-Callamard
+mlsum,turna,mlsum-test-004696,0.7142857142857143,7,UEFA Şampiyonlar Ligi | Monaco,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-011263,0.6666666666666666,3,İzmir,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-006039,0.6,5,İtalya | Fransa,0.8,5,İtalya,0.8,5,İtalya
+mlsum,turna,mlsum-test-001940,0.6666666666666666,3,Kadıköy,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-005194,0.5,4,BOLU | 40,0.5,4,BOLU | 40,0.5,4,BOLU | 40
+mlsum,turna,mlsum-test-007665,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-002767,0.7142857142857143,7,Cumhuriyetçi Parti | John Ratcliffe,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-007993,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-000057,,0,,,0,,,0,
+mlsum,turna,mlsum-test-012729,0.0,1,TC,0.0,1,TC,0.0,1,TC
+mlsum,turna,mlsum-test-012684,0.5,2,Anayasa Mahkemesi,0.5,2,Anayasa Mahkemesi,0.5,2,Anayasa Mahkemesi
+mlsum,turna,mlsum-test-004638,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-008782,0.75,4,Mindanao Adası,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-003130,0.8571428571428571,7,İran Devrim Muhafızları Ordusu,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-008908,0.5,4,Galatasaray | Radamel Falcao,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001851,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-010985,0.8,5,Demir Grup Sivasspor,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-005288,0.75,4,Fenerbahçe,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011229,0.5,4,Rusya | Oleg Sokolov,0.75,4,Rusya,0.75,4,Rusya
+mlsum,turna,mlsum-test-010697,0.7142857142857143,7,Suriye | Resulayn,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-003490,0.8571428571428571,7,Türkiye,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-006649,0.8,5,Deniz Zeyrek,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002831,0.5,2,2,0.5,2,2,0.5,2,2
+mlsum,turna,mlsum-test-009458,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-009308,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-000011,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-010524,0.8333333333333334,6,Cami Çıkmazı Sokağı,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-005751,0.75,4,Çukurambar,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-008576,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-000333,0.8571428571428571,7,İstanbul,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-001947,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-006459,0.3333333333333333,3,Kayseri | Amerika,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-005446,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-004213,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-001006,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-004238,0.75,4,Hamdi Ayan,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-009951,1.0,7,,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-001375,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-001497,1.0,7,,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-008533,0.875,8,PKK,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-001209,1.0,7,,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-009347,0.3333333333333333,6,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması | PDY | ABD | Türkiye,0.8333333333333334,6,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması,0.8333333333333334,6,Fetullahçı Terör Örgütü/Paralel Devlet Yapılanması
+mlsum,turna,mlsum-test-002194,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-002240,1.0,8,,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-011583,0.0,1,Mehmetçik İlkokulu,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-008353,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-009642,0.8,5,Mazlum Kobani,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-002896,0.75,4,FOX,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-004665,0.875,8,Digne,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-009259,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-010655,0.7142857142857143,7,Recep Tayyip Erdoğan | Donald Trump,0.7142857142857143,7,Recep Tayyip Erdoğan | Donald Trump,0.7142857142857143,7,Recep Tayyip Erdoğan | Donald Trump
+mlsum,turna,mlsum-test-007473,0.6666666666666666,3,Zinedine Zidane,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-003726,0.8571428571428571,7,Cebeci Mahallesi,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-009456,0.9090909090909091,11,14,0.9090909090909091,11,14,0.9090909090909091,11,14
+mlsum,turna,mlsum-test-012140,0.75,4,Orhan Saka Konferans Salonu,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-003534,0.7777777777777778,9,Estonya | Almanya,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-012564,0.8,5,Galatasaray,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-005522,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-007070,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011797,0.9333333333333333,15,Santiago Bernabeu,1.0,15,,1.0,15,
+mlsum,turna,mlsum-test-006641,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-007722,0.5,4,Suudi Arabistan | Saudi Aramco,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-009074,0.8571428571428571,7,YPG,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-007956,0.75,4,FOX,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-002109,0.875,8,Fenerbahçe Beko,1.0,8,,1.0,8,
+mlsum,turna,mlsum-test-004369,0.3333333333333333,3,FETÖ | TSK,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-003955,0.75,4,Avusturya,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001111,0.8,5,ÇANAKKALE,0.8,5,ÇANAKKALE,0.8,5,ÇANAKKALE
+mlsum,turna,mlsum-test-006004,0.8,5,Sinan Ergin,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-000358,0.8,5,İSTANBUL Büyükşehir Belediye Başkanlığı,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-010330,0.8,5,İstanbul,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-009715,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-004055,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-010333,0.7142857142857143,7,YPG | Erdoğan,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-003879,0.5,2,6,0.5,2,6,0.5,2,6
+mlsum,turna,mlsum-test-000123,0.8,5,Keflavik Havalimanı,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-001240,0.6666666666666666,3,T3 Tipi Ceza İnfaz Kurumu,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-012478,0.8333333333333334,6,La Liga,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-011086,0.8333333333333334,6,TRT 1,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-001022,0.8333333333333334,6,Milli Savunma Bakanlığı,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-004031,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-001177,0.6,5,3 | 1,0.6,5,3 | 1,0.6,5,3 | 1
+mlsum,turna,mlsum-test-000538,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-005867,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-001237,0.5,4,Bakü | TİKA Hizmet,0.75,4,TİKA Hizmet,0.75,4,TİKA Hizmet
+mlsum,turna,mlsum-test-009017,0.6666666666666666,3,Fenerbahçe,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-004189,0.8,5,Necev Çölü,0.8,5,Necev Çölü,0.8,5,Necev Çölü
+mlsum,turna,mlsum-test-004919,0.6666666666666666,3,Mardin Valiliği,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-011746,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-008524,0.75,4,3,0.75,4,3,0.75,4,3
+mlsum,turna,mlsum-test-003771,0.6666666666666666,9,Katar | Bamini | Granada,0.8888888888888888,9,Bamini,0.8888888888888888,9,Bamini
+mlsum,turna,mlsum-test-009455,0.0,3,Rusya | Moskova | Aleksandra Karavılkov,0.0,3,Rusya | Moskova | Aleksandra Karavılkov,0.0,3,Rusya | Moskova | Aleksandra Karavılkov
+mlsum,turna,mlsum-test-002306,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-012750,0.8,5,TRT 1,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-010020,0.8571428571428571,7,Cenevre,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-010112,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-008307,0.8888888888888888,9,Belçika,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-004279,0.3333333333333333,3,Miha Zajc | Jaka Lucu,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-008312,,0,,,0,,,0,
+mlsum,turna,mlsum-test-007204,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-003337,0.75,4,Portekiz,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001641,0.4,5,Beşiktaş | şenol Güneş | Burak Yılmaz,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-001684,,0,,,0,,,0,
+mlsum,turna,mlsum-test-011570,0.875,8,Ruhsar Pekcan,0.875,8,Ruhsar Pekcan,0.875,8,Ruhsar Pekcan
+mlsum,turna,mlsum-test-007604,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-006295,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-007480,0.8,5,A Spor,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-007271,0.3333333333333333,3,İstanbul | Tarabya Bayırı Cadde,0.6666666666666666,3,Tarabya Bayırı Cadde,1.0,3,
+mlsum,turna,mlsum-test-008213,0.6666666666666666,3,ESENYURT,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-000939,0.75,4,YALOVA,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-011827,0.8181818181818182,11,Bayern Münih | Fener,1.0,11,,1.0,11,
+mlsum,turna,mlsum-test-011472,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-011351,0.75,4,FOX,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-001712,0.6666666666666666,3,Metropoll,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-001051,0.9285714285714286,14,Milli Eğitim Bakanlığı,0.9285714285714286,14,Milli Eğitim Bakanlığı,0.9285714285714286,14,Milli Eğitim Bakanlığı
+mlsum,turna,mlsum-test-007129,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-006024,0.3333333333333333,3,Karabük | Safranbolu,0.6666666666666666,3,Karabük,0.6666666666666666,3,Karabük
+mlsum,turna,mlsum-test-001900,1.0,5,,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004383,0.5,2,Bursa,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-003360,0.5714285714285714,7,Toplu Konut İdaresi | Edremit | 3000,0.5714285714285714,7,Toplu Konut İdaresi | Edremit | 3000,0.5714285714285714,7,Toplu Konut İdaresi | Edremit | 3000
+mlsum,turna,mlsum-test-003333,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-009406,1.0,6,,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-007906,,0,,,0,,,0,
+mlsum,turna,mlsum-test-002448,0.6666666666666666,3,İSTANBUL,0.6666666666666666,3,İSTANBUL,0.6666666666666666,3,İSTANBUL
+mlsum,turna,mlsum-test-003212,0.8,5,Rusya,1.0,5,,1.0,5,
+mlsum,turna,mlsum-test-004920,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-008139,1.0,4,,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-004404,0.75,4,Enerji Piyasası Düzenleme Kurumu,0.75,4,Enerji Piyasası Düzenleme Kurumu,1.0,4,
+mlsum,turna,mlsum-test-001318,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-007806,1.0,3,,1.0,3,,1.0,3,
+mlsum,turna,mlsum-test-009651,0.25,4,İstikbal Mobilya Kayserispor | Djedije | Samet Aybaba,0.75,4,Djedije,0.75,4,Djedije
+mlsum,turna,mlsum-test-001702,0.75,4,Kırıkkale Üniversitesi Eğitim Fakültesi Fen Bilgisi Öğretmenliği Bölümü,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-000875,1.0,2,,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-011450,0.0,2,Türkiye | Hatay,1.0,2,,1.0,2,
+mlsum,turna,mlsum-test-009478,0.7777777777777778,9,İNGİLTERE | Suriye,1.0,9,,1.0,9,
+mlsum,turna,mlsum-test-000250,0.5,4,Fenerbahçe | Almanya,0.75,4,Almanya,0.75,4,Almanya
+mlsum,turna,mlsum-test-001623,0.5,4,ABD | Oahu Adası,1.0,4,,1.0,4,
+mlsum,turna,mlsum-test-004162,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-002917,0.8333333333333334,6,Beykoz,1.0,6,,1.0,6,
+mlsum,turna,mlsum-test-007193,1.0,1,,1.0,1,,1.0,1,
+mlsum,turna,mlsum-test-008527,0.8571428571428571,7,Yarseli Barajı,1.0,7,,1.0,7,
+mlsum,turna,mlsum-test-008453,0.6666666666666666,3,Ayşe Altaylı,0.6666666666666666,3,Ayşe Altaylı,0.6666666666666666,3,Ayşe Altaylı
+mlsum,turna,mlsum-test-003763,0.75,4,Atazii,0.75,4,Atazii,0.75,4,Atazii
+tr_news,turna,tr_news-test-011081,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001928,,0,,,0,,,0,
+tr_news,turna,tr_news-test-000430,0.6,5,Çin | Jiuquan Fırlatma Üssü,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-012859,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004753,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004234,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-003856,1.0,6,,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-002414,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-012765,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-001771,0.6,5,CHP | Türkiye,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-011737,0.8,10,İsviçre | Nikos Anastasiadis,1.0,10,,1.0,10,
+tr_news,turna,tr_news-test-012843,0.8571428571428571,7,Şırnak,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-009458,1.0,8,,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-001506,0.75,4,Aramc,0.75,4,Aramc,0.75,4,Aramc
+tr_news,turna,tr_news-test-010232,0.6666666666666666,3,Türk Silahlı Kuvvetleri,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-007297,0.25,4,Recep Tayyip Erdoğan | Mustafa Varank | Mustafa Varanak,0.5,4,Recep Tayyip Erdoğan | Mustafa Varanak,0.5,4,Recep Tayyip Erdoğan | Mustafa Varanak
+tr_news,turna,tr_news-test-000550,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-000517,0.75,4,Florya,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-001621,1.0,8,,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-003779,0.8,5,Rodos Adası,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-004021,0.75,4,112 Acil Komuta Kontrol Merkezi,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-008750,0.875,8,Tekirdağ,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-010429,0.8,5,Santral Kampüsü,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-000457,0.0,4,Amerikan Basketbol Ligi | NBA | Cleveland Cavaliers | Russell Love,0.25,4,Amerikan Basketbol Ligi | Cleveland Cavaliers | Russell Love,0.25,4,Amerikan Basketbol Ligi | Cleveland Cavaliers | Russell Love
+tr_news,turna,tr_news-test-009730,1.0,7,,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-003434,0.5,4,Denizli | Gökpınar Baraj Göleti,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-012411,0.6,5,Ortaköy | Demet Akalın,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-011260,,0,,,0,,,0,
+tr_news,turna,tr_news-test-012162,0.5,6,Trabzon | İstanbul | Atatürk Havalimanı,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-009450,0.3333333333333333,3,Recep Tayyip Erdoğan | AK Parti,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-007257,,0,,,0,,,0,
+tr_news,turna,tr_news-test-003808,0.6,5,Türk Hava Yolları | Atatürk Havalimanı,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-007769,0.7142857142857143,7,Baskonia Vitoria Gasteiz | Fernando Buesa Arena,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-010212,0.75,4,Türkiye,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004808,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-014037,0.0,1,Van,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-015083,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-000117,0.8,5,Berkay Ustabaş,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013160,0.0,1,Mercedes-Benz,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-013972,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-002763,0.6666666666666666,6,Galatasaray | Cenk Gönen,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-012107,0.6666666666666666,3,Brezilya Futbol Federasyonu,0.6666666666666666,3,Brezilya Futbol Federasyonu,0.6666666666666666,3,Brezilya Futbol Federasyonu
+tr_news,turna,tr_news-test-007310,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-005886,0.8333333333333334,6,Samsun,0.8333333333333334,6,Samsun,0.8333333333333334,6,Samsun
+tr_news,turna,tr_news-test-004803,0.0,1,Cezayir,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-002692,0.0,1,Özlem Özkan,0.0,1,Özlem Özkan,0.0,1,Özlem Özkan
+tr_news,turna,tr_news-test-003721,0.8,5,Türkiye,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013240,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-005824,0.75,4,Kıbrıs,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-001766,0.6666666666666666,3,Mardin,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-001604,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-006569,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-001675,0.5,2,Alman Film Kontrol Derneği,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-006211,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-014701,0.5,2,Los Angeles,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-005951,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-010458,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-004575,0.8,5,Abdullah Öcalan,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013995,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-000752,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-012645,0.75,4,Tekirdağ,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-007952,,0,,,0,,,0,
+tr_news,turna,tr_news-test-009297,0.25,4,Uşak Arkeoloji Müzesi | Almanya | Ömer Çelik,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-002160,0.75,4,Elazığ,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-006546,0.6666666666666666,6,İngiltere | Norfolk,0.8333333333333334,6,İngiltere,0.8333333333333334,6,İngiltere
+tr_news,turna,tr_news-test-001367,0.7777777777777778,9,İzmir Cumhuriyet Başsavcılığı | Ege Üniversitesi,1.0,9,,1.0,9,
+tr_news,turna,tr_news-test-009573,0.8,5,Elazığ,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-005072,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-014381,0.0,3,Macaristan | Budapeşte | Doğu Tren İstasyonu,0.6666666666666666,3,Doğu Tren İstasyonu,0.6666666666666666,3,Doğu Tren İstasyonu
+tr_news,turna,tr_news-test-010891,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-010710,0.0,1,İngiltere,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-015359,0.75,4,Blue,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-014953,0.75,4,Almanya,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-006257,0.75,4,İstanbul,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010009,0.6666666666666666,3,ABD,0.6666666666666666,3,ABD,0.6666666666666666,3,ABD
+tr_news,turna,tr_news-test-003320,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-012215,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-001206,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-000792,0.8,5,MHP,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-011461,0.8,5,ArmenSarkisyan,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-003937,0.0,1,Çukurova Üniversitesi Tıp Fakültesi Balcalı,0.0,1,Çukurova Üniversitesi Tıp Fakültesi Balcalı,0.0,1,Çukurova Üniversitesi Tıp Fakültesi Balcalı
+tr_news,turna,tr_news-test-013403,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-005003,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-001383,0.5,10,PKK | Gül Kitabevi | Sait Akıllı | Yozgat İdare Mahkemesi | 884000,0.9,10,884000,0.9,10,884000
+tr_news,turna,tr_news-test-014840,0.75,4,Şampiyonlar Ligi,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004024,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-015035,1.0,6,,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-001746,0.8,5,Antalya,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-006572,0.6666666666666666,3,M.T.,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004805,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-007848,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-011014,0.6666666666666666,3,Türkiye,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-014464,0.8,5,Çetin Saner,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-006313,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-002816,0.7777777777777778,9,Spor | 4,0.7777777777777778,9,Spor | 4,0.7777777777777778,9,Spor | 4
+tr_news,turna,tr_news-test-006404,0.75,4,Türkiye,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-006149,0.7142857142857143,7,AKP | Kızılcahamam,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-003620,0.4,5,Beşiktaş | Bursaspor | 4,0.4,5,Beşiktaş | Bursaspor | 4,0.4,5,Beşiktaş | Bursaspor | 4
+tr_news,turna,tr_news-test-011621,0.5,8,THY Euroleague | İstanbul BBSK | 30 | 4,0.625,8,THY Euroleague | 30 | 4,0.625,8,THY Euroleague | 30 | 4
+tr_news,turna,tr_news-test-004617,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-012170,0.8823529411764706,17,THY Euroleague | Sinan Erdem Spor Salonu,1.0,17,,1.0,17,
+tr_news,turna,tr_news-test-011854,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-011230,0.8,10,Fetullah Gülen | Bank Asya,1.0,10,,1.0,10,
+tr_news,turna,tr_news-test-001240,0.8333333333333334,6,Spor Toto Süper,0.8333333333333334,6,Spor Toto Süper,0.8333333333333334,6,Spor Toto Süper
+tr_news,turna,tr_news-test-010551,0.75,4,Vatikan,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-011001,0.6,5,Akıncı Üssü | Sakarya,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-002959,0.6666666666666666,3,İkitelli,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-009258,0.3333333333333333,3,Fransa | Twitter,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-012635,0.25,4,İzmir | Mustafa Kemal Atatürk | Suriye,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004232,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-002831,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-008002,0.8333333333333334,6,Y.G,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-006561,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004668,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-011090,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-011935,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-009656,0.75,8,Zorlu Performans Sanatları Merkezi | Zorlu PSM Ana Tiyatro,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-003795,0.6666666666666666,6,Özgürlük ve Dayanışma Partisi | Erdoğan,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-011874,0.6666666666666666,6,ABD | Stephen Paddock,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-005615,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-014617,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-013321,0.75,8,Uzundere İlçesi | 18,0.75,8,Uzundere İlçesi | 18,0.75,8,Uzundere İlçesi | 18
+tr_news,turna,tr_news-test-013454,0.8,5,Meclis,0.8,5,Meclis,0.8,5,Meclis
+tr_news,turna,tr_news-test-000966,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-003956,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-014250,0.8,5,Kemal Kılıçdaroğlu,0.8,5,Kemal Kılıçdaroğlu,0.8,5,Kemal Kılıçdaroğlu
+tr_news,turna,tr_news-test-000556,0.3333333333333333,9,Diyarbakır | Elazığ | Bitlis | Van | Hakkari | Sivas Valiliği,0.4444444444444444,9,Diyarbakır | Elazığ | Bitlis | Van | Hakkari,0.4444444444444444,9,Diyarbakır | Elazığ | Bitlis | Van | Hakkari
+tr_news,turna,tr_news-test-013956,0.0,1,Altındağ Belediyesi,0.0,1,Altındağ Belediyesi,1.0,1,
+tr_news,turna,tr_news-test-005460,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-006937,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-004630,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-001146,0.5,4,Recep Tayyip Erdoğan | Emin Güven,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-003644,0.75,4,Afganistan,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-009833,0.6,5,Bakü | Azerbaycan Futbol Federasyonu,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-015205,0.5,4,Uluslararası Ceza Mahkemesi Savcılığının | İsrail,0.75,4,Uluslararası Ceza Mahkemesi Savcılığının,0.75,4,Uluslararası Ceza Mahkemesi Savcılığının
+tr_news,turna,tr_news-test-012443,0.6666666666666666,3,Liverpool,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-005447,0.4,5,Türkiye Sualtı Sporları Federasyonu | TSSF | Hasan Koşu,0.4,5,Türkiye Sualtı Sporları Federasyonu | TSSF | Hasan Koşu,0.4,5,Türkiye Sualtı Sporları Federasyonu | TSSF | Hasan Koşu
+tr_news,turna,tr_news-test-003674,0.8888888888888888,9,Gaziantep Bölge Adliye Mahkemesi,1.0,9,,1.0,9,
+tr_news,turna,tr_news-test-011357,0.5,6,Kilis | Suriye | Türkiye,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-008642,0.3333333333333333,3,Türk Hava Kurumu | Osman Yıldırım,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-006842,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-015346,0.75,4,Sofya,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-011141,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-007942,0.6666666666666666,3,İtalya,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-002470,0.0,2,Ebru Gündeş | Aşık,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-004581,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-002415,0.3333333333333333,3,BUDO | İstanbul Şehir Hatları AŞ,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004264,0.5,2,Nuffield Health,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-012918,0.4,5,el-Beşir | Suriye | Beşar Esad,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-009732,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-009345,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-004544,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-012955,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010130,0.75,8,Ekrem Dereli | Enes Dereli,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-007412,0.5714285714285714,7,İngiltere | Londra | Muniş Bansal,0.7142857142857143,7,İngiltere | Londra,0.7142857142857143,7,İngiltere | Londra
+tr_news,turna,tr_news-test-010112,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-006906,0.6666666666666666,3,Borussia Dortmund,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-006262,1.0,7,,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-003790,0.0,1,Alman Ordusu,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-002393,0.75,4,Manisa,0.75,4,Manisa,0.75,4,Manisa
+tr_news,turna,tr_news-test-008826,0.8,5,Kastamonu,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-008543,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001574,1.0,6,,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-013108,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-000816,0.5,2,Vitor Pereira,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-014943,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001899,0.5555555555555556,9,Trabzonspor | Spor Toto Süper | Sivasspor | 30,0.5555555555555556,9,Trabzonspor | Spor Toto Süper | Sivasspor | 30,0.5555555555555556,9,Trabzonspor | Spor Toto Süper | Sivasspor | 30
+tr_news,turna,tr_news-test-002645,0.75,4,Şırnak,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010871,0.6666666666666666,3,Yitik Ülke Yayınları,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-002769,0.0,2,Şili | ESO,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-013729,0.75,4,Batı,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-011801,0.75,4,Joan Oliver,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-007301,0.8,5,NTV,0.8,5,NTV,0.8,5,NTV
+tr_news,turna,tr_news-test-010332,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-001101,0.75,8,Newcastle United | Muhafazakar Parti,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-006652,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-006599,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-010324,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-008106,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-009167,1.0,7,,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-004345,0.8,5,Brezilya,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-009594,0.25,4,Avrupa Adalet Divanı | Hüsnü Mübarek | Avrupa Birliği,0.5,4,Hüsnü Mübarek | Avrupa Birliği,0.5,4,Hüsnü Mübarek | Avrupa Birliği
+tr_news,turna,tr_news-test-014934,0.6666666666666666,3,Hasan Ruhani,0.6666666666666666,3,Hasan Ruhani,0.6666666666666666,3,Hasan Ruhani
+tr_news,turna,tr_news-test-000203,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-011797,0.6666666666666666,3,Recep Tayyip Erdoğan,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-012491,0.75,4,Aziz Kocaoğlu,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-001982,0.8333333333333334,6,Faik Öztrak,0.8333333333333334,6,Faik Öztrak,0.8333333333333334,6,Faik Öztrak
+tr_news,turna,tr_news-test-011822,0.8,5,İhsan Aslan,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-015348,0.5,4,Ankara Esenboğa Havalimanı | Şanlıurfa GAP Havaalanı,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-009311,0.4,5,Recep Tayyip Erdoğan | Vladimir Putin | Putin,0.4,5,Recep Tayyip Erdoğan | Vladimir Putin | Putin,0.4,5,Recep Tayyip Erdoğan | Vladimir Putin | Putin
+tr_news,turna,tr_news-test-013023,1.0,7,,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-004614,,0,,,0,,,0,
+tr_news,turna,tr_news-test-013325,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-011106,1.0,10,,1.0,10,,1.0,10,
+tr_news,turna,tr_news-test-005885,0.6666666666666666,3,İstanbul,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-001931,0.75,4,ABD,0.75,4,ABD,0.75,4,ABD
+tr_news,turna,tr_news-test-005077,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-007517,0.0,2,Sivas | 3,0.5,2,3,0.5,2,3
+tr_news,turna,tr_news-test-002739,0.75,4,Yargıtay,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-007853,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-000058,0.8,5,Tayyip Erdoğan,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-012514,0.5,2,Buğday Derneği,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-015194,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-012473,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004557,0.5,4,Fenerbahçe Kulübü | Fenerbahçe,0.75,4,Fenerbahçe Kulübü,0.75,4,Fenerbahçe Kulübü
+tr_news,turna,tr_news-test-008667,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-013212,0.6666666666666666,6,Ukrayna | Andrey Kobalev,0.8333333333333334,6,Andrey Kobalev,0.8333333333333334,6,Andrey Kobalev
+tr_news,turna,tr_news-test-003085,0.5,2,Başakşehir,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-008791,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-001843,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-015103,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010832,0.9,10,Türkiye,1.0,10,,1.0,10,
+tr_news,turna,tr_news-test-005161,0.6666666666666666,3,Burak Gemicioğlu,0.6666666666666666,3,Burak Gemicioğlu,0.6666666666666666,3,Burak Gemicioğlu
+tr_news,turna,tr_news-test-014597,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-011072,0.0,1,ABD,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-010548,0.4,5,Bülent Tezcan | Recep Tayyip Erdoğan | Anadolu,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-003435,0.75,4,Kültür ve Turizm Bakanlığı,0.75,4,Kültür ve Turizm Bakanlığı,0.75,4,Kültür ve Turizm Bakanlığı
+tr_news,turna,tr_news-test-006466,1.0,6,,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-013221,0.8571428571428571,7,ABD,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-002797,0.6666666666666666,3,Hatay,0.6666666666666666,3,Hatay,0.6666666666666666,3,Hatay
+tr_news,turna,tr_news-test-009353,0.6,5,Şampiyonlar Ligi | NTV Spor,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013498,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-009190,0.6666666666666666,3,Türkiye,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-000009,0.5,4,Beşiktaş | Kartal,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010378,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-005612,1.0,7,,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-008460,0.5,2,İbrahim Kalın,0.5,2,İbrahim Kalın,0.5,2,İbrahim Kalın
+tr_news,turna,tr_news-test-000337,1.0,8,,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-001936,0.75,4,Hakimler ve Savcılar Kurulu,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-006281,0.6666666666666666,3,Mehmet Siyam Kesimoğlu,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-015245,0.5,6,Kobani | Yüzüncü Yıl Üniversitesi | 1,0.8333333333333334,6,1,0.8333333333333334,6,1
+tr_news,turna,tr_news-test-014420,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-013988,0.75,4,Ericsson,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-005323,0.4,5,Ankara | Üngör | Hamdullah Sağlam,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-004137,0.5,4,El Arabiya gazetesi | Sur,0.75,4,El Arabiya gazetesi,0.75,4,El Arabiya gazetesi
+tr_news,turna,tr_news-test-001000,0.0,1,Mustafa Ortak,0.0,1,Mustafa Ortak,0.0,1,Mustafa Ortak
+tr_news,turna,tr_news-test-004162,0.6,5,Rusya | Kuzey Buz Denizi,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-015234,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-009837,0.0,1,Amerikan Tıp Dergisi,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-001365,0.3333333333333333,3,Barcelona | Arda Turan,0.6666666666666666,3,Arda Turan,0.6666666666666666,3,Arda Turan
+tr_news,turna,tr_news-test-001484,0.75,4,25,0.75,4,25,0.75,4,25
+tr_news,turna,tr_news-test-012685,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-008414,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-014152,0.5,2,Et ve Süt Kurumu,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001200,0.6,5,Kütahya | Şaphane,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013190,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-009232,0.8,5,İstanbul,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-013279,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-002176,0.75,4,CHP,0.75,4,CHP,0.75,4,CHP
+tr_news,turna,tr_news-test-002219,0.4,5,Kozluk | Fatih Aktoğa | 5,0.8,5,5,0.8,5,5
+tr_news,turna,tr_news-test-011435,0.6666666666666666,3,ABD,0.6666666666666666,3,ABD,0.6666666666666666,3,ABD
+tr_news,turna,tr_news-test-008227,0.8,5,Ducati,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-009533,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-002860,0.3333333333333333,3,Kanada | DAEŞ,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004584,0.0,1,Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünce,0.0,1,Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünce,0.0,1,Yenilik ve Eğitim Teknolojileri Genel Müdürlüğünce
+tr_news,turna,tr_news-test-009142,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-015135,0.0,2,Türk Tabipleri Birliği | TTB,0.5,2,Türk Tabipleri Birliği,0.5,2,Türk Tabipleri Birliği
+tr_news,turna,tr_news-test-010506,1.0,6,,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-007320,0.6666666666666666,6,Binyamin Netanyahu | Benny Gantz,1.0,6,,1.0,6,
+tr_news,turna,tr_news-test-003659,1.0,3,,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-009351,0.75,4,İmralı,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-013099,0.9090909090909091,11,Kadir Has Stadı,1.0,11,,1.0,11,
+tr_news,turna,tr_news-test-012649,0.8,5,Gültepe Tüneli,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-011964,0.75,4,15 Temmuz Şehitler Köprüsü,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-003475,0.5,4,Ahmet Demircan | Türkiye,0.75,4,Ahmet Demircan,0.75,4,Ahmet Demircan
+tr_news,turna,tr_news-test-012357,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-005396,,0,,,0,,,0,
+tr_news,turna,tr_news-test-006899,0.875,8,Dinamo Kiev,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-011647,0.75,4,Antalya,0.75,4,Antalya,0.75,4,Antalya
+tr_news,turna,tr_news-test-006458,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-007574,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-008968,0.8571428571428571,7,Recep Tayyip Erdoğan,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-007815,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-002094,0.6666666666666666,3,Ankara,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-004285,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-003881,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001110,1.0,8,,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-005849,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-000364,0.4,5,Ankara | Brett McGurk | Suriye,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-010196,0.3333333333333333,3,Reuven Rivlin | Binyamin Netanyahu,0.3333333333333333,3,Reuven Rivlin | Binyamin Netanyahu,0.3333333333333333,3,Reuven Rivlin | Binyamin Netanyahu
+tr_news,turna,tr_news-test-009605,,0,,,0,,,0,
+tr_news,turna,tr_news-test-003977,0.5,4,CHP | Recep Tayyip Erdoğan,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-010199,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-003805,0.875,8,Kuzey Irak,1.0,8,,1.0,8,
+tr_news,turna,tr_news-test-000129,0.3333333333333333,3,Yunanistan | Midilli Adası,0.6666666666666666,3,Midilli Adası,0.6666666666666666,3,Midilli Adası
+tr_news,turna,tr_news-test-001234,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-012271,0.6666666666666666,3,Şam,1.0,3,,1.0,3,
+tr_news,turna,tr_news-test-010934,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-001015,1.0,1,,1.0,1,,1.0,1,
+tr_news,turna,tr_news-test-003954,1.0,5,,1.0,5,,1.0,5,
+tr_news,turna,tr_news-test-001167,0.5,2,Çorum,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-000544,1.0,2,,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-014915,0.8571428571428571,7,Tibet Platosu,1.0,7,,1.0,7,
+tr_news,turna,tr_news-test-005719,0.75,4,Gazze,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-001231,0.3333333333333333,3,Banksy | Wall Street,0.6666666666666666,3,Wall Street,0.6666666666666666,3,Wall Street
+tr_news,turna,tr_news-test-008907,0.7142857142857143,7,TRT Spor | Hacıosmanoğu,0.8571428571428571,7,Hacıosmanoğu,0.8571428571428571,7,Hacıosmanoğu
+tr_news,turna,tr_news-test-004111,0.0,2,Oxford Üniversitesi | Paul Ramchandani,1.0,2,,1.0,2,
+tr_news,turna,tr_news-test-004813,1.0,4,,1.0,4,,1.0,4,
+tr_news,turna,tr_news-test-011601,0.8888888888888888,9,Spor Toto Basketbol Ligi,0.8888888888888888,9,Spor Toto Basketbol Ligi,0.8888888888888888,9,Spor Toto Basketbol Ligi
+tr_news,turna,tr_news-test-008405,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002619,,0,,,0,,,0,
+xlsum,turna,xlsum-test-000456,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000102,,0,,,0,,,0,
+xlsum,turna,xlsum-test-003037,0.25,4,Fransa | Afganistan | 2007,0.5,4,Fransa | 2007,0.5,4,Fransa | 2007
+xlsum,turna,xlsum-test-001126,0.6666666666666666,3,Talbani,0.6666666666666666,3,Talbani,0.6666666666666666,3,Talbani
+xlsum,turna,xlsum-test-001003,0.25,4,ABD | Sean Schuman | Ashton Carter,0.25,4,ABD | Sean Schuman | Ashton Carter,0.25,4,ABD | Sean Schuman | Ashton Carter
+xlsum,turna,xlsum-test-000914,0.5,4,Gazze Şeridi | Muhammed Ebu Hüdayr,0.75,4,Gazze Şeridi,1.0,4,
+xlsum,turna,xlsum-test-000571,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-003016,0.75,8,Ahmet Davutoğlu | Recep Tayyip Erdoğan,0.875,8,Ahmet Davutoğlu,0.875,8,Ahmet Davutoğlu
+xlsum,turna,xlsum-test-000419,0.6,5,Recep Tayyip Erdoğan | Kandil,0.8,5,Recep Tayyip Erdoğan,0.8,5,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-002771,0.75,4,İstiklal Caddesi,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-003033,0.8,5,Mesut Barzani,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002233,1.0,10,,1.0,10,,1.0,10,
+xlsum,turna,xlsum-test-000356,0.8,5,12,0.8,5,12,0.8,5,12
+xlsum,turna,xlsum-test-002418,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001728,0.75,4,Brüksel,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000130,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000122,0.8333333333333334,6,Donald Trump,0.8333333333333334,6,Donald Trump,0.8333333333333334,6,Donald Trump
+xlsum,turna,xlsum-test-000383,0.3333333333333333,3,Rusya | Moskova,0.6666666666666666,3,Moskova,0.6666666666666666,3,Moskova
+xlsum,turna,xlsum-test-000895,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000952,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002069,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002465,0.8333333333333334,6,BBC,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-000108,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002298,0.6666666666666666,3,Güney Kore,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000814,0.6666666666666666,3,Adalet Bakanlığı,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002932,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-002661,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002872,0.5,2,Amundsen Körfezi,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002232,0.5,4,İtalya | İskoçya,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001718,0.6666666666666666,6,Rakka | Sotlof,0.8333333333333334,6,Sotlof,0.8333333333333334,6,Sotlof
+xlsum,turna,xlsum-test-000902,0.6666666666666666,3,Diyarbakır,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001839,0.8,5,ABD,0.8,5,ABD,0.8,5,ABD
+xlsum,turna,xlsum-test-002413,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001139,0.75,4,AP Genel Kurulu,0.75,4,AP Genel Kurulu,0.75,4,AP Genel Kurulu
+xlsum,turna,xlsum-test-003315,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000026,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-003108,0.75,4,Donald Trump,0.75,4,Donald Trump,0.75,4,Donald Trump
+xlsum,turna,xlsum-test-003300,0.0,1,Demokratik Kongo Cumhuriyeti,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000653,0.6666666666666666,3,Statista,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002859,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001731,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001393,0.6666666666666666,6,Los Angeles | Florencio Chaidez,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001138,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000636,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000881,0.9,10,Ruana,0.9,10,Ruana,1.0,10,
+xlsum,turna,xlsum-test-003127,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001378,0.75,4,Reuters,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000418,0.5,4,Seare Mekonnen | Addis Ababa,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000379,0.8571428571428571,7,İnsan Hakları Yüksek Komitesi,0.8571428571428571,7,İnsan Hakları Yüksek Komitesi,0.8571428571428571,7,İnsan Hakları Yüksek Komitesi
+xlsum,turna,xlsum-test-001556,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000396,0.6666666666666666,9,Irak | Suriye | Libya,1.0,9,,1.0,9,
+xlsum,turna,xlsum-test-001470,0.5714285714285714,7,Türkiye Sağlık Enstitüleri Başkanlığı | SBÜ | Fahrettin Koca,0.5714285714285714,7,Türkiye Sağlık Enstitüleri Başkanlığı | SBÜ | Fahrettin Koca,0.5714285714285714,7,Türkiye Sağlık Enstitüleri Başkanlığı | SBÜ | Fahrettin Koca
+xlsum,turna,xlsum-test-001408,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002472,0.8,5,Türkiye İstatistik Kurumu,0.8,5,Türkiye İstatistik Kurumu,0.8,5,Türkiye İstatistik Kurumu
+xlsum,turna,xlsum-test-001083,0.7142857142857143,7,İtalya | AB,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-003305,0.6,5,ABD | Michael Brown,0.8,5,ABD,0.8,5,ABD
+xlsum,turna,xlsum-test-000177,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002988,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001881,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002196,0.5,6,Ahmet Davutoğlu | Selahattin Demirtaş | Suruç,0.8333333333333334,6,Ahmet Davutoğlu,0.8333333333333334,6,Ahmet Davutoğlu
+xlsum,turna,xlsum-test-000511,1.0,7,,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-001550,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000322,0.7142857142857143,7,Muhafazakar Parti | Corbyn,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-002261,0.6666666666666666,3,KKTC,0.6666666666666666,3,KKTC,0.6666666666666666,3,KKTC
+xlsum,turna,xlsum-test-001200,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002574,0.75,4,Mısır,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002533,0.0,1,ABD,0.0,1,ABD,0.0,1,ABD
+xlsum,turna,xlsum-test-001481,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002364,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000787,0.2,5,Suriye | Şam | Rusya | Sergey Shoigu,0.6,5,Rusya | Sergey Shoigu,0.6,5,Rusya | Sergey Shoigu
+xlsum,turna,xlsum-test-002885,0.0,2,Recep Tayyip Erdoğan | Münbiç,0.5,2,Recep Tayyip Erdoğan,0.5,2,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-000284,0.6666666666666666,3,Humus,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000187,0.6666666666666666,3,Dublin,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002708,0.0,1,Brezilya,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000933,0.4,5,Barack Obama | Florida | El Kaide,0.8,5,Barack Obama,0.8,5,Barack Obama
+xlsum,turna,xlsum-test-003166,0.75,4,Çankaya Köşkü,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001185,,0,,,0,,,0,
+xlsum,turna,xlsum-test-000326,0.5,2,İngiltere,0.5,2,İngiltere,0.5,2,İngiltere
+xlsum,turna,xlsum-test-000953,0.8,5,Thorbjorn Eide,0.8,5,Thorbjorn Eide,0.8,5,Thorbjorn Eide
+xlsum,turna,xlsum-test-000413,0.75,4,Dickens,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001857,0.75,4,Patagonya,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002603,0.5,2,San Diego Hayvanat Bahçesi,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001494,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000666,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001516,0.5,4,Sergey Lavrov | İdlib,0.75,4,Sergey Lavrov,0.75,4,Sergey Lavrov
+xlsum,turna,xlsum-test-001455,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000858,0.5,4,İngiltere | Sheffield United,0.75,4,İngiltere,0.75,4,İngiltere
+xlsum,turna,xlsum-test-002745,0.6,5,ABD | Rainier Dağı Ulusal Parkı,0.8,5,ABD,0.8,5,ABD
+xlsum,turna,xlsum-test-001093,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-002874,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002799,0.75,4,Özgürlük Partisi,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002654,0.8571428571428571,7,Ada,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-000292,0.3333333333333333,3,Recep Tayyip Erdoğan | Erdoğan,0.6666666666666666,3,Recep Tayyip Erdoğan,0.6666666666666666,3,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-002495,,0,,,0,,,0,
+xlsum,turna,xlsum-test-002600,0.6,5,Cizre | Ahmet Şık,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000700,0.3333333333333333,3,Katar | Şeyh Hamad bin Hamad el-Tani,0.6666666666666666,3,Şeyh Hamad bin Hamad el-Tani,0.6666666666666666,3,Şeyh Hamad bin Hamad el-Tani
+xlsum,turna,xlsum-test-002187,0.8,5,Brüksel,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002986,0.4,5,İngiltere | Independent gazetesi | Abdulfettah Mursi,0.4,5,İngiltere | Independent gazetesi | Abdulfettah Mursi,0.4,5,İngiltere | Independent gazetesi | Abdulfettah Mursi
+xlsum,turna,xlsum-test-001002,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-000669,0.5,4,Çin | Animal Asia,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001893,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001554,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001105,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002621,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002818,0.8333333333333334,6,İzmir,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002281,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000899,0.5,4,Kahire | Tahrir Meydanı,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002804,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001328,0.3333333333333333,3,Financial Times | GlobalSource,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-003147,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-003178,0.8,5,Recep Tayyip Erdoğan,0.8,5,Recep Tayyip Erdoğan,0.8,5,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-000229,0.3333333333333333,6,Birleşik Arap Emirlikleri | BAE | Beitar Jerusalem Kulübü | Binyamin Netanyahu,0.5,6,Birleşik Arap Emirlikleri | Beitar Jerusalem Kulübü | Binyamin Netanyahu,0.5,6,Birleşik Arap Emirlikleri | Beitar Jerusalem Kulübü | Binyamin Netanyahu
+xlsum,turna,xlsum-test-000938,0.8,5,İngiltere,0.8,5,İngiltere,0.8,5,İngiltere
+xlsum,turna,xlsum-test-003366,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000131,0.0,1,Fransa,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-003297,0.75,8,Recep Tayyip Erdoğan | Irak Kürt Bölgesel Yönetimi,0.75,8,Recep Tayyip Erdoğan | Irak Kürt Bölgesel Yönetimi,0.75,8,Recep Tayyip Erdoğan | Irak Kürt Bölgesel Yönetimi
+xlsum,turna,xlsum-test-001292,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001643,,0,,,0,,,0,
+xlsum,turna,xlsum-test-001096,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000271,0.75,4,2,0.75,4,2,0.75,4,2
+xlsum,turna,xlsum-test-000864,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002323,0.2,5,ABD Dışişleri Bakanlığı | Mısır | Shaima Swileh | Abdullah Hassan,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002940,0.8571428571428571,7,Beyaz Saray,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-001288,0.8333333333333334,6,Donald Trump,0.8333333333333334,6,Donald Trump,0.8333333333333334,6,Donald Trump
+xlsum,turna,xlsum-test-000870,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002684,0.6666666666666666,3,Mumağ,0.6666666666666666,3,Mumağ,0.6666666666666666,3,Mumağ
+xlsum,turna,xlsum-test-002044,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001620,0.3333333333333333,3,Milliyet Gazetesi | Güngör Mengi,0.3333333333333333,3,Milliyet Gazetesi | Güngör Mengi,0.3333333333333333,3,Milliyet Gazetesi | Güngör Mengi
+xlsum,turna,xlsum-test-002633,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001879,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000585,0.6666666666666666,3,Latin Amerika,0.6666666666666666,3,Latin Amerika,0.6666666666666666,3,Latin Amerika
+xlsum,turna,xlsum-test-001084,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-001010,0.5714285714285714,7,Menbic | YPG | Menbiç,0.7142857142857143,7,YPG | Menbiç,0.7142857142857143,7,YPG | Menbiç
+xlsum,turna,xlsum-test-003051,0.6666666666666666,3,Franciscus,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002299,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002207,0.5,4,Afganistan | Hamid Karzai,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001076,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-003059,0.5,2,Recep Tayyip Erdoğan,0.5,2,Recep Tayyip Erdoğan,0.5,2,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-002394,0.5,4,Avrupa | Londra,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001754,0.5,6,Notre Dame Katedrali | Salah Abdelslam | 7,0.8333333333333334,6,7,0.8333333333333334,6,7
+xlsum,turna,xlsum-test-002390,0.75,4,Türkiye,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001635,0.6666666666666666,3,Rabobank,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001482,0.5,4,NTV | Mete Çubukçu,0.5,4,NTV | Mete Çubukçu,0.5,4,NTV | Mete Çubukçu
+xlsum,turna,xlsum-test-000898,0.8,5,Donald Trump,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000566,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002087,0.5,4,Avrupa Konseyi Parlamenter Meclisi | AKPM,0.5,4,Avrupa Konseyi Parlamenter Meclisi | AKPM,0.5,4,Avrupa Konseyi Parlamenter Meclisi | AKPM
+xlsum,turna,xlsum-test-002021,0.75,4,Santiago,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000372,0.75,4,Muhammed Mursi,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-003095,0.6666666666666666,3,Michigan,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000192,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000449,0.8571428571428571,7,Kemal Kılıçdaroğlu,0.8571428571428571,7,Kemal Kılıçdaroğlu,0.8571428571428571,7,Kemal Kılıçdaroğlu
+xlsum,turna,xlsum-test-000626,0.8571428571428571,7,Almanya,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-002570,0.8181818181818182,11,Adalet ve Kalkınma Partisi | Türkiye,1.0,11,,1.0,11,
+xlsum,turna,xlsum-test-000655,0.75,4,Rome,0.75,4,Rome,0.75,4,Rome
+xlsum,turna,xlsum-test-003244,0.8,5,Donald Trump,0.8,5,Donald Trump,0.8,5,Donald Trump
+xlsum,turna,xlsum-test-002787,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001729,0.3333333333333333,3,Hasan Ruhani | Federica Mogherini,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002442,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000260,0.25,4,İngiltere | Londra | Bath Üniversitesi,0.5,4,İngiltere | Londra,0.5,4,İngiltere | Londra
+xlsum,turna,xlsum-test-001576,0.8,5,Yunanistan,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001563,0.6666666666666666,3,TBMM Genel Kurulu,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002440,0.75,4,ABD,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001917,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002167,0.8333333333333334,6,Dünya Sağlık Örgütü,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001029,0.8333333333333334,6,Temsilciler Meclisi,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002266,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000047,0.6666666666666666,6,ABD | Hawaiian Havayoları,0.8333333333333334,6,ABD,0.8333333333333334,6,ABD
+xlsum,turna,xlsum-test-002786,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002952,0.75,4,Selahaddin,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000469,,0,,,0,,,0,
+xlsum,turna,xlsum-test-002792,0.6,5,Donald Trump | Joe Biden,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002199,0.6666666666666666,3,Avustralya,0.6666666666666666,3,Avustralya,0.6666666666666666,3,Avustralya
+xlsum,turna,xlsum-test-003075,0.6666666666666666,3,BM İnsan Hakları Konseyi,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001092,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-003148,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002625,0.6,5,Çevre Bakanlığı | Michael Gove,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001202,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001780,0.5,2,New York,0.5,2,New York,0.5,2,New York
+xlsum,turna,xlsum-test-000647,0.8,5,Muhammed Mursi,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001858,0.8,5,Şam,0.8,5,Şam,0.8,5,Şam
+xlsum,turna,xlsum-test-000013,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002957,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002947,0.3333333333333333,3,ABD | Donald Trump,0.6666666666666666,3,Donald Trump,0.6666666666666666,3,Donald Trump
+xlsum,turna,xlsum-test-001078,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002050,0.8333333333333334,6,PKK,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-003120,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000731,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002079,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000435,,0,,,0,,,0,
+xlsum,turna,xlsum-test-002561,0.5,2,ABD,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001222,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002617,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002494,0.9,10,BBC Türkçe,1.0,10,,1.0,10,
+xlsum,turna,xlsum-test-001531,0.5,2,İngiltere,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-003123,0.6,5,Türkiye Cumhuriyet Merkez Bankası | Merkez Bankası Para Politikası Kurulu,0.8,5,Türkiye Cumhuriyet Merkez Bankası,0.8,5,Türkiye Cumhuriyet Merkez Bankası
+xlsum,turna,xlsum-test-000661,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002209,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-003189,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002172,0.6,5,Kadıköy | BBC Türkçe,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000002,0.6666666666666666,3,ABD,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002453,0.6,5,Fransa | Vagadugu,0.8,5,Fransa,0.8,5,Fransa
+xlsum,turna,xlsum-test-001327,0.8,5,Avrupa Birliği,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002001,0.75,4,Vladimir Putin,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000079,0.8333333333333334,6,William Hague,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-000458,0.8333333333333334,6,Porosşenko,0.8333333333333334,6,Porosşenko,0.8333333333333334,6,Porosşenko
+xlsum,turna,xlsum-test-001486,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-003304,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001259,0.5,2,Güney Afrika,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000980,0.8,5,Recep Tayyip Erdoğan,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000237,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000986,0.7142857142857143,7,Şanlıurfa | Kara Kuvvetleri Komutanlığı İleri Müşterek Harekât Merkezi,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-000350,0.75,4,Suriye,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002997,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-001990,0.25,4,İngiltere | Londra | Kuzey Batı LGBT Gençliği,0.5,4,İngiltere | Londra,0.5,4,İngiltere | Londra
+xlsum,turna,xlsum-test-003342,0.16666666666666666,6,Irak Kürt Bölgesel Yönetimi | IKBY | Neçirvan Barzani | Mesud Dicle | Türkiye,0.3333333333333333,6,Irak Kürt Bölgesel Yönetimi | IKBY | Neçirvan Barzani | Mesud Dicle,0.3333333333333333,6,Irak Kürt Bölgesel Yönetimi | IKBY | Neçirvan Barzani | Mesud Dicle
+xlsum,turna,xlsum-test-000283,0.25,4,Rusya | Vladimir Putin | Aleksey Kojin,0.5,4,Vladimir Putin | Aleksey Kojin,0.5,4,Vladimir Putin | Aleksey Kojin
+xlsum,turna,xlsum-test-003115,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002181,0.6666666666666666,3,Birleşmiş Milletler Çocuklara Yardım Fonu,0.6666666666666666,3,Birleşmiş Milletler Çocuklara Yardım Fonu,0.6666666666666666,3,Birleşmiş Milletler Çocuklara Yardım Fonu
+xlsum,turna,xlsum-test-003136,0.6666666666666666,6,Pasifik Okyanusu | Guam,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-000515,0.8,10,Kore Halk Ordusu | Pasifik,1.0,10,,1.0,10,
+xlsum,turna,xlsum-test-000525,0.5,4,Kolombiya | Afrika,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002702,0.8333333333333334,6,Hindistan,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001946,0.5,6,Muhammed el-Uteybi | Wall Street Journal | Kaşıkçı,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002251,0.7142857142857143,7,Dünya Ekonomik Forumu | World Ekonomik Forumu,0.7142857142857143,7,Dünya Ekonomik Forumu | World Ekonomik Forumu,0.7142857142857143,7,Dünya Ekonomik Forumu | World Ekonomik Forumu
+xlsum,turna,xlsum-test-000676,1.0,11,,1.0,11,,1.0,11,
+xlsum,turna,xlsum-test-001085,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002161,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002484,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001733,0.3333333333333333,3,Jim Vidmar | Facebook,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000867,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002208,0.6666666666666666,6,Akdeniz | Avrupa Birliği,0.8333333333333334,6,Avrupa Birliği,0.8333333333333334,6,Avrupa Birliği
+xlsum,turna,xlsum-test-003093,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002989,0.8,5,Joe Biden,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-002825,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000823,0.3333333333333333,3,Suudi Arabistan | Katar,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002920,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-001276,0.5714285714285714,7,Suriye İhlal Belgeleme Merkezi | Şam | Guta,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-001634,0.6666666666666666,6,İtalya | Genova İnceleme Mahkemesi,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002751,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-001529,0.5,2,Dışişleri Bakanlığı,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001794,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002119,0.8571428571428571,7,Ankara,0.8571428571428571,7,Ankara,0.8571428571428571,7,Ankara
+xlsum,turna,xlsum-test-001849,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000495,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001015,1.0,7,,1.0,7,,1.0,7,
+xlsum,turna,xlsum-test-000920,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000262,0.6666666666666666,6,Daily Telegraph gazetesi | Atlantik İttifakı,0.8333333333333334,6,Daily Telegraph gazetesi,0.8333333333333334,6,Daily Telegraph gazetesi
+xlsum,turna,xlsum-test-001384,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000086,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002409,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-002268,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000942,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002410,0.5,4,Brezilya | Rio de Janeiro,0.75,4,Brezilya,0.75,4,Brezilya
+xlsum,turna,xlsum-test-000029,0.0,1,İzmir,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000290,0.6666666666666666,3,Steven Sotloff,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002899,0.8,5,ABD,0.8,5,ABD,0.8,5,ABD
+xlsum,turna,xlsum-test-002584,0.5,2,Suriye Demokratik Güçleri,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000241,0.9333333333333333,15,Amnesty International,0.9333333333333333,15,Amnesty International,0.9333333333333333,15,Amnesty International
+xlsum,turna,xlsum-test-000937,0.5,6,NTV | Mete Yarar | Kandil Dağı,0.6666666666666666,6,NTV | Mete Yarar,0.6666666666666666,6,NTV | Mete Yarar
+xlsum,turna,xlsum-test-000276,0.0,1,Viyana,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-000128,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001353,0.5,2,Fransa,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-002105,0.8,5,Vladimir Putin,0.8,5,Vladimir Putin,0.8,5,Vladimir Putin
+xlsum,turna,xlsum-test-000974,0.8,5,Barack Obama,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001140,0.5,4,İngiltere | Saddam Hüseyin,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002740,0.6666666666666666,3,Charlie Hebdo,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001988,0.8333333333333334,6,Muhammed bin Selman,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-000877,0.8,5,UNCHR,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000541,1.0,1,,1.0,1,,1.0,1,
+xlsum,turna,xlsum-test-002962,0.25,4,Şam | 1 | 5,0.5,4,1 | 5,0.5,4,1 | 5
+xlsum,turna,xlsum-test-002338,0.4,5,BM Uyuşturucu ve Suç Dairesi | 5 | 1000,0.6,5,5 | 1000,0.6,5,5 | 1000
+xlsum,turna,xlsum-test-002360,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001936,0.5,2,Nicolas Sarkozy,0.5,2,Nicolas Sarkozy,0.5,2,Nicolas Sarkozy
+xlsum,turna,xlsum-test-000995,0.6,5,Katar | Doha,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-003213,0.7142857142857143,7,Bel Tapınağı | Palmura,0.8571428571428571,7,Palmura,0.8571428571428571,7,Palmura
+xlsum,turna,xlsum-test-001937,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-003307,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-001667,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-000779,0.5,2,Rusya Federal Bilgi Teknolojileri ve Kitle İletişimi Denetleme Kurumu,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-000386,1.0,3,,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000397,0.75,4,Philadelphia,0.75,4,Philadelphia,0.75,4,Philadelphia
+xlsum,turna,xlsum-test-002699,0.8,5,Daily Telegraph gazetesi,0.8,5,Daily Telegraph gazetesi,0.8,5,Daily Telegraph gazetesi
+xlsum,turna,xlsum-test-001765,0.6,5,Navaz Şerif | Londra,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-001451,0.75,4,Recep Tayyip Erdoğan,0.75,4,Recep Tayyip Erdoğan,0.75,4,Recep Tayyip Erdoğan
+xlsum,turna,xlsum-test-001734,1.0,2,,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001683,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-001912,0.3333333333333333,3,Yunanistan | Kuzey Avrupa,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-000221,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002758,0.6666666666666666,3,Moskova,1.0,3,,1.0,3,
+xlsum,turna,xlsum-test-002676,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-002646,0.8,5,ABD Savunma Bakanlığı,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000403,0.8,5,Şam,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000248,0.5,2,Nusrat Jahan Rafi Rafi,1.0,2,,1.0,2,
+xlsum,turna,xlsum-test-001649,1.0,4,,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-002982,1.0,6,,1.0,6,,1.0,6,
+xlsum,turna,xlsum-test-001389,0.75,4,Cameron,1.0,4,,1.0,4,
+xlsum,turna,xlsum-test-003279,1.0,5,,1.0,5,,1.0,5,
+xlsum,turna,xlsum-test-000447,0.8,5,Fahrettin Koca,0.8,5,Fahrettin Koca,0.8,5,Fahrettin Koca
+xlsum,turna,xlsum-test-001018,0.5,2,BM Güvenlik Konseyi,0.5,2,BM Güvenlik Konseyi,0.5,2,BM Güvenlik Konseyi

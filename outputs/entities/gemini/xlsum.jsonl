@@ -1,0 +1,300 @@
+{"id": "xlsum-test-002619", "entities": [{"text": "NASA", "type": "ORG", "score": 0.9977}]}
+{"id": "xlsum-test-000456", "entities": [{"text": "Kelly Carter", "type": "PER", "score": 0.9883}]}
+{"id": "xlsum-test-000102", "entities": [{"text": "Japonya", "type": "LOC", "score": 0.9991}]}
+{"id": "xlsum-test-003037", "entities": [{"text": "Le Monde", "type": "ORG", "score": 0.992}, {"text": "Muhammed Merah", "type": "PER", "score": 0.9836}]}
+{"id": "xlsum-test-001126", "entities": [{"text": "Celal Talabani", "type": "PER", "score": 0.9986}]}
+{"id": "xlsum-test-001003", "entities": [{"text": "Schuman", "type": "PER", "score": 0.9929}, {"text": "Carter", "type": "PER", "score": 0.9975}, {"text": "Carter", "type": "PER", "score": 0.998}]}
+{"id": "xlsum-test-000914", "entities": [{"text": "Muhammed Ebu Hüdayr", "type": "PER", "score": 0.9974}, {"text": "İsrail", "type": "LOC", "score": 0.9977}, {"text": "Hamas", "type": "ORG", "score": 0.9975}]}
+{"id": "xlsum-test-000571", "entities": [{"text": "Japonya", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-003016", "entities": [{"text": "Davutoğlu", "type": "PER", "score": 0.9989}, {"text": "Financial Times", "type": "ORG", "score": 0.9879}, {"text": "Putin", "type": "PER", "score": 0.9988}, {"text": "Erdoğan", "type": "PER", "score": 0.999}]}
+{"id": "xlsum-test-000419", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9976}, {"text": "CHP", "type": "ORG", "score": 0.9991}]}
+{"id": "xlsum-test-002771", "entities": [{"text": "Taksim", "type": "LOC", "score": 0.9884}]}
+{"id": "xlsum-test-003033", "entities": [{"text": "Barzani", "type": "PER", "score": 0.9867}, {"text": "Şengal", "type": "LOC", "score": 0.9909}, {"text": "IŞİD", "type": "ORG", "score": 0.9981}, {"text": "Facebook", "type": "ORG", "score": 0.9934}, {"text": "Rusya", "type": "LOC", "score": 0.9984}, {"text": "RTÜK", "type": "ORG", "score": 0.9972}]}
+{"id": "xlsum-test-002233", "entities": [{"text": "Avrupa", "type": "LOC", "score": 0.9991}, {"text": "Çin", "type": "LOC", "score": 0.9983}, {"text": "Japonya", "type": "LOC", "score": 0.9982}]}
+{"id": "xlsum-test-000356", "entities": [{"text": "BM", "type": "ORG", "score": 0.9967}, {"text": "Kızılay", "type": "ORG", "score": 0.9941}, {"text": "Humus", "type": "LOC", "score": 0.9797}]}
+{"id": "xlsum-test-002418", "entities": [{"text": "İsveç", "type": "LOC", "score": 0.9986}, {"text": "Stefan Lofven", "type": "PER", "score": 0.9985}]}
+{"id": "xlsum-test-001728", "entities": [{"text": "Kiev", "type": "LOC", "score": 0.9863}, {"text": "AB", "type": "ORG", "score": 0.9976}]}
+{"id": "xlsum-test-000130", "entities": [{"text": "Bülent Arınç", "type": "PER", "score": 0.9889}, {"text": "Yüksek İstişare Kurulu", "type": "ORG", "score": 0.9948}]}
+{"id": "xlsum-test-000122", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9992}, {"text": "Trump", "type": "PER", "score": 0.9939}, {"text": "İran", "type": "LOC", "score": 0.9977}]}
+{"id": "xlsum-test-000383", "entities": [{"text": "Aleksey Navalni", "type": "PER", "score": 0.9988}]}
+{"id": "xlsum-test-000895", "entities": [{"text": "Yunanistan", "type": "LOC", "score": 0.9976}]}
+{"id": "xlsum-test-000952", "entities": [{"text": "Monarch Havayolları", "type": "ORG", "score": 0.9978}, {"text": "Türkiye", "type": "LOC", "score": 0.9993}, {"text": "İngiltere", "type": "LOC", "score": 0.9953}]}
+{"id": "xlsum-test-002069", "entities": [{"text": "Ukrayna", "type": "LOC", "score": 0.9992}, {"text": "Sloviansk", "type": "LOC", "score": 0.9967}]}
+{"id": "xlsum-test-002465", "entities": []}
+{"id": "xlsum-test-000108", "entities": [{"text": "Kim Jong-un", "type": "PER", "score": 0.995}]}
+{"id": "xlsum-test-002298", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-000814", "entities": [{"text": "HSYK", "type": "ORG", "score": 0.9982}, {"text": "Bülent Çiçekli", "type": "PER", "score": 0.9796}, {"text": "HSYK", "type": "ORG", "score": 0.997}]}
+{"id": "xlsum-test-002932", "entities": [{"text": "Apple", "type": "ORG", "score": 0.9978}]}
+{"id": "xlsum-test-002661", "entities": [{"text": "Af Örgütü", "type": "ORG", "score": 0.9968}, {"text": "Türkiye", "type": "LOC", "score": 0.9955}, {"text": "Taner Kılıç", "type": "PER", "score": 0.9877}, {"text": "Büyükada", "type": "LOC", "score": 0.9796}]}
+{"id": "xlsum-test-002872", "entities": [{"text": "Amundsen Körfezi", "type": "LOC", "score": 0.9966}]}
+{"id": "xlsum-test-002232", "entities": [{"text": "Kuzey Ligi", "type": "ORG", "score": 0.9088}, {"text": "Matteo Salvini", "type": "PER", "score": 0.9969}, {"text": "İskoçya", "type": "LOC", "score": 0.9934}, {"text": "İtalya", "type": "LOC", "score": 0.9992}]}
+{"id": "xlsum-test-001718", "entities": [{"text": "Steven Sotloff", "type": "PER", "score": 0.9962}, {"text": "Şam", "type": "LOC", "score": 0.9954}]}
+{"id": "xlsum-test-000902", "entities": [{"text": "Gürpınar", "type": "LOC", "score": 0.9935}]}
+{"id": "xlsum-test-001839", "entities": []}
+{"id": "xlsum-test-002413", "entities": [{"text": "AB", "type": "ORG", "score": 0.9981}, {"text": "Roma", "type": "LOC", "score": 0.5469}]}
+{"id": "xlsum-test-001139", "entities": [{"text": "Avrupa Parlamentosunda", "type": "ORG", "score": 0.9929}, {"text": "Volkan Bozkır", "type": "PER", "score": 0.9981}]}
+{"id": "xlsum-test-003315", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9993}]}
+{"id": "xlsum-test-000026", "entities": [{"text": "Sudan", "type": "LOC", "score": 0.9977}, {"text": "Geçici Askeri", "type": "ORG", "score": 0.7188}]}
+{"id": "xlsum-test-003108", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Alipay", "type": "ORG", "score": 0.9117}, {"text": "WeChat", "type": "ORG", "score": 0.7371}, {"text": "Çin", "type": "LOC", "score": 0.9902}]}
+{"id": "xlsum-test-003300", "entities": []}
+{"id": "xlsum-test-000653", "entities": [{"text": "Statista", "type": "PER", "score": 0.8347}]}
+{"id": "xlsum-test-002859", "entities": [{"text": "TBMM", "type": "ORG", "score": 0.9963}, {"text": "RTÜK", "type": "ORG", "score": 0.9985}, {"text": "internet", "type": "ORG", "score": 0.9408}]}
+{"id": "xlsum-test-001731", "entities": [{"text": "Waterloo", "type": "PER", "score": 0.983}, {"text": "Napolyon", "type": "PER", "score": 0.9983}, {"text": "St Helena", "type": "LOC", "score": 0.9873}, {"text": "Johannesburg", "type": "LOC", "score": 0.9991}]}
+{"id": "xlsum-test-001393", "entities": [{"text": "Washington Post", "type": "ORG", "score": 0.9697}, {"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "FBI", "type": "ORG", "score": 0.9966}]}
+{"id": "xlsum-test-001138", "entities": []}
+{"id": "xlsum-test-000636", "entities": [{"text": "Soma", "type": "LOC", "score": 0.9674}, {"text": "Erdoğan", "type": "PER", "score": 0.9978}]}
+{"id": "xlsum-test-000881", "entities": [{"text": "Uganda", "type": "LOC", "score": 0.9988}, {"text": "Ruanda", "type": "LOC", "score": 0.9989}, {"text": "Aşiş Takkar", "type": "PER", "score": 0.9965}, {"text": "Mara Grubu", "type": "ORG", "score": 0.9938}]}
+{"id": "xlsum-test-003127", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Kuzey Kore", "type": "LOC", "score": 0.9977}]}
+{"id": "xlsum-test-001378", "entities": [{"text": "Endonezya", "type": "LOC", "score": 0.9994}, {"text": "Sulawesi", "type": "LOC", "score": 0.9987}, {"text": "Palu", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-000418", "entities": [{"text": "Etiyopya", "type": "LOC", "score": 0.9995}, {"text": "Amhara", "type": "LOC", "score": 0.9988}, {"text": "Genelkurmay", "type": "ORG", "score": 0.9943}, {"text": "Seare Mekonnen", "type": "PER", "score": 0.9979}]}
+{"id": "xlsum-test-000379", "entities": [{"text": "ICRC", "type": "ORG", "score": 0.9945}, {"text": "BM", "type": "ORG", "score": 0.987}, {"text": "Suriye Kızılayı", "type": "ORG", "score": 0.9923}, {"text": "Duma", "type": "ORG", "score": 0.9661}]}
+{"id": "xlsum-test-001556", "entities": [{"text": "Brooke Peterson", "type": "PER", "score": 0.9978}, {"text": "Apple", "type": "ORG", "score": 0.997}]}
+{"id": "xlsum-test-000396", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9986}, {"text": "Irak", "type": "LOC", "score": 0.9988}, {"text": "Suriye", "type": "LOC", "score": 0.9985}, {"text": "IŞİD", "type": "ORG", "score": 0.9911}]}
+{"id": "xlsum-test-001470", "entities": [{"text": "Koca", "type": "PER", "score": 0.9587}, {"text": "İngiltere", "type": "LOC", "score": 0.9989}]}
+{"id": "xlsum-test-001408", "entities": [{"text": "Pekin", "type": "LOC", "score": 0.9958}]}
+{"id": "xlsum-test-002472", "entities": [{"text": "TÜİK", "type": "ORG", "score": 0.9965}]}
+{"id": "xlsum-test-001083", "entities": [{"text": "Avrupa", "type": "LOC", "score": 0.9957}]}
+{"id": "xlsum-test-003305", "entities": [{"text": "St Louis", "type": "LOC", "score": 0.9945}, {"text": "Michael Brown", "type": "PER", "score": 0.9765}]}
+{"id": "xlsum-test-000177", "entities": [{"text": "Güney İtalya", "type": "LOC", "score": 0.976}]}
+{"id": "xlsum-test-002988", "entities": [{"text": "Çin", "type": "LOC", "score": 0.9989}, {"text": "Doğu Çin Denizi", "type": "LOC", "score": 0.9846}, {"text": "ABD", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-001881", "entities": []}
+{"id": "xlsum-test-002196", "entities": [{"text": "Davutoğlu", "type": "PER", "score": 0.9814}, {"text": "Kalın", "type": "PER", "score": 0.9967}, {"text": "Demirtaş", "type": "PER", "score": 0.9981}, {"text": "Erdoğan", "type": "PER", "score": 0.9936}]}
+{"id": "xlsum-test-000511", "entities": [{"text": "Alan Kurdi", "type": "PER", "score": 0.959}, {"text": "İtalya", "type": "LOC", "score": 0.9993}, {"text": "Malta", "type": "LOC", "score": 0.9972}]}
+{"id": "xlsum-test-001550", "entities": []}
+{"id": "xlsum-test-000322", "entities": [{"text": "Theresa May", "type": "PER", "score": 0.9975}, {"text": "Muhafazakar Parti", "type": "ORG", "score": 0.9987}, {"text": "Boris Johnson", "type": "PER", "score": 0.9958}, {"text": "İngiltere", "type": "LOC", "score": 0.999}, {"text": "AB", "type": "ORG", "score": 0.9971}]}
+{"id": "xlsum-test-002261", "entities": [{"text": "Yüksek Seçim Kurulu", "type": "ORG", "score": 0.9936}, {"text": "Mustafa Akıncı", "type": "PER", "score": 0.9967}]}
+{"id": "xlsum-test-001200", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9979}]}
+{"id": "xlsum-test-002574", "entities": [{"text": "Tutankamon", "type": "PER", "score": 0.9991}]}
+{"id": "xlsum-test-002533", "entities": []}
+{"id": "xlsum-test-001481", "entities": [{"text": "Lütfi Kırdar", "type": "LOC", "score": 0.9948}, {"text": "İsmail Küçükkaya", "type": "PER", "score": 0.9955}]}
+{"id": "xlsum-test-002364", "entities": [{"text": "Kaspersky", "type": "ORG", "score": 0.9888}, {"text": "internet", "type": "ORG", "score": 0.9567}]}
+{"id": "xlsum-test-000787", "entities": [{"text": "Putin", "type": "PER", "score": 0.9917}, {"text": "Doğu Guta", "type": "LOC", "score": 0.9699}]}
+{"id": "xlsum-test-002885", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9985}, {"text": "Kütahya", "type": "LOC", "score": 0.9959}, {"text": "Afrin", "type": "LOC", "score": 0.9966}, {"text": "Menbiç", "type": "LOC", "score": 0.9857}, {"text": "Irak", "type": "LOC", "score": 0.9972}]}
+{"id": "xlsum-test-000284", "entities": [{"text": "Sarmada", "type": "LOC", "score": 0.9892}]}
+{"id": "xlsum-test-000187", "entities": []}
+{"id": "xlsum-test-002708", "entities": []}
+{"id": "xlsum-test-000933", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9996}, {"text": "Jones", "type": "PER", "score": 0.9833}]}
+{"id": "xlsum-test-003166", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9986}, {"text": "Abdullah Gül", "type": "PER", "score": 0.997}, {"text": "Gül", "type": "PER", "score": 0.9994}, {"text": "Erdoğan", "type": "PER", "score": 0.9988}]}
+{"id": "xlsum-test-001185", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9993}]}
+{"id": "xlsum-test-000326", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9992}]}
+{"id": "xlsum-test-000953", "entities": [{"text": "Cenevre", "type": "LOC", "score": 0.9841}, {"text": "Kıbrıs", "type": "LOC", "score": 0.9983}]}
+{"id": "xlsum-test-000413", "entities": [{"text": "Londra", "type": "LOC", "score": 0.997}, {"text": "Britanya", "type": "LOC", "score": 0.9926}, {"text": "Türkiye", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-test-001857", "entities": [{"text": "Arjantin", "type": "LOC", "score": 0.9995}, {"text": "Chubut", "type": "LOC", "score": 0.999}, {"text": "Patagonya", "type": "LOC", "score": 0.9981}]}
+{"id": "xlsum-test-002603", "entities": [{"text": "San Diego Hayvanat Bahçesi", "type": "LOC", "score": 0.9838}, {"text": "Karen", "type": "PER", "score": 0.9965}]}
+{"id": "xlsum-test-001494", "entities": [{"text": "Mert Yağız Köksal", "type": "PER", "score": 0.9873}]}
+{"id": "xlsum-test-000666", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9993}]}
+{"id": "xlsum-test-001516", "entities": [{"text": "Lavrov", "type": "PER", "score": 0.996}, {"text": "İdlib", "type": "LOC", "score": 0.9956}, {"text": "Türkiye", "type": "LOC", "score": 0.9984}]}
+{"id": "xlsum-test-001455", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.999}]}
+{"id": "xlsum-test-000858", "entities": [{"text": "Sheffield", "type": "LOC", "score": 0.9987}, {"text": "Gary Madine", "type": "PER", "score": 0.9957}]}
+{"id": "xlsum-test-002745", "entities": [{"text": "Rainier Dağı", "type": "LOC", "score": 0.9965}, {"text": "Michael Knapinski", "type": "PER", "score": 0.9969}]}
+{"id": "xlsum-test-001093", "entities": []}
+{"id": "xlsum-test-002874", "entities": [{"text": "Almanya", "type": "LOC", "score": 0.9993}, {"text": "Pegida", "type": "ORG", "score": 0.9799}, {"text": "Hollanda", "type": "LOC", "score": 0.9992}, {"text": "Utrecht", "type": "LOC", "score": 0.9974}]}
+{"id": "xlsum-test-002799", "entities": [{"text": "Hollanda", "type": "LOC", "score": 0.9985}, {"text": "Wilders", "type": "PER", "score": 0.9899}]}
+{"id": "xlsum-test-002654", "entities": [{"text": "Doğu Akdeniz", "type": "LOC", "score": 0.8959}, {"text": "Kuzey Kıbrıs", "type": "LOC", "score": 0.9951}, {"text": "Geçitkale Havalimanı", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-000292", "entities": [{"text": "Washington", "type": "LOC", "score": 0.7881}]}
+{"id": "xlsum-test-002495", "entities": []}
+{"id": "xlsum-test-002600", "entities": [{"text": "ÇGD", "type": "ORG", "score": 0.9956}, {"text": "Hatice Kamer", "type": "PER", "score": 0.9852}]}
+{"id": "xlsum-test-000700", "entities": [{"text": "Katar", "type": "LOC", "score": 0.9949}, {"text": "Şeyh Hamad el-Tani", "type": "PER", "score": 0.9966}, {"text": "Tamim bin Hamad el-Tani", "type": "PER", "score": 0.9951}]}
+{"id": "xlsum-test-002187", "entities": [{"text": "Paris", "type": "LOC", "score": 0.9383}, {"text": "Molenbeek", "type": "LOC", "score": 0.9943}, {"text": "IŞİD", "type": "ORG", "score": 0.9961}, {"text": "Jambon", "type": "PER", "score": 0.9609}]}
+{"id": "xlsum-test-002986", "entities": [{"text": "Sisi", "type": "PER", "score": 0.9498}, {"text": "Mursi", "type": "PER", "score": 0.9911}]}
+{"id": "xlsum-test-001002", "entities": [{"text": "BBC", "type": "ORG", "score": 0.9857}, {"text": "İngiltere", "type": "LOC", "score": 0.9989}]}
+{"id": "xlsum-test-000669", "entities": [{"text": "Çin", "type": "LOC", "score": 0.9989}]}
+{"id": "xlsum-test-001893", "entities": [{"text": "Snowden", "type": "PER", "score": 0.9774}, {"text": "NSA", "type": "ORG", "score": 0.996}, {"text": "Huawei", "type": "ORG", "score": 0.9967}, {"text": "Çin", "type": "LOC", "score": 0.995}]}
+{"id": "xlsum-test-001554", "entities": [{"text": "HÜDA PAR", "type": "ORG", "score": 0.9482}]}
+{"id": "xlsum-test-001105", "entities": [{"text": "Abdullah Gül", "type": "PER", "score": 0.9916}, {"text": "Mısır", "type": "LOC", "score": 0.9988}]}
+{"id": "xlsum-test-002621", "entities": [{"text": "İsveç", "type": "LOC", "score": 0.9983}, {"text": "Avrupa Parlamentosuna", "type": "ORG", "score": 0.9579}]}
+{"id": "xlsum-test-002818", "entities": [{"text": "Uluslararası Af Örgütü", "type": "ORG", "score": 0.9971}, {"text": "HRW", "type": "ORG", "score": 0.994}, {"text": "Türkiye", "type": "LOC", "score": 0.9988}, {"text": "internet", "type": "ORG", "score": 0.6708}]}
+{"id": "xlsum-test-002281", "entities": [{"text": "Demokratik Parti", "type": "ORG", "score": 0.9983}, {"text": "Matteo Renzi", "type": "PER", "score": 0.9932}, {"text": "Enrico Letta", "type": "PER", "score": 0.9971}]}
+{"id": "xlsum-test-000899", "entities": [{"text": "Mursi", "type": "PER", "score": 0.9547}, {"text": "Kahire", "type": "LOC", "score": 0.9948}, {"text": "BM", "type": "ORG", "score": 0.9861}, {"text": "ABD", "type": "LOC", "score": 0.994}]}
+{"id": "xlsum-test-002804", "entities": [{"text": "Monako", "type": "LOC", "score": 0.997}]}
+{"id": "xlsum-test-001328", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9992}]}
+{"id": "xlsum-test-003147", "entities": [{"text": "Kyocera", "type": "ORG", "score": 0.9873}]}
+{"id": "xlsum-test-003178", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9989}, {"text": "Hasan Ruhani", "type": "PER", "score": 0.9986}, {"text": "İran", "type": "LOC", "score": 0.9988}, {"text": "Hamaney", "type": "PER", "score": 0.9977}, {"text": "Ruhani", "type": "PER", "score": 0.9987}, {"text": "Zarif", "type": "PER", "score": 0.9976}]}
+{"id": "xlsum-test-000229", "entities": [{"text": "BAE", "type": "LOC", "score": 0.9988}, {"text": "Hamid bin Halife el Nahyan", "type": "PER", "score": 0.9967}, {"text": "İsrail", "type": "LOC", "score": 0.9985}, {"text": "Beitar Jerusalem", "type": "ORG", "score": 0.9863}]}
+{"id": "xlsum-test-000938", "entities": [{"text": "Emniyet Müdürlüğü", "type": "ORG", "score": 0.982}, {"text": "Londra", "type": "LOC", "score": 0.9944}]}
+{"id": "xlsum-test-003366", "entities": [{"text": "Avrupa", "type": "LOC", "score": 0.9976}, {"text": "Hermes", "type": "ORG", "score": 0.5018}]}
+{"id": "xlsum-test-000131", "entities": [{"text": "Fransa", "type": "LOC", "score": 0.9985}, {"text": "Danıştay", "type": "ORG", "score": 0.9977}]}
+{"id": "xlsum-test-003297", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9992}, {"text": "IKBY", "type": "LOC", "score": 0.8705}, {"text": "MGK", "type": "ORG", "score": 0.9976}, {"text": "Bakanlar Kurulu", "type": "ORG", "score": 0.9914}]}
+{"id": "xlsum-test-001292", "entities": [{"text": "Isaac Pulvermacher", "type": "PER", "score": 0.9987}]}
+{"id": "xlsum-test-001643", "entities": []}
+{"id": "xlsum-test-001096", "entities": [{"text": "Kandahar", "type": "LOC", "score": 0.999}]}
+{"id": "xlsum-test-000271", "entities": [{"text": "HDP", "type": "ORG", "score": 0.9991}, {"text": "Diyarbakır", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-test-000864", "entities": [{"text": "Keşmir", "type": "LOC", "score": 0.9982}, {"text": "Hindistan", "type": "LOC", "score": 0.9976}]}
+{"id": "xlsum-test-002323", "entities": [{"text": "ABD Dışişleri Bakanlığı", "type": "ORG", "score": 0.9969}, {"text": "ABD", "type": "LOC", "score": 0.9992}]}
+{"id": "xlsum-test-002940", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9993}, {"text": "ABD", "type": "LOC", "score": 0.9626}, {"text": "NATO", "type": "ORG", "score": 0.9963}]}
+{"id": "xlsum-test-001288", "entities": [{"text": "Trump", "type": "PER", "score": 0.9965}, {"text": "CDC", "type": "ORG", "score": 0.9965}, {"text": "Redfield", "type": "PER", "score": 0.9707}]}
+{"id": "xlsum-test-000870", "entities": [{"text": "ESA", "type": "ORG", "score": 0.9969}, {"text": "Roscosmos", "type": "ORG", "score": 0.996}, {"text": "Mars", "type": "LOC", "score": 0.9941}, {"text": "Mars", "type": "LOC", "score": 0.9917}]}
+{"id": "xlsum-test-002684", "entities": [{"text": "Bülent Mumay", "type": "PER", "score": 0.9916}, {"text": "Türkiye Gazeteciler Cemiyeti", "type": "ORG", "score": 0.9946}]}
+{"id": "xlsum-test-002044", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9974}, {"text": "Kimyasal Silahların Yasaklanması Örgütü", "type": "ORG", "score": 0.9934}]}
+{"id": "xlsum-test-001620", "entities": [{"text": "AKP", "type": "ORG", "score": 0.9992}, {"text": "Gülen", "type": "PER", "score": 0.8187}, {"text": "CHP", "type": "ORG", "score": 0.9992}]}
+{"id": "xlsum-test-002633", "entities": [{"text": "Amsterdam ArenA Stadyumu", "type": "LOC", "score": 0.9948}, {"text": "Johan Cruyff", "type": "PER", "score": 0.9984}]}
+{"id": "xlsum-test-001879", "entities": [{"text": "Microsoft", "type": "ORG", "score": 0.9985}, {"text": "MSN", "type": "ORG", "score": 0.9981}]}
+{"id": "xlsum-test-000585", "entities": [{"text": "Venezuela", "type": "LOC", "score": 0.9989}, {"text": "Puerto La Cruz", "type": "LOC", "score": 0.9987}, {"text": "Cupira", "type": "LOC", "score": 0.9979}]}
+{"id": "xlsum-test-001084", "entities": []}
+{"id": "xlsum-test-001010", "entities": [{"text": "Suriye Demokratik Güçleri", "type": "ORG", "score": 0.9937}, {"text": "Menbic", "type": "LOC", "score": 0.9965}]}
+{"id": "xlsum-test-003051", "entities": [{"text": "Papa", "type": "PER", "score": 0.9303}, {"text": "Vatikan", "type": "LOC", "score": 0.9975}, {"text": "Ankara", "type": "LOC", "score": 0.9419}, {"text": "Dışişleri", "type": "ORG", "score": 0.5653}, {"text": "Türkiye", "type": "LOC", "score": 0.9945}]}
+{"id": "xlsum-test-002299", "entities": [{"text": "internet", "type": "ORG", "score": 0.8146}]}
+{"id": "xlsum-test-002207", "entities": [{"text": "NATO", "type": "ORG", "score": 0.9985}, {"text": "Karzai", "type": "PER", "score": 0.9964}, {"text": "Narang", "type": "LOC", "score": 0.9959}, {"text": "ABD", "type": "LOC", "score": 0.9978}]}
+{"id": "xlsum-test-001076", "entities": [{"text": "Rusya", "type": "LOC", "score": 0.9995}, {"text": "Suriye", "type": "LOC", "score": 0.999}]}
+{"id": "xlsum-test-003059", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9985}]}
+{"id": "xlsum-test-002394", "entities": [{"text": "HSBC", "type": "ORG", "score": 0.999}, {"text": "Londra", "type": "LOC", "score": 0.9973}]}
+{"id": "xlsum-test-001754", "entities": [{"text": "Rakka", "type": "LOC", "score": 0.9782}, {"text": "Salah Abdelslam", "type": "PER", "score": 0.9969}, {"text": "Paris", "type": "LOC", "score": 0.9392}, {"text": "Belçika", "type": "LOC", "score": 0.9988}]}
+{"id": "xlsum-test-002390", "entities": [{"text": "Erdem Başçı", "type": "PER", "score": 0.9957}, {"text": "Murat Çetinkaya", "type": "PER", "score": 0.9931}, {"text": "Rüşdü Saraçoğlu", "type": "PER", "score": 0.9973}, {"text": "Merkez Bankası", "type": "ORG", "score": 0.9962}]}
+{"id": "xlsum-test-001635", "entities": [{"text": "Londra", "type": "LOC", "score": 0.9955}]}
+{"id": "xlsum-test-001482", "entities": [{"text": "Diyarbakır", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-000898", "entities": [{"text": "İran", "type": "LOC", "score": 0.9993}, {"text": "Süleymani", "type": "PER", "score": 0.997}, {"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Trump", "type": "PER", "score": 0.9941}]}
+{"id": "xlsum-test-000566", "entities": [{"text": "Anayasa Mahkemesi", "type": "ORG", "score": 0.9961}, {"text": "İstanbul 20. Ağır Ceza Mahkemesi", "type": "ORG", "score": 0.9966}, {"text": "Genelkurmay", "type": "ORG", "score": 0.9852}, {"text": "İlker Başbuğ", "type": "PER", "score": 0.9966}]}
+{"id": "xlsum-test-002087", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9987}]}
+{"id": "xlsum-test-002021", "entities": [{"text": "Şili", "type": "LOC", "score": 0.9988}, {"text": "Santiago", "type": "LOC", "score": 0.9975}, {"text": "Pinera", "type": "PER", "score": 0.9908}]}
+{"id": "xlsum-test-000372", "entities": [{"text": "Yüksek Yargı Konseyi", "type": "ORG", "score": 0.9938}, {"text": "Mısır", "type": "LOC", "score": 0.9983}]}
+{"id": "xlsum-test-003095", "entities": [{"text": "Ford", "type": "ORG", "score": 0.8674}]}
+{"id": "xlsum-test-000192", "entities": [{"text": "Bob Woodward", "type": "PER", "score": 0.9871}, {"text": "Trump", "type": "PER", "score": 0.9953}]}
+{"id": "xlsum-test-000449", "entities": [{"text": "Kılıçdaroğlu", "type": "PER", "score": 0.9953}, {"text": "CHP", "type": "ORG", "score": 0.9992}, {"text": "İnce", "type": "PER", "score": 0.9984}]}
+{"id": "xlsum-test-000626", "entities": [{"text": "Volkswagen", "type": "ORG", "score": 0.9974}]}
+{"id": "xlsum-test-002570", "entities": [{"text": "Twitter", "type": "ORG", "score": 0.9965}, {"text": "SIO", "type": "ORG", "score": 0.9891}, {"text": "AKP", "type": "ORG", "score": 0.9985}, {"text": "Erdoğan", "type": "PER", "score": 0.9934}]}
+{"id": "xlsum-test-000655", "entities": [{"text": "IŞİD", "type": "ORG", "score": 0.9975}, {"text": "Roma", "type": "LOC", "score": 0.9014}]}
+{"id": "xlsum-test-003244", "entities": [{"text": "ABD", "type": "LOC", "score": 0.999}, {"text": "Türkiye", "type": "LOC", "score": 0.9974}, {"text": "Pentagon", "type": "ORG", "score": 0.9928}, {"text": "Türkiye", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-test-002787", "entities": [{"text": "Kevin Spacey", "type": "PER", "score": 0.9982}, {"text": "Netflix", "type": "ORG", "score": 0.9977}]}
+{"id": "xlsum-test-001729", "entities": [{"text": "İran", "type": "LOC", "score": 0.9992}, {"text": "Federica Mogherini", "type": "PER", "score": 0.9985}]}
+{"id": "xlsum-test-002442", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9991}, {"text": "Türkiye", "type": "LOC", "score": 0.9988}, {"text": "ÖSO", "type": "ORG", "score": 0.9881}, {"text": "Mahmeddin", "type": "PER", "score": 0.9936}, {"text": "Türkiye", "type": "LOC", "score": 0.9991}, {"text": "Esad", "type": "PER", "score": 0.9982}, {"text": "ABD", "type": "LOC", "score": 0.9871}]}
+{"id": "xlsum-test-000260", "entities": [{"text": "Bath Üniversitesi", "type": "ORG", "score": 0.998}, {"text": "Modcell", "type": "ORG", "score": 0.9704}]}
+{"id": "xlsum-test-001576", "entities": [{"text": "Yunanistan", "type": "LOC", "score": 0.9991}, {"text": "İstanköy", "type": "LOC", "score": 0.9983}]}
+{"id": "xlsum-test-001563", "entities": [{"text": "AKP", "type": "ORG", "score": 0.9991}, {"text": "MHP", "type": "ORG", "score": 0.9991}, {"text": "Meclis", "type": "ORG", "score": 0.9923}]}
+{"id": "xlsum-test-002440", "entities": []}
+{"id": "xlsum-test-001917", "entities": [{"text": "BM", "type": "ORG", "score": 0.9972}, {"text": "Rakka", "type": "LOC", "score": 0.993}]}
+{"id": "xlsum-test-002167", "entities": [{"text": "Malavi", "type": "LOC", "score": 0.9949}, {"text": "Güney Sudan", "type": "LOC", "score": 0.9914}, {"text": "Afrika", "type": "LOC", "score": 0.9987}]}
+{"id": "xlsum-test-001029", "entities": [{"text": "Netanyahu", "type": "PER", "score": 0.9989}, {"text": "Beyaz Saray", "type": "ORG", "score": 0.9969}, {"text": "Washington", "type": "LOC", "score": 0.8834}, {"text": "ABD", "type": "LOC", "score": 0.9992}]}
+{"id": "xlsum-test-002266", "entities": [{"text": "Yıldız", "type": "PER", "score": 0.9966}]}
+{"id": "xlsum-test-000047", "entities": [{"text": "Sam Sweeney", "type": "PER", "score": 0.9956}, {"text": "Hawaiian Havayolları", "type": "ORG", "score": 0.9974}, {"text": "Honolulu", "type": "LOC", "score": 0.9883}]}
+{"id": "xlsum-test-002786", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.999}]}
+{"id": "xlsum-test-002952", "entities": [{"text": "IŞİD", "type": "ORG", "score": 0.9987}, {"text": "Speicher", "type": "LOC", "score": 0.9504}, {"text": "Irak", "type": "LOC", "score": 0.984}]}
+{"id": "xlsum-test-000469", "entities": [{"text": "Flinders Üniversitesi", "type": "ORG", "score": 0.9985}, {"text": "ABD", "type": "LOC", "score": 0.9991}]}
+{"id": "xlsum-test-002792", "entities": [{"text": "Obama", "type": "PER", "score": 0.9937}, {"text": "ABD", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-002199", "entities": [{"text": "Royal Burgers Hayvanat Bahçesi", "type": "ORG", "score": 0.9975}, {"text": "Thor", "type": "PER", "score": 0.9819}]}
+{"id": "xlsum-test-003075", "entities": [{"text": "BM", "type": "ORG", "score": 0.9961}, {"text": "Venezuela", "type": "LOC", "score": 0.9938}, {"text": "BM", "type": "ORG", "score": 0.9965}]}
+{"id": "xlsum-test-001092", "entities": [{"text": "Kuzey Kore", "type": "LOC", "score": 0.9878}, {"text": "Kim", "type": "PER", "score": 0.9976}, {"text": "Güney Kore", "type": "LOC", "score": 0.9699}, {"text": "Moon", "type": "PER", "score": 0.9908}]}
+{"id": "xlsum-test-003148", "entities": [{"text": "Mike Pence", "type": "PER", "score": 0.9959}, {"text": "ABD", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-002625", "entities": [{"text": "Theresa May", "type": "PER", "score": 0.9978}]}
+{"id": "xlsum-test-001202", "entities": [{"text": "BM", "type": "ORG", "score": 0.9976}, {"text": "IŞİD", "type": "ORG", "score": 0.9981}, {"text": "Palmyra", "type": "LOC", "score": 0.9984}, {"text": "Bel Tapınağı", "type": "LOC", "score": 0.9974}, {"text": "UNESCO", "type": "ORG", "score": 0.9939}, {"text": "Baalşamin Tapınağı", "type": "LOC", "score": 0.9975}]}
+{"id": "xlsum-test-001780", "entities": []}
+{"id": "xlsum-test-000647", "entities": [{"text": "Mısır", "type": "LOC", "score": 0.9989}, {"text": "Abdullah El Şami", "type": "PER", "score": 0.9976}]}
+{"id": "xlsum-test-001858", "entities": [{"text": "Yarmuk", "type": "LOC", "score": 0.9974}]}
+{"id": "xlsum-test-000013", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Güney Kore", "type": "LOC", "score": 0.9956}]}
+{"id": "xlsum-test-002957", "entities": [{"text": "Teksas", "type": "LOC", "score": 0.9993}, {"text": "Houston", "type": "LOC", "score": 0.9993}]}
+{"id": "xlsum-test-002947", "entities": [{"text": "Kaşıkçı", "type": "PER", "score": 0.9679}, {"text": "Türkiye", "type": "LOC", "score": 0.9985}, {"text": "Çavuşoğlu", "type": "PER", "score": 0.9885}, {"text": "Suudi Arabistan", "type": "LOC", "score": 0.9785}]}
+{"id": "xlsum-test-001078", "entities": [{"text": "Tayland", "type": "LOC", "score": 0.9995}]}
+{"id": "xlsum-test-002050", "entities": [{"text": "Selahattin Demirtaş", "type": "PER", "score": 0.9773}, {"text": "Batı", "type": "LOC", "score": 0.9849}, {"text": "Davutoğlu", "type": "PER", "score": 0.9924}, {"text": "Güneydoğu", "type": "LOC", "score": 0.9983}]}
+{"id": "xlsum-test-003120", "entities": []}
+{"id": "xlsum-test-000731", "entities": [{"text": "San Francisco", "type": "LOC", "score": 0.9908}, {"text": "Arizona", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-002079", "entities": [{"text": "AB", "type": "ORG", "score": 0.9979}, {"text": "IMF", "type": "ORG", "score": 0.9971}, {"text": "Yunanistan Parlamentosu", "type": "ORG", "score": 0.9908}]}
+{"id": "xlsum-test-000435", "entities": []}
+{"id": "xlsum-test-002561", "entities": [{"text": "Las Vegas", "type": "LOC", "score": 0.9974}]}
+{"id": "xlsum-test-001222", "entities": [{"text": "CDU", "type": "ORG", "score": 0.9988}, {"text": "Annegret Kramp-Karrenbauer", "type": "PER", "score": 0.9777}, {"text": "Merkel", "type": "PER", "score": 0.9948}]}
+{"id": "xlsum-test-002617", "entities": [{"text": "Francesco", "type": "PER", "score": 0.9856}, {"text": "Türkiye", "type": "LOC", "score": 0.9961}]}
+{"id": "xlsum-test-002494", "entities": [{"text": "Mansur Yavaş", "type": "PER", "score": 0.9972}, {"text": "YSK", "type": "ORG", "score": 0.9969}]}
+{"id": "xlsum-test-001531", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9991}, {"text": "May", "type": "PER", "score": 0.999}]}
+{"id": "xlsum-test-003123", "entities": [{"text": "TCMB", "type": "ORG", "score": 0.998}, {"text": "Şahap Kavcıoğlu", "type": "PER", "score": 0.9913}]}
+{"id": "xlsum-test-000661", "entities": [{"text": "Japonya", "type": "LOC", "score": 0.9981}]}
+{"id": "xlsum-test-002209", "entities": [{"text": "Soçi", "type": "LOC", "score": 0.9951}, {"text": "Putin", "type": "PER", "score": 0.9958}, {"text": "Rusya", "type": "LOC", "score": 0.9991}]}
+{"id": "xlsum-test-003189", "entities": [{"text": "iCloud", "type": "ORG", "score": 0.5775}]}
+{"id": "xlsum-test-002172", "entities": []}
+{"id": "xlsum-test-000002", "entities": [{"text": "Grace Smith", "type": "PER", "score": 0.9794}]}
+{"id": "xlsum-test-002453", "entities": [{"text": "Burkina Faso", "type": "LOC", "score": 0.9858}, {"text": "Ouagadougou", "type": "LOC", "score": 0.9981}]}
+{"id": "xlsum-test-001327", "entities": [{"text": "Avrupa Adalet Divanı", "type": "ORG", "score": 0.9959}, {"text": "İngiltere", "type": "LOC", "score": 0.9977}, {"text": "AB", "type": "ORG", "score": 0.9982}]}
+{"id": "xlsum-test-002001", "entities": [{"text": "Ukrayna", "type": "LOC", "score": 0.9991}, {"text": "Poroşenko", "type": "PER", "score": 0.999}]}
+{"id": "xlsum-test-000079", "entities": [{"text": "Heywood", "type": "PER", "score": 0.9955}, {"text": "Guardian", "type": "ORG", "score": 0.9775}, {"text": "Snowden", "type": "PER", "score": 0.9928}]}
+{"id": "xlsum-test-000458", "entities": [{"text": "Poroşenko", "type": "PER", "score": 0.9991}, {"text": "Donetsk", "type": "LOC", "score": 0.9967}, {"text": "Luhansk", "type": "LOC", "score": 0.995}]}
+{"id": "xlsum-test-001486", "entities": [{"text": "Srebrenitsa", "type": "LOC", "score": 0.9816}, {"text": "van den Bogert", "type": "PER", "score": 0.997}, {"text": "BM", "type": "ORG", "score": 0.9883}, {"text": "Hollanda", "type": "LOC", "score": 0.9968}]}
+{"id": "xlsum-test-003304", "entities": [{"text": "Suudi Arabistan", "type": "LOC", "score": 0.9131}, {"text": "Yemen", "type": "LOC", "score": 0.9873}, {"text": "ABD", "type": "LOC", "score": 0.9988}]}
+{"id": "xlsum-test-001259", "entities": [{"text": "Botwana", "type": "LOC", "score": 0.9986}]}
+{"id": "xlsum-test-000980", "entities": [{"text": "Roey Gilad", "type": "PER", "score": 0.9941}, {"text": "Türkiye", "type": "LOC", "score": 0.9994}, {"text": "Hamas", "type": "ORG", "score": 0.9961}, {"text": "İsrail", "type": "LOC", "score": 0.999}]}
+{"id": "xlsum-test-000237", "entities": [{"text": "Guardian", "type": "ORG", "score": 0.9109}, {"text": "AKP", "type": "ORG", "score": 0.9986}]}
+{"id": "xlsum-test-000986", "entities": [{"text": "AKP", "type": "ORG", "score": 0.9991}, {"text": "Babacan", "type": "PER", "score": 0.9962}, {"text": "Davutoğlu", "type": "PER", "score": 0.9933}]}
+{"id": "xlsum-test-000350", "entities": [{"text": "Surabaya", "type": "LOC", "score": 0.9988}, {"text": "IŞİD", "type": "ORG", "score": 0.9985}]}
+{"id": "xlsum-test-002997", "entities": []}
+{"id": "xlsum-test-001990", "entities": [{"text": "Manchester", "type": "LOC", "score": 0.9911}]}
+{"id": "xlsum-test-003342", "entities": [{"text": "Dicle", "type": "PER", "score": 0.9831}, {"text": "Türkiye", "type": "LOC", "score": 0.999}, {"text": "IŞİD", "type": "ORG", "score": 0.9966}]}
+{"id": "xlsum-test-000283", "entities": [{"text": "Rusya", "type": "LOC", "score": 0.9993}, {"text": "Türkiye", "type": "LOC", "score": 0.9978}]}
+{"id": "xlsum-test-003115", "entities": [{"text": "Biden", "type": "PER", "score": 0.9877}, {"text": "Türkiye", "type": "LOC", "score": 0.9994}, {"text": "ABD", "type": "LOC", "score": 0.9993}, {"text": "NATO", "type": "ORG", "score": 0.9972}]}
+{"id": "xlsum-test-002181", "entities": [{"text": "UNICEF", "type": "ORG", "score": 0.9979}, {"text": "Türkiye", "type": "LOC", "score": 0.9987}]}
+{"id": "xlsum-test-003136", "entities": [{"text": "Kuzey Kore", "type": "LOC", "score": 0.9961}, {"text": "Hokkaido", "type": "LOC", "score": 0.9983}, {"text": "Pasifik", "type": "LOC", "score": 0.9522}, {"text": "Japonya", "type": "LOC", "score": 0.9984}, {"text": "BM Güvenlik Konseyi", "type": "ORG", "score": 0.9931}]}
+{"id": "xlsum-test-000515", "entities": [{"text": "Kuzey Kore", "type": "LOC", "score": 0.9912}, {"text": "Kim Jong-un", "type": "PER", "score": 0.9926}, {"text": "Japonya", "type": "LOC", "score": 0.9988}, {"text": "BMGK", "type": "ORG", "score": 0.9913}]}
+{"id": "xlsum-test-000525", "entities": [{"text": "Pablo Escobar", "type": "PER", "score": 0.9986}]}
+{"id": "xlsum-test-002702", "entities": [{"text": "Avrupa", "type": "LOC", "score": 0.9946}]}
+{"id": "xlsum-test-001946", "entities": [{"text": "el-Uteybi", "type": "PER", "score": 0.9458}, {"text": "Cemal Kaşıkçı", "type": "PER", "score": 0.9849}]}
+{"id": "xlsum-test-002251", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.999}, {"text": "İspanya", "type": "LOC", "score": 0.9988}]}
+{"id": "xlsum-test-000676", "entities": [{"text": "ABD", "type": "LOC", "score": 0.999}, {"text": "Clinton", "type": "PER", "score": 0.9995}, {"text": "Trump", "type": "PER", "score": 0.9987}, {"text": "Sanders", "type": "PER", "score": 0.9895}]}
+{"id": "xlsum-test-001085", "entities": [{"text": "ABD", "type": "LOC", "score": 0.7234}, {"text": "ve Ankara Büyükelçiliği", "type": "ORG", "score": 0.7932}, {"text": "Türkiye", "type": "LOC", "score": 0.9988}, {"text": "DEAŞ", "type": "ORG", "score": 0.9936}, {"text": "YPG", "type": "ORG", "score": 0.9945}]}
+{"id": "xlsum-test-002161", "entities": [{"text": "S&P", "type": "ORG", "score": 0.9964}, {"text": "Moody's", "type": "ORG", "score": 0.9947}, {"text": "Türkiye", "type": "LOC", "score": 0.9971}]}
+{"id": "xlsum-test-002484", "entities": [{"text": "Facebook", "type": "ORG", "score": 0.9982}]}
+{"id": "xlsum-test-001733", "entities": [{"text": "Jim Vidmar", "type": "PER", "score": 0.9961}, {"text": "Twitter", "type": "ORG", "score": 0.9886}]}
+{"id": "xlsum-test-000867", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9994}, {"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Gülen", "type": "PER", "score": 0.9983}]}
+{"id": "xlsum-test-002208", "entities": [{"text": "İtalya", "type": "LOC", "score": 0.9992}, {"text": "Libya", "type": "LOC", "score": 0.9993}, {"text": "AB", "type": "ORG", "score": 0.998}]}
+{"id": "xlsum-test-003093", "entities": [{"text": "Huang Ming", "type": "PER", "score": 0.9934}, {"text": "Reneè Vellveè", "type": "PER", "score": 0.9978}, {"text": "Jacqueline Moudeina", "type": "PER", "score": 0.9981}, {"text": "Ian May Gaskin", "type": "PER", "score": 0.9974}]}
+{"id": "xlsum-test-002989", "entities": [{"text": "Trump", "type": "PER", "score": 0.9977}, {"text": "Barr", "type": "PER", "score": 0.9931}, {"text": "Biden", "type": "PER", "score": 0.9878}]}
+{"id": "xlsum-test-002825", "entities": [{"text": "Mor Salkım Kadın Dayanışma Derneği", "type": "ORG", "score": 0.9971}]}
+{"id": "xlsum-test-000823", "entities": [{"text": "Bahreyn", "type": "LOC", "score": 0.9986}, {"text": "İnci Meydanı", "type": "LOC", "score": 0.9968}]}
+{"id": "xlsum-test-002920", "entities": [{"text": "Cannes", "type": "LOC", "score": 0.8873}, {"text": "Ruben Ostlund", "type": "PER", "score": 0.998}, {"text": "Diane Kruger", "type": "PER", "score": 0.9978}]}
+{"id": "xlsum-test-001276", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9991}, {"text": "Guta", "type": "LOC", "score": 0.9931}]}
+{"id": "xlsum-test-001634", "entities": [{"text": "Salvini", "type": "PER", "score": 0.9849}, {"text": "Türkiye", "type": "LOC", "score": 0.9972}]}
+{"id": "xlsum-test-002751", "entities": [{"text": "Roma", "type": "LOC", "score": 0.9524}, {"text": "Valentine", "type": "PER", "score": 0.9754}]}
+{"id": "xlsum-test-001529", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9992}, {"text": "Çin", "type": "LOC", "score": 0.9933}, {"text": "IŞİD", "type": "ORG", "score": 0.9968}]}
+{"id": "xlsum-test-001794", "entities": [{"text": "Rusya", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-002119", "entities": [{"text": "Sevginur Aktaş", "type": "PER", "score": 0.9531}, {"text": "Müslüm Aktaş", "type": "PER", "score": 0.9805}]}
+{"id": "xlsum-test-001849", "entities": [{"text": "Washington", "type": "LOC", "score": 0.499}, {"text": "Karzai", "type": "PER", "score": 0.9949}, {"text": "Karzai", "type": "PER", "score": 0.9957}]}
+{"id": "xlsum-test-000495", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9992}, {"text": "Rusya", "type": "LOC", "score": 0.9993}, {"text": "İran", "type": "LOC", "score": 0.9984}, {"text": "İdlib", "type": "LOC", "score": 0.9937}, {"text": "Tahran", "type": "LOC", "score": 0.985}]}
+{"id": "xlsum-test-001015", "entities": [{"text": "Forbes", "type": "ORG", "score": 0.9954}, {"text": "Hugh Grosvenor", "type": "PER", "score": 0.9988}, {"text": "Alexandra ve", "type": "PER", "score": 0.7606}, {"text": "Katharina Andresen", "type": "PER", "score": 0.9519}, {"text": "Gustav Witzoe", "type": "PER", "score": 0.9991}]}
+{"id": "xlsum-test-000920", "entities": [{"text": "Çin", "type": "LOC", "score": 0.9976}]}
+{"id": "xlsum-test-000262", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9991}, {"text": "ABD", "type": "LOC", "score": 0.9991}, {"text": "Fransa", "type": "LOC", "score": 0.9958}, {"text": "NATO", "type": "ORG", "score": 0.998}, {"text": "BM", "type": "ORG", "score": 0.9923}]}
+{"id": "xlsum-test-001384", "entities": []}
+{"id": "xlsum-test-000086", "entities": [{"text": "CHP", "type": "ORG", "score": 0.9993}]}
+{"id": "xlsum-test-002409", "entities": [{"text": "AKP", "type": "ORG", "score": 0.999}, {"text": "Erdoğan", "type": "PER", "score": 0.9934}]}
+{"id": "xlsum-test-002268", "entities": [{"text": "Albayrak", "type": "PER", "score": 0.9922}, {"text": "CNN Türk", "type": "ORG", "score": 0.9881}, {"text": "Türkiye", "type": "LOC", "score": 0.9985}]}
+{"id": "xlsum-test-000942", "entities": [{"text": "Sudan", "type": "LOC", "score": 0.9986}, {"text": "Ömer El Beşir", "type": "PER", "score": 0.9979}]}
+{"id": "xlsum-test-002410", "entities": [{"text": "Brezilya", "type": "LOC", "score": 0.9989}]}
+{"id": "xlsum-test-000029", "entities": [{"text": "İzmir", "type": "LOC", "score": 0.9942}]}
+{"id": "xlsum-test-000290", "entities": [{"text": "IŞİD", "type": "ORG", "score": 0.9977}, {"text": "ABD", "type": "LOC", "score": 0.9995}, {"text": "Steven Sotloff", "type": "PER", "score": 0.9949}]}
+{"id": "xlsum-test-002899", "entities": [{"text": "Apple", "type": "ORG", "score": 0.9977}]}
+{"id": "xlsum-test-002584", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9988}, {"text": "Türkiye", "type": "LOC", "score": 0.9988}, {"text": "SDG", "type": "ORG", "score": 0.9982}, {"text": "Suriye", "type": "LOC", "score": 0.9992}]}
+{"id": "xlsum-test-000241", "entities": [{"text": "Libya", "type": "LOC", "score": 0.9991}]}
+{"id": "xlsum-test-000937", "entities": [{"text": "Cemil Bayık", "type": "PER", "score": 0.9953}, {"text": "Türkiye", "type": "LOC", "score": 0.9995}, {"text": "Suriye", "type": "LOC", "score": 0.9992}, {"text": "ABD", "type": "LOC", "score": 0.999}, {"text": "Rusya", "type": "LOC", "score": 0.9987}]}
+{"id": "xlsum-test-000276", "entities": [{"text": "Viyana", "type": "LOC", "score": 0.9907}]}
+{"id": "xlsum-test-000128", "entities": [{"text": "Cameron", "type": "PER", "score": 0.9951}, {"text": "Şengal", "type": "LOC", "score": 0.9852}, {"text": "Irak", "type": "LOC", "score": 0.999}, {"text": "SAS", "type": "ORG", "score": 0.8244}]}
+{"id": "xlsum-test-001353", "entities": [{"text": "Paris", "type": "LOC", "score": 0.9172}, {"text": "IŞİD", "type": "ORG", "score": 0.9794}]}
+{"id": "xlsum-test-002105", "entities": [{"text": "Putin", "type": "PER", "score": 0.9958}, {"text": "Ukrayna", "type": "LOC", "score": 0.9991}, {"text": "Minsk", "type": "LOC", "score": 0.9835}]}
+{"id": "xlsum-test-000974", "entities": [{"text": "Michelle Obama", "type": "PER", "score": 0.9921}, {"text": "Boko Haram", "type": "LOC", "score": 0.871}, {"text": "Nijerya", "type": "LOC", "score": 0.9984}]}
+{"id": "xlsum-test-001140", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9987}, {"text": "Frankland", "type": "PER", "score": 0.988}, {"text": "Fleming", "type": "PER", "score": 0.9934}, {"text": "Saddam Hüseyin", "type": "PER", "score": 0.9798}]}
+{"id": "xlsum-test-002740", "entities": [{"text": "Charlie Hebdo", "type": "ORG", "score": 0.9853}, {"text": "Luz", "type": "PER", "score": 0.9935}]}
+{"id": "xlsum-test-001988", "entities": [{"text": "Cemal Kaşıkçı", "type": "PER", "score": 0.9726}, {"text": "ABD", "type": "LOC", "score": 0.9989}, {"text": "Trump", "type": "PER", "score": 0.939}]}
+{"id": "xlsum-test-000877", "entities": [{"text": "UNCHR", "type": "PER", "score": 0.9725}, {"text": "Lübnan", "type": "LOC", "score": 0.9979}]}
+{"id": "xlsum-test-000541", "entities": []}
+{"id": "xlsum-test-002962", "entities": [{"text": "Mlehia", "type": "LOC", "score": 0.9959}, {"text": "İshak", "type": "PER", "score": 0.9937}]}
+{"id": "xlsum-test-002338", "entities": [{"text": "BM", "type": "ORG", "score": 0.9969}, {"text": "Asya", "type": "LOC", "score": 0.9984}, {"text": "Birmanya", "type": "LOC", "score": 0.9992}, {"text": "Laos", "type": "LOC", "score": 0.9968}]}
+{"id": "xlsum-test-002360", "entities": [{"text": "Wolf", "type": "PER", "score": 0.9379}, {"text": "Shimo-Kitazawa", "type": "LOC", "score": 0.9526}, {"text": "Tokyo", "type": "LOC", "score": 0.9734}]}
+{"id": "xlsum-test-001936", "entities": [{"text": "Fransa", "type": "LOC", "score": 0.9989}, {"text": "Sarkozy", "type": "PER", "score": 0.9976}, {"text": "Sarkozy", "type": "PER", "score": 0.9962}]}
+{"id": "xlsum-test-000995", "entities": [{"text": "Beyaz Saray", "type": "ORG", "score": 0.9972}, {"text": "Taliban", "type": "ORG", "score": 0.9987}, {"text": "Katar", "type": "LOC", "score": 0.9989}, {"text": "Doha", "type": "LOC", "score": 0.9954}]}
+{"id": "xlsum-test-003213", "entities": [{"text": "Suriye", "type": "LOC", "score": 0.9983}, {"text": "Rusya", "type": "LOC", "score": 0.9849}, {"text": "IŞİD", "type": "ORG", "score": 0.9955}, {"text": "UNESCO", "type": "ORG", "score": 0.9936}, {"text": "Palmira", "type": "LOC", "score": 0.995}]}
+{"id": "xlsum-test-001937", "entities": [{"text": "Los Angeles", "type": "LOC", "score": 0.9982}]}
+{"id": "xlsum-test-003307", "entities": [{"text": "Zimbabve", "type": "LOC", "score": 0.9985}, {"text": "Robert Mugabe", "type": "PER", "score": 0.9952}]}
+{"id": "xlsum-test-001667", "entities": [{"text": "Doğu", "type": "LOC", "score": 0.9767}, {"text": "Halep", "type": "LOC", "score": 0.4962}, {"text": "Türkiye", "type": "LOC", "score": 0.9989}, {"text": "Rusya", "type": "LOC", "score": 0.9977}]}
+{"id": "xlsum-test-000779", "entities": [{"text": "Roskomnadzor", "type": "ORG", "score": 0.8621}, {"text": "FSB", "type": "ORG", "score": 0.9855}, {"text": "Telegram", "type": "ORG", "score": 0.9905}]}
+{"id": "xlsum-test-000386", "entities": [{"text": "Tesla", "type": "ORG", "score": 0.9967}]}
+{"id": "xlsum-test-000397", "entities": [{"text": "Freddie Gray", "type": "PER", "score": 0.9983}, {"text": "Baltimore", "type": "LOC", "score": 0.9982}, {"text": "Adalet Bakanlığı", "type": "ORG", "score": 0.9918}]}
+{"id": "xlsum-test-002699", "entities": [{"text": "Gaziantep", "type": "LOC", "score": 0.9989}, {"text": "Suriye", "type": "LOC", "score": 0.9991}, {"text": "IŞİD", "type": "ORG", "score": 0.9975}]}
+{"id": "xlsum-test-001765", "entities": [{"text": "Londra", "type": "LOC", "score": 0.9977}, {"text": "Pakistan", "type": "LOC", "score": 0.9993}, {"text": "Navaz Şerif", "type": "PER", "score": 0.9889}]}
+{"id": "xlsum-test-001451", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9989}, {"text": "İdlib", "type": "LOC", "score": 0.9976}, {"text": "Türkiye", "type": "LOC", "score": 0.9985}, {"text": "Türkiye", "type": "LOC", "score": 0.9993}, {"text": "Avrupa", "type": "LOC", "score": 0.9924}]}
+{"id": "xlsum-test-001734", "entities": [{"text": "Nesle", "type": "ORG", "score": 0.7661}, {"text": "Starbucks", "type": "ORG", "score": 0.9959}, {"text": "ABD", "type": "LOC", "score": 0.9993}]}
+{"id": "xlsum-test-001683", "entities": [{"text": "Florida", "type": "LOC", "score": 0.9964}]}
+{"id": "xlsum-test-001912", "entities": [{"text": "Hırvatistan", "type": "LOC", "score": 0.9982}]}
+{"id": "xlsum-test-000221", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9993}, {"text": "Suriye", "type": "LOC", "score": 0.9987}, {"text": "Rusya", "type": "LOC", "score": 0.9993}, {"text": "BM", "type": "ORG", "score": 0.989}]}
+{"id": "xlsum-test-002758", "entities": [{"text": "PYD", "type": "ORG", "score": 0.9974}, {"text": "Suriye", "type": "LOC", "score": 0.9982}, {"text": "Rusya", "type": "LOC", "score": 0.9987}]}
+{"id": "xlsum-test-002676", "entities": [{"text": "Mevlüt Çavuşoğlu", "type": "PER", "score": 0.9953}, {"text": "Esad", "type": "PER", "score": 0.9912}, {"text": "NATO", "type": "ORG", "score": 0.9986}, {"text": "Stoltenberg", "type": "PER", "score": 0.9966}, {"text": "NATO", "type": "ORG", "score": 0.9985}]}
+{"id": "xlsum-test-002646", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9994}, {"text": "Kerkük", "type": "LOC", "score": 0.9986}, {"text": "Irak", "type": "LOC", "score": 0.9993}, {"text": "Suriye", "type": "LOC", "score": 0.999}, {"text": "Hizbullah", "type": "ORG", "score": 0.9907}]}
+{"id": "xlsum-test-000403", "entities": [{"text": "Şam", "type": "LOC", "score": 0.9936}]}
+{"id": "xlsum-test-000248", "entities": [{"text": "Bangladeş", "type": "LOC", "score": 0.9951}, {"text": "Nusrat Jahan Rafi", "type": "PER", "score": 0.9969}]}
+{"id": "xlsum-test-001649", "entities": [{"text": "Cameron", "type": "PER", "score": 0.9895}, {"text": "IŞİD", "type": "ORG", "score": 0.9967}, {"text": "DAEŞ", "type": "ORG", "score": 0.9924}]}
+{"id": "xlsum-test-002982", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9972}, {"text": "Boris Johnson", "type": "PER", "score": 0.9936}, {"text": "Erdoğan", "type": "PER", "score": 0.9981}, {"text": "Erdoğan", "type": "PER", "score": 0.9983}]}
+{"id": "xlsum-test-001389", "entities": [{"text": "İngiltere", "type": "LOC", "score": 0.9993}, {"text": "Suriye", "type": "LOC", "score": 0.9988}]}
+{"id": "xlsum-test-003279", "entities": [{"text": "ABD", "type": "LOC", "score": 0.9996}, {"text": "Karzai", "type": "PER", "score": 0.9969}, {"text": "Bagram", "type": "LOC", "score": 0.9966}, {"text": "Afganistan", "type": "LOC", "score": 0.9994}, {"text": "ABD", "type": "LOC", "score": 0.9994}]}
+{"id": "xlsum-test-000447", "entities": [{"text": "Koca", "type": "PER", "score": 0.9916}]}
+{"id": "xlsum-test-001018", "entities": [{"text": "İsrail", "type": "LOC", "score": 0.9994}, {"text": "Rusya", "type": "LOC", "score": 0.9995}, {"text": "Güney Kore", "type": "LOC", "score": 0.9961}, {"text": "ABD", "type": "LOC", "score": 0.9989}]}

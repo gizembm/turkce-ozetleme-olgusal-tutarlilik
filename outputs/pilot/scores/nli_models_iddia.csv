@@ -1,0 +1,37 @@
+model,iddia,dogru_mu,skor,isabet
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,"Ali Koç, Benfica'nın Sırp oyuncusu Fejsa için temasta bulundu.",True,0.298828125,False
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,"Ali Koç, Fejsa ile sözleşme imzaladı.",False,0.955078125,False
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,"iQiyi'nin marka değeri 1 milyar dolardan 4,3 milyar dolara çıktı.",True,0.9814453125,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,JD.com'un marka değeri yüzde 326 arttı.,False,0.32958984375,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Yılın dokuz ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,True,0.98974609375,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Eylül ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,False,0.8408203125,False
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Putin ile Obama telefonda Snowden konusunu görüştü.,True,0.97900390625,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Putin ile Obama Moskova'da yüz yüze görüştü.,False,0.0015325546264648438,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Gemide test sonucu gelen 31 kişiden 10'unda koronavirüs tespit edildi.,True,0.98681640625,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,Diamond Princess gemisinde 31 kişide virüs tespit edildi.,False,0.333984375,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,"İngiltere Dışişleri Bakanı Raab, Fransa ile dayanışma içinde olduklarını söyledi.",True,0.810546875,True
+MoritzLaurer/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7,"İngiltere Dışişleri Bakanı Raab, Fransız mallarını boykot çağrısı yaptı.",False,0.190185546875,True
+joeddav/xlm-roberta-large-xnli,"Ali Koç, Benfica'nın Sırp oyuncusu Fejsa için temasta bulundu.",True,0.989286482334137,True
+joeddav/xlm-roberta-large-xnli,"Ali Koç, Fejsa ile sözleşme imzaladı.",False,0.1729423552751541,True
+joeddav/xlm-roberta-large-xnli,"iQiyi'nin marka değeri 1 milyar dolardan 4,3 milyar dolara çıktı.",True,0.36754849553108215,False
+joeddav/xlm-roberta-large-xnli,JD.com'un marka değeri yüzde 326 arttı.,False,0.006737984716892242,True
+joeddav/xlm-roberta-large-xnli,Yılın dokuz ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,True,0.9994074106216431,True
+joeddav/xlm-roberta-large-xnli,Eylül ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,False,0.002391982823610306,True
+joeddav/xlm-roberta-large-xnli,Putin ile Obama telefonda Snowden konusunu görüştü.,True,0.9996694326400757,True
+joeddav/xlm-roberta-large-xnli,Putin ile Obama Moskova'da yüz yüze görüştü.,False,0.0025062214117497206,True
+joeddav/xlm-roberta-large-xnli,Gemide test sonucu gelen 31 kişiden 10'unda koronavirüs tespit edildi.,True,0.9994195699691772,True
+joeddav/xlm-roberta-large-xnli,Diamond Princess gemisinde 31 kişide virüs tespit edildi.,False,0.05462411791086197,True
+joeddav/xlm-roberta-large-xnli,"İngiltere Dışişleri Bakanı Raab, Fransa ile dayanışma içinde olduklarını söyledi.",True,0.9974418878555298,True
+joeddav/xlm-roberta-large-xnli,"İngiltere Dışişleri Bakanı Raab, Fransız mallarını boykot çağrısı yaptı.",False,0.03572283312678337,True
+vicgalle/xlm-roberta-large-xnli-anli,"Ali Koç, Benfica'nın Sırp oyuncusu Fejsa için temasta bulundu.",True,0.758512556552887,True
+vicgalle/xlm-roberta-large-xnli-anli,"Ali Koç, Fejsa ile sözleşme imzaladı.",False,0.017298327758908272,True
+vicgalle/xlm-roberta-large-xnli-anli,"iQiyi'nin marka değeri 1 milyar dolardan 4,3 milyar dolara çıktı.",True,0.0027517909184098244,False
+vicgalle/xlm-roberta-large-xnli-anli,JD.com'un marka değeri yüzde 326 arttı.,False,0.01361073087900877,True
+vicgalle/xlm-roberta-large-xnli-anli,Yılın dokuz ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,True,0.9688535332679749,True
+vicgalle/xlm-roberta-large-xnli-anli,Eylül ayında köprü ve otoyollardan 1 milyar 340 milyon 825 bin lira gelir elde edildi.,False,0.07935088872909546,True
+vicgalle/xlm-roberta-large-xnli-anli,Putin ile Obama telefonda Snowden konusunu görüştü.,True,0.9991011619567871,True
+vicgalle/xlm-roberta-large-xnli-anli,Putin ile Obama Moskova'da yüz yüze görüştü.,False,0.001152634620666504,True
+vicgalle/xlm-roberta-large-xnli-anli,Gemide test sonucu gelen 31 kişiden 10'unda koronavirüs tespit edildi.,True,0.9970948696136475,True
+vicgalle/xlm-roberta-large-xnli-anli,Diamond Princess gemisinde 31 kişide virüs tespit edildi.,False,0.7007861733436584,False
+vicgalle/xlm-roberta-large-xnli-anli,"İngiltere Dışişleri Bakanı Raab, Fransa ile dayanışma içinde olduklarını söyledi.",True,0.9467763304710388,True
+vicgalle/xlm-roberta-large-xnli-anli,"İngiltere Dışişleri Bakanı Raab, Fransız mallarını boykot çağrısı yaptı.",False,0.05254872143268585,True

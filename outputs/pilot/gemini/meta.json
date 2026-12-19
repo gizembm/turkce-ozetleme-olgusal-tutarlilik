@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "temperature": 0,
+  "seed": 42,
+  "prompt_template": "Aşağıdaki haberi Türkçe olarak en fazla {n} kelimelik tek paragraf halinde özetle.\nYalnızca haberde geçen bilgileri kullan.\n\nHaber:\n{text}\n\nÖzet:",
+  "summary_max_words": {
+    "mlsum": 25,
+    "tr_news": 20,
+    "xlsum": 20
+  },
+  "split": "validation",
+  "last_run": "2026-12-14"
+}

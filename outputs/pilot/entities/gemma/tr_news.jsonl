@@ -1,0 +1,8 @@
+{"id": "tr_news-validation-011068", "entities": [{"text": "Putin", "type": "PER", "score": 0.9982}, {"text": "Obama", "type": "PER", "score": 0.9978}, {"text": "Edward Snowden", "type": "PER", "score": 0.9979}]}
+{"id": "tr_news-validation-001940", "entities": []}
+{"id": "tr_news-validation-000439", "entities": [{"text": "Halid Meşal", "type": "PER", "score": 0.9977}, {"text": "AK Parti", "type": "ORG", "score": 0.9975}, {"text": "Erdoğan", "type": "PER", "score": 0.9977}, {"text": "Türkiye", "type": "LOC", "score": 0.9948}, {"text": "Filistin", "type": "LOC", "score": 0.997}]}
+{"id": "tr_news-validation-012830", "entities": [{"text": "Mehmet Şimşek", "type": "PER", "score": 0.9845}]}
+{"id": "tr_news-validation-004781", "entities": [{"text": "Almanya", "type": "LOC", "score": 0.9984}, {"text": "Heiko Maas", "type": "PER", "score": 0.9986}, {"text": "Yemen", "type": "LOC", "score": 0.9959}, {"text": "Suudi Arabistan", "type": "LOC", "score": 0.9908}]}
+{"id": "tr_news-validation-004256", "entities": [{"text": "Avustralya", "type": "LOC", "score": 0.9991}]}
+{"id": "tr_news-validation-003880", "entities": [{"text": "Türkiye", "type": "LOC", "score": 0.9985}]}
+{"id": "tr_news-validation-002427", "entities": [{"text": "Erdoğan", "type": "PER", "score": 0.9988}, {"text": "Putin", "type": "PER", "score": 0.9973}]}
